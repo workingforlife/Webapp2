@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="A scooter beside a balance weighing an EMI calendar against a stack of cash">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5FE0"/><stop offset="1" stop-color="#0B2A6B"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="#FFFFFF" opacity=".08"><circle cx="190" cy="760" r="80"/><circle cx="1450" cy="740" r="64"/><circle cx="230" cy="160" r="46"/></g><g id="art" transform="translate(-3 8)"><g transform="translate(150 470) scale(0.9)">
+<path d="M60 170 Q60 110 120 100 L250 100 Q290 100 300 140 L310 170 Z" fill="#EAF1FF"/>
+<path d="M300 140 L340 30 L360 30 L330 150 Z" fill="#EAF1FF"/><rect x="320" y="10" width="70" height="20" rx="10" fill="#0E1B3D"/>
+<path d="M110 100 Q120 60 170 60 L240 60 Q262 60 262 82 L262 100 Z" fill="#7FB0FF"/>
+<circle cx="100" cy="190" r="48" fill="#0E1B3D"/><circle cx="100" cy="190" r="20" fill="#B8C7E6"/>
+<circle cx="330" cy="190" r="48" fill="#0E1B3D"/><circle cx="330" cy="190" r="20" fill="#B8C7E6"/></g><g transform="translate(960 200)"><rect x="-12" y="0" width="24" height="420" rx="10" fill="#EAF1FF"/><rect x="-120" y="410" width="240" height="30" rx="12" fill="#EAF1FF"/>
+<rect x="-330" y="40" width="660" height="18" rx="9" fill="#EAF1FF" transform="rotate(-6)"/></g><g transform="translate(520 210)"><rect width="260" height="230" rx="22" fill="#FFFFFF"/><path d="M0 22 A22 22 0 0 1 22 0 L238 0 A22 22 0 0 1 260 22 L260 70 L0 70 Z" fill="#E5484D"/>
+<text x="130" y="50" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="34" fill="#fff">EMI</text>
+<g fill="#EAF1FF"><rect x="24" y="92" width="44" height="32" rx="6"/><rect x="80" y="92" width="44" height="32" rx="6"/><rect x="136" y="92" width="44" height="32" rx="6"/><rect x="192" y="92" width="44" height="32" rx="6"/><rect x="24" y="136" width="44" height="32" rx="6"/><rect x="80" y="136" width="44" height="32" rx="6"/><rect x="136" y="136" width="44" height="32" rx="6"/><rect x="192" y="136" width="44" height="32" rx="6"/><rect x="24" y="180" width="44" height="32" rx="6"/><rect x="80" y="180" width="44" height="32" rx="6"/><rect x="136" y="180" width="44" height="32" rx="6"/><rect x="192" y="180" width="44" height="32" rx="6"/></g></g><g transform="translate(1150 240)"><rect width="260" height="60" rx="10" fill="#3DBE8B"/><rect y="70" width="260" height="60" rx="10" fill="#3DBE8B"/><rect y="140" width="260" height="60" rx="10" fill="#3DBE8B"/>
+<circle cx="130" cy="100" r="40" fill="#0B7F5A"/><text x="130" y="116" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="44" fill="#fff">₹</text></g></g>
+</svg>

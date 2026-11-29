@@ -63,6 +63,11 @@ HOLD = {
     "s7": ["/guides/life-certificate-30-november-pension/", "/guides/motor-insurance-four-layer-15-december/", "/guides/garden-leave-pay-pf-joining/"],
     # Batch S9 (27 Nov, trend scout C1): frozen cyber-fraud money; publish by ~3 Dec for the 12 Dec National Lok Adalat.
     "s9": ["/guides/get-frozen-cyber-fraud-money-back/"],
+    # Batch S10 (trend scout 29 Nov A1, A2 + U1): RBI ATM/card rules and APK first-hour guides (Stay safe); U1 stop-switch refinements go live with it.
+    "s10": ["/guides/rbi-atm-card-rules-2026/", "/guides/installed-apk-from-link-what-to-do/"],
+    # Batch T11 (N16, drafted 28 Nov): petrol vs electric two-wheeler cost calculator with 4 guides; early release (proposed Wed 2 Dec).
+    "t11": ["/two-wheeler-cost-calculator/", "/guides/petrol-vs-electric-scooter-cost-per-km/", "/guides/electric-scooter-battery-replacement-cost/",
+            "/guides/electric-scooter-subsidy-2026/", "/guides/scooter-on-emi-or-cash/", "/guides/electric-scooter-charging-cost/", "/guides/buying-used-electric-scooter/"],
     "t10": ["/superannuation-calculator/", "/guides/superannuation-explained/", "/guides/superannuation-on-resignation-withdraw-or-nps/", "/guides/move-superannuation-to-nps/",
             "/guides/superannuation-at-retirement-commute-and-pension/", "/guides/superannuation-7-5-lakh-limit/"],
     "s6": ["/guides/advance-tax-15-december-salaried/", "/guides/buy-car-december-or-january/"],
@@ -81,7 +86,7 @@ HOLD = {
     "t3": ["/fire-calculator/", "/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/is-25x-enough-early-retirement/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/", "/guides/wedding-invite-apk-scam/"],  # wedding-invite APK guide added 24 Nov (your call), source for YouTube video 3
     "t2": ["/best-day-to-resign/", "/guides/when-to-resign-best-last-day/", "/guides/resign-before-or-after-rsu-vesting/", "/guides/joining-bonus-clawback/", "/guides/when-to-hand-in-notice/", "/guides/use-or-encash-leave-before-resigning/", "/guides/wait-for-bonus-or-join-now/"],
 }
-RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov
+RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4 29 Nov
 # Review builds only: SALARIST_PREVIEW=t1 python3 build.py builds a held batch too (never push such a build).
 RELEASED |= {b for b in os.environ.get("SALARIST_PREVIEW", "").split(",") if b}
 HELD = {p for b, ps in HOLD.items() if b not in RELEASED for p in ps}
@@ -117,7 +122,7 @@ JO_LIVE = "t5" in RELEASED   # job offer comparator: goes live with batch T5
 if JO_LIVE: LIVE_TOOLS.append(("/job-offer-comparator/", "Job Offer Comparator"))
 S2_LIVE = "s2" in RELEASED   # Stay safe section (scam guides + /stay-safe/ hub): goes live with batch S2
 # Scam and safety guides: not tied to a tool; listed on /stay-safe/ and in their own section on /guides/ (exempt from the "guide under a tool" check).
-SAFETY_GUIDES = ["/guides/digital-arrest-scam/", "/guides/gta-6-scams-fake-downloads/", "/guides/whatsapp-web-safety-i4c-advisory/", "/guides/wedding-invite-apk-scam/", "/guides/rbi-stop-switch-trusted-person/", "/guides/get-frozen-cyber-fraud-money-back/"]
+SAFETY_GUIDES = ["/guides/rbi-atm-card-rules-2026/", "/guides/installed-apk-from-link-what-to-do/", "/guides/digital-arrest-scam/", "/guides/gta-6-scams-fake-downloads/", "/guides/whatsapp-web-safety-i4c-advisory/", "/guides/wedding-invite-apk-scam/", "/guides/rbi-stop-switch-trusted-person/", "/guides/get-frozen-cyber-fraud-money-back/"]
 SAFETY_RELATED = ["/budget-planner/", "/fd-ppf-rd-calculator/", "/retirement-planner/", "/health-insurance-cover-calculator/"]
 SO_LIVE = "t7" in RELEASED   # ESOP and RSU tax calculator: goes live with batch T7
 if SO_LIVE: LIVE_TOOLS.append(("/esop-rsu-tax-calculator/", "ESOP and RSU Tax Calculator"))
@@ -125,6 +130,8 @@ RT_LIVE = "t9" in RELEASED   # back to office cost calculator (N7): goes live wi
 if RT_LIVE: LIVE_TOOLS.append(("/return-to-office-cost-calculator/", "Back to Office Cost Calculator"))
 SA_LIVE = "t10" in RELEASED   # superannuation calculator (N14): goes live with batch T10
 if SA_LIVE: LIVE_TOOLS.append(("/superannuation-calculator/", "Superannuation Calculator"))
+TW_LIVE = "t11" in RELEASED   # petrol vs electric two-wheeler cost calculator (N16): goes live with batch T11
+if TW_LIVE: LIVE_TOOLS.append(("/two-wheeler-cost-calculator/", "Two-Wheeler Cost Calculator"))
 HC_LIVE = "t8" in RELEASED   # health insurance cover calculator (N6): goes live with batch T8
 if HC_LIVE: LIVE_TOOLS.append(("/health-insurance-cover-calculator/", "Health Insurance Cover Calculator"))
 HV_LIVE = "t6" in RELEASED   # did your hike beat inflation?: goes live with batch T6
@@ -146,7 +153,7 @@ LC_LIVE = "t1" in RELEASED   # labour codes salary calculator: goes live with ba
 if LC_LIVE: LIVE_TOOLS.append(("/labour-codes-salary-calculator/", "Labour Codes Salary Calculator"))
 SSY_LIVE = True   # set False to build without the Sukanya Samriddhi calculator (in review)
 if SSY_LIVE: LIVE_TOOLS.append(("/sukanya-samriddhi-calculator/", "Sukanya Samriddhi Calculator"))
-QUICK_TOOLS = ["/superannuation-calculator/", "/emi-calculator/", "/sip-calculator/", "/fd-ppf-rd-calculator/", "/gratuity-calculator/", "/income-tax-section-finder/", "/car-ownership-cost/", "/nps-calculator/", "/epf-calculator/", "/eps-pension-calculator/", "/retirement-planner/", "/full-and-final-settlement/", "/term-insurance-calculator/", "/sukanya-samriddhi-calculator/", "/swp-calculator/", "/esop-rsu-tax-calculator/", "/health-insurance-cover-calculator/"]   # simple calculators: shown as chips, not big cards or menu items
+QUICK_TOOLS = ["/two-wheeler-cost-calculator/", "/superannuation-calculator/", "/emi-calculator/", "/sip-calculator/", "/fd-ppf-rd-calculator/", "/gratuity-calculator/", "/income-tax-section-finder/", "/car-ownership-cost/", "/nps-calculator/", "/epf-calculator/", "/eps-pension-calculator/", "/retirement-planner/", "/full-and-final-settlement/", "/term-insurance-calculator/", "/sukanya-samriddhi-calculator/", "/swp-calculator/", "/esop-rsu-tax-calculator/", "/health-insurance-cover-calculator/"]   # simple calculators: shown as chips, not big cards or menu items
 MENU_EXTRA = []   # extra phone-menu tools for review builds
 NAV = [("/tools/", "Tools"), ("/guides/", "Guides"), ("/methodology/", "How we check")]
 
@@ -329,6 +336,14 @@ SEO = {
     "/guides/eps-pension-explained/": ("EPS Pension Explained: Job Changes, Transfer and Claims", "What EPS is, how the pension is worked out under EPS 2026, what happens when you change jobs, and how to claim it with Form 10C or 10D."),
     "/guides/how-much-epf-at-58/": ("How Much Will Your EPF Be at 58? A Worked Example", "What EPF could grow to by 58 at 8.25% interest, where it comes from, and what VPF, capped wages and the rate change. Plus the EPS pension."),
     "/guides/epf-wage-ceiling-25000/": ("EPF Wage Ceiling ₹25,000: What Changes for You", "The EPF wage ceiling rose to ₹25,000 from 17 Sep 2026. What it does to your PF deduction, take-home pay, EPF balance and EPS pension."),
+    "/guides/petrol-vs-electric-scooter-cost-per-km/": ("Petrol vs Electric Scooter: Real Cost per km in 2026", "Petrol at ₹2.27 a km, electric at ₹0.27. With price, insurance, battery and resale: the full cost, and the distance at which electric wins."),
+    "/guides/electric-scooter-battery-replacement-cost/": ("Electric Scooter Battery Replacement Cost in India", "₹15,000 to ₹22,000 per kWh in 2026: what a new pack costs, when you may need one, what the warranty covers, and if it changes petrol vs EV."),
+    "/guides/electric-scooter-subsidy-2026/": ("Electric Scooter Subsidy 2026: PM E-DRIVE Till March 2028", "It didn't end in July: ₹2,500 per kWh, up to ₹5,000, until 31 March 2028. Who qualifies, how the dealer applies it, and how much it matters."),
+    "/guides/electric-scooter-charging-cost/": ("Electric Scooter Charging Cost: What It Adds to Your Bill", "About 33 units a month at 1,000 km: ₹150 to ₹300 at home, against ₹2,269 of petrol. Why your real rate is your top slab, and when public charging fits."),
+    "/guides/buying-used-electric-scooter/": ("Used Electric Scooter: Battery Checks Before You Pay", "The battery sets a used e-scooter's value: check its health and warranty, the RC and insurance transfer, and price it right before you pay."),
+    "/guides/scooter-on-emi-or-cash/": ("Two-Wheeler Loan or Cash? What a Scooter EMI Really Costs", "A ₹1 lakh loan at 12% for 3 years costs ₹19,572 in interest. Flat rates, fees, '0% EMI' offers, and when paying cash is the better choice."),
+    "/guides/rbi-atm-card-rules-2026/": ("RBI's New ATM and Card Rules: What to Check Now", "5 free ATM transactions, then up to ₹23 + GST; failed ones not counted; card settings off by default. What RBI's 27 Nov rulebooks say and what to check."),
+    "/guides/installed-apk-from-link-what-to-do/": ("Installed an APK From a Link? Do This First", "Installed an app from a challan, invite or 'free movie' link? Cut the phone off, block cards from another device, call 1930: the first hour, in order."),
     "/guides/get-frozen-cyber-fraud-money-back/": ("Cyber Fraud Money Frozen? How to Get It Back", "Police froze part of the money? Three ways to get it released: the Money Restoration Module, the 12 Dec Lok Adalat and the magistrate."),
     "/guides/forced-insurance-with-loan-rbi-rules/": ("Forced Insurance With a Loan? RBI's New Rules", "From 1 Jan 2027 banks can't make insurance a condition of a loan. Buy cover anywhere, refuse financed premiums, and get mis-sold cover refunded."),
     "/guides/keep-health-cover-after-leaving-job/": ("Leaving Your Job? How to Keep Your Health Cover", "Office health cover usually ends on your last day. How migration and portability keep your waiting periods, when to ask, and mistakes to avoid."),
@@ -570,6 +585,8 @@ SITUATIONS = [
        ["/company-car-lease-vs-loan/", "/guides/company-car-lease-vs-car-loan/", "/guides/company-car-lease-policy/", "/guides/car-lease-new-tax-regime/", "/guides/car-lease-20-percent-slab-and-ev/", "/guides/company-car-perquisite-value-2026/"]),
       ("Compare petrol, CNG and electric", "Price, fuel, insurance, servicing and resale, per month and per km.",
        ["/car-ownership-cost/", "/guides/petrol-cng-or-ev-cost-per-km/", "/guides/ev-worth-it-1000-km-a-month/", "/guides/government-ev-rule-should-you-switch/"]),
+      ] + ([("Or a scooter or motorcycle?", "Petrol or electric: price, charging, battery and resale, per month and per km.",
+       ["/two-wheeler-cost-calculator/", "/guides/petrol-vs-electric-scooter-cost-per-km/", "/guides/electric-scooter-battery-replacement-cost/", "/guides/electric-scooter-subsidy-2026/", "/guides/scooter-on-emi-or-cash/", "/guides/electric-scooter-charging-cost/", "/guides/buying-used-electric-scooter/"])] if TW_LIVE else []) + [
       ("Loan or cash, new or used", "What a car loan really costs against paying cash, and a new car against a 3-year-old one.",
        ["/emi-calculator/", "/guides/car-loan-or-cash/", "/guides/new-or-used-car/", "/guides/part-pay-car-or-personal-loan/", "/guides/motor-insurance-four-layer-15-december/", "/guides/forced-insurance-with-loan-rbi-rules/"])]),
     ("/tax-season/", "Tax season", "Tax season: proofs, Form 130 and the new section numbers",
@@ -1127,11 +1144,12 @@ RELATED = {
     "/salary-hike-vs-inflation/": ["/job-offer-comparator/", "/budget-planner/", "/labour-codes-salary-calculator/", "/sip-calculator/"],
     "/job-offer-comparator/": ["/return-to-office-cost-calculator/", "/salary-hike-vs-inflation/", "/esop-rsu-tax-calculator/", "/best-day-to-resign/", "/labour-codes-salary-calculator/", "/gratuity-calculator/", "/budget-planner/"],
     "/best-day-to-resign/": ["/job-offer-comparator/", "/esop-rsu-tax-calculator/", "/full-and-final-settlement/", "/gratuity-calculator/", "/budget-planner/", "/labour-codes-salary-calculator/"],
-    "/return-to-office-cost-calculator/": ["/job-offer-comparator/", "/budget-planner/", "/car-ownership-cost/", "/rent-vs-buy/"],
+    "/return-to-office-cost-calculator/": ["/job-offer-comparator/", "/budget-planner/", "/car-ownership-cost/", "/two-wheeler-cost-calculator/", "/rent-vs-buy/"],
     "/labour-codes-salary-calculator/": ["/job-offer-comparator/", "/salary-hike-vs-inflation/", "/gratuity-calculator/", "/epf-calculator/", "/budget-planner/", "/full-and-final-settlement/"],
     "/full-and-final-settlement/": ["/best-day-to-resign/", "/gratuity-calculator/", "/epf-calculator/", "/eps-pension-calculator/", "/superannuation-calculator/", "/budget-planner/"],
     "/income-tax-section-finder/": ["/nps-calculator/", "/gratuity-calculator/", "/fd-ppf-rd-calculator/", "/company-car-lease-vs-loan/"],
-    "/car-ownership-cost/": ["/company-car-lease-vs-loan/", "/emi-calculator/", "/budget-planner/", "/return-to-office-cost-calculator/"],
+    "/car-ownership-cost/": ["/two-wheeler-cost-calculator/", "/company-car-lease-vs-loan/", "/emi-calculator/", "/budget-planner/", "/return-to-office-cost-calculator/"],
+    "/two-wheeler-cost-calculator/": ["/car-ownership-cost/", "/emi-calculator/", "/return-to-office-cost-calculator/", "/budget-planner/"],
     "/nps-calculator/": ["/epf-calculator/", "/retirement-planner/", "/sip-calculator/", "/fd-ppf-rd-calculator/", "/superannuation-calculator/"],
     "/superannuation-calculator/": ["/nps-calculator/", "/gratuity-calculator/", "/full-and-final-settlement/", "/best-day-to-resign/", "/retirement-planner/"],
     "/epf-calculator/": ["/eps-pension-calculator/", "/retirement-planner/", "/labour-codes-salary-calculator/", "/nps-calculator/"],
@@ -1493,6 +1511,11 @@ TIP_GUIDES = {
     ("sp", "where you're starting"): ("/guides/first-sip-on-first-salary/", "Your first SIP on your first salary"),
     ("em", "the interest rate"): ("/guides/home-loan-rate-rise-emi-or-tenure/", "What a 0.5% rate rise does"),
     ("co", "resale value"): ("/guides/ev-worth-it-1000-km-a-month/", "Is an EV worth it at 1,000 km a month?"),
+    ("tw", "battery replacement"): ("/guides/electric-scooter-battery-replacement-cost/", "Battery replacement: cost and when"),
+    ("tw", "running cost per km"): ("/guides/petrol-vs-electric-scooter-cost-per-km/", "Petrol or electric scooter: cost per km"),
+    ("tw", "on-road price"): ("/guides/electric-scooter-subsidy-2026/", "Electric scooter subsidy 2026"),
+    ("tw", "resale value"): ("/guides/buying-used-electric-scooter/", "Buying a used electric scooter"),
+    ("tw", "the interest rate"): ("/guides/scooter-on-emi-or-cash/", "Scooter on EMI or cash?"),
     ("sy", "rate"): ("/guides/sukanya-samriddhi-or-sip/", "Sukanya Samriddhi or a SIP?"),
     ("rp", "spending"): ("/guides/retire-at-50-55-or-60/", "Retire at 50, 55 or 60"),
     ("ti", "return on the payout"): ("/guides/term-insurance-until-60-or-70/", "Term cover until 60 or 70?"),
@@ -4559,6 +4582,7 @@ def car_own_page():
     <li><strong>Break-even distance:</strong> only fuel or charging grows with distance, so total cost rises in a straight line with km. Where two lines cross is the break-even.</li>
   </ul>
 
+  {"<p class=\"g-callout\"><b>Riding a scooter or motorcycle instead?</b> Compare petrol and electric with the <a href=\"/two-wheeler-cost-calculator/\">two-wheeler cost calculator</a>, battery replacement included.</p>" if TW_LIVE else ""}
   {"<p class=\"g-callout\"><b>Buying or renewing from 15 December?</b> Car insurance comes in four covers, two compulsory: <a href=\"/guides/motor-insurance-four-layer-15-december/\">what to pick</a>.</p>" if "s7" in RELEASED else ""}  <h2 id="sources">Sources</h2>
   <p>Fuel prices: Delhi retail prices on 14 November 2026, petrol ₹102.12 and diesel ₹95.20 a litre (oil marketing companies' daily rates), CNG ₹86.98 a kg (Indraprastha Gas, from 29 August 2026). Tax: section 132 of the Income-tax Act, 2025, checked on the <a href="https://www.incometaxindia.gov.in/" rel="noopener">Income Tax Department's website</a>. Read <a href="/methodology/">how we check our numbers</a>.</p>
   <h2>Frequently asked questions</h2>
@@ -4589,6 +4613,777 @@ CO_TIPS = [
     ("""<div class="l">Running cost per km</div>""", "running cost per km",
      "Fuel or charging plus service, averaged over the years you keep the car. Price, insurance, loan interest and the value lost are left out, which is why it's much lower than the full cost per km."),
 ]
+
+def tw_page():
+    faqs = [
+        ("Is an electric scooter cheaper than a petrol scooter?",
+         "Usually, if you ride more than a few hundred km a month. In this calculator's example, a ₹1.25 lakh electric scooter and a ₹90,000 petrol one ridden 1,000 km a month for 8 years cost about ₹2.17 lakh and ₹3.64 lakh to own, even counting a ₹45,000 battery replacement in year 6. The electric one is cheaper above about 310 km a month. Below that, the petrol scooter's lower price wins."),
+        ("What does a two-wheeler cost per km to run?",
+         "In fuel alone, a petrol scooter doing 45 km a litre costs about ₹2.27 a km with petrol at ₹102.12 (Delhi, 14 November 2026). An electric scooter doing 30 km a unit costs about ₹0.27 a km with home electricity at ₹8 a unit. Add service and the gap narrows a little; add the price, insurance and value lost and you get the full cost per km the calculator shows."),
+        ("Should I count a battery replacement?",
+         "If you'll keep an electric scooter beyond its battery warranty, yes. Replacement packs were quoted at about ₹15,000 to ₹22,000 per kWh in 2026, so ₹45,000 to ₹66,000 for a 3 kWh pack. Many makers cover the battery for 3 years or 30,000 to 40,000 km as standard, and some offer 8 years or 80,000 km. If the warranty covers the years you'll keep it, set the replacement year to 0."),
+        ("Is there still a subsidy on electric scooters?",
+         "Yes. The central PM E-DRIVE incentive for electric two-wheelers was extended to 31 March 2028 by a notification dated 10 August 2026. It's ₹2,500 per kWh of battery, capped at ₹5,000 a vehicle, for models with an ex-factory price up to ₹1.5 lakh, while the scheme's funds last. The dealer takes it off the price after an Aadhaar face check, so it's already in the on-road price you're quoted. Your state may add a road tax waiver."),
+        ("Why is GST lower on electric two-wheelers?",
+         "Since 22 September 2025, electric two-wheelers carry 5% GST, petrol scooters and motorcycles up to 350cc 18%, and those above 350cc 40%. The tax is already inside the ex-showroom price, so you don't add it yourself; it's one reason electric and petrol prices are closer than they look."),
+        ("Can I claim tax benefits on a two-wheeler loan?",
+         "Not as a salaried person buying for personal use. There's no deduction for two-wheeler loan interest under either tax regime. The one exception is section 132 of the Income-tax Act, 2025 (old 80EEB): interest on an electric vehicle loan sanctioned between 1 April 2019 and 31 March 2023, up to ₹1.5 lakh a year, under the old regime only. A loan taken now doesn't qualify."),
+        ("Why does the calculator ask for resale value?",
+         "Because the value a two-wheeler loses is one of its biggest costs. Petrol scooters have a deep used market and hold value well; electric scooters' resale depends heavily on battery health and is less settled. The example assumes 30% after 8 years for petrol and 20% for electric. Try a lower figure for the electric one to see how much it matters."),
+        ("What isn't included?",
+         "Parking, helmets and accessories, and an extended battery warranty or home charging point unless you add it to the price. Tyres and brake pads are part of service and repairs a year. Add anything else there if you want it counted."),
+    ]
+    def num(k, label, hint="", lid=None):
+        idattr = f' id="{lid}"' if lid else ""
+        box = f'<div class="numin"><span>₹</span><input id="co-{k}" type="text" inputmode="numeric" autocomplete="off"></div>'
+        return (f'<div class="fld"><div class="row1"><label for="co-{k}"{idattr}>{label}</label><span class="w" id="co-{k}-w"></span></div>{box}'
+                + (f'<p class="hint">{hint}</p>' if hint else "") + "</div>")
+    def small(k, label, unit, lid=None):
+        if lid: return f'<div class="fld"><div class="row1"><label for="co-{k}" id="{lid}">{label}</label></div><div class="numin"><input id="co-{k}" type="text" inputmode="decimal" autocomplete="off"><span>{unit}</span></div></div>'
+        return f'<div class="fld"><label for="co-{k}" class="lbl" style="margin:0 0 6px">{label}</label><div class="numin"><input id="co-{k}" type="text" inputmode="decimal" autocomplete="off"><span>{unit}</span></div></div>'
+    body = f"""<section class="tool-hero"><div class="wrap">
+  <p class="eyebrow">Your two-wheeler</p>
+  <h1>Petrol vs electric two-wheeler cost calculator</h1>
+  <p class="lead">What a scooter or motorcycle really costs you each month and each km: price, loan, petrol or charging, insurance, service and battery replacement, minus what you sell it for. Compare petrol with electric and find the distance at which one beats the other.</p>
+  {badges("Petrol price for 14 Nov 2026 · Subsidy rules checked 28 Nov 2026")}
+</div></section>
+
+<section style="padding-top:0"><div class="wrap lp rb co">
+  <div class="card lp-setup" aria-label="Your two-wheelers">
+    <div><span class="lbl" id="cmpLbl">Check</span>
+      <div class="seg row" role="group" aria-labelledby="cmpLbl"><button type="button" data-compare="0">One vehicle</button><button type="button" data-compare="1">Compare two</button></div></div>
+    <h3 class="sub">How you'll use it</h3>
+    {small("kmMonth", "Distance", "km a month")}
+    <p class="hint">1,000 km a month is about 33 km a day: a 15 km ride to office and back, plus errands.</p>
+    <div class="two">{small("years", "You'll keep it for", "years")}{small("rise", "Fuel and service costs rise", "% a year", lid="co-riseLbl")}</div>
+
+    <div id="co-cars"><span class="lbl" id="carLbl">Enter details for</span>
+      <div class="seg row" role="group" aria-labelledby="carLbl"><button type="button" data-car="a">Vehicle 1</button><button type="button" data-car="b">Vehicle 2</button></div></div>
+    <h3 class="sub">The vehicle</h3>
+    <div class="fld"><label for="co-name" class="lbl" style="margin:0 0 6px">Name</label><div class="numin"><input id="co-name" type="text" maxlength="40" autocomplete="off" style="font-family:inherit;font-weight:600"></div></div>
+    <div><span class="lbl" id="fuelLbl">Runs on</span>
+      <div class="seg row" role="group" aria-labelledby="fuelLbl"><button type="button" data-fuel="petrol">Petrol</button><button type="button" data-fuel="ev">Electric</button></div></div>
+    {num("price", "On-road price", "Ex-showroom price plus registration and the first insurance, from the dealer's quote. For an electric one, the quote already has the PM E-DRIVE subsidy taken off.", lid="co-priceLbl")}
+    <div class="two"><div class="fld"><label for="co-mileage" class="lbl" style="margin:0 0 6px" id="co-mileageLbl">Mileage</label><div class="numin"><input id="co-mileage" type="text" inputmode="decimal" autocomplete="off"></div></div>
+      <div class="fld"><label for="co-fuelPrice" class="lbl" style="margin:0 0 6px" id="co-fuelPriceLbl">Fuel price</label><div class="numin"><span>₹</span><input id="co-fuelPrice" type="text" inputmode="decimal" autocomplete="off"></div></div></div>
+    <p class="hint" id="co-mileageHint"></p>
+    <p class="hint" id="co-fuelHint"></p>
+    <div class="two">{num("insFirst", "Insurance, first year")}{num("insLater", "Insurance, later years", lid="co-insLbl")}</div>
+    <p class="hint">A new two-wheeler comes with 5 years of third-party cover paid upfront, so the first year costs the most. Later years are mainly own-damage renewals, which fall as the vehicle ages.</p>
+    {num("service", "Service and repairs a year", "Scheduled service, oil changes, brake pads and tyres, spread over the years. Electric scooters have no engine oil, so servicing usually costs less.")}
+    <div class="two">{small("resalePct", "Resale value at the end", "% of price", lid="co-resaleLbl")}<div></div></div>
+    <p class="hint" id="co-resaleHint"></p>
+    <div id="co-bat"><h3 class="sub">Battery</h3>
+      <div class="two">{num("batCost", "Battery replacement cost", lid="co-batLbl")}{small("batYear", "Replaced in year", "0 = none")}</div>
+      <p class="hint" id="co-batHint"></p></div>
+    <h3 class="sub">Loan</h3>
+    {num("loan", "Loan amount", "Enter 0 if you'll pay in full.")}
+    <div class="two">{small("rate", "Interest rate", "% a year", lid="co-rateLbl")}{small("tenure", "Tenure", "years")}</div>
+    <p class="hint" id="co-emi"></p>
+  </div>
+
+  <div>
+    <div class="verdict" id="coVerdict" aria-live="polite"></div>
+    <div class="actions">
+      <button type="button" class="btn-sm pri" id="coPdf">Download PDF report</button>
+      <button type="button" class="btn-sm" id="coXlsx">Download Excel</button>
+      <button type="button" class="btn-sm btn-ghost" id="coShare">Copy share link</button>
+    </div>
+    <p class="status" id="coStatus" role="status"></p>
+    <div class="stats">
+      <div class="stat"><div class="l">Total cost</div><div class="n" id="coTot">—</div><div class="h" id="coTotH"></div></div>
+      <div class="stat"><div class="l">Per month</div><div class="n" id="coMonth">—</div><div class="h">Over the years you keep it</div></div>
+      <div class="stat"><div class="l">Per km</div><div class="n" id="coKm">—</div><div class="h">Everything included</div></div>
+      <div class="stat"><div class="l">Running cost per km</div><div class="n" id="coRun">—</div><div class="h">Fuel or charging, and service</div></div>
+    </div>
+    <p class="g-callout" id="coBreak"></p>
+    <div class="chartbox">
+      <h2 class="list-h" style="margin:0 0 4px">Cost of owning, if sold that year</h2>
+      <p class="hint" style="margin:0 0 10px">Everything paid so far, plus any loan left, minus the resale value.</p>
+      <div id="coChart"></div>
+      <div class="legend2"><span><i style="background:var(--brand)"></i><span id="coLegA"></span></span><span id="coLegB"><i style="background:var(--leave)"></i><span id="coLegBt"></span></span></div>
+    </div>
+    <h2 class="list-h" id="coDistLbl">At other distances, over the same years</h2>
+    <div class="sens" id="coDist"></div>
+    <a class="next" href="/car-ownership-cost/"><span class="k">Thinking of a car instead?</span><b>See what a petrol, CNG or electric car costs</b><span class="h">The same calculation for cars, with diesel and CNG too.</span></a>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Where the money goes</h2>
+  <div class="tbl-wrap calc-wrap" id="coParts"></div>
+  <h2>Year by year</h2>
+  <div class="tbl-wrap calc-wrap" id="coTable"></div>
+</div></section>
+{related("/two-wheeler-cost-calculator/")}
+<div class="wrap aff-slot" aria-label="Sponsored"></div>
+
+<section style="padding-top:0"><div class="wrap prose">
+  <p class="g-callout"><b>See it worked out:</b> <a href="/guides/petrol-vs-electric-scooter-cost-per-km/">Petrol or electric scooter: the real cost per km</a>, with the break-even distance. Keeping it long? Read <a href="/guides/electric-scooter-battery-replacement-cost/">what a battery replacement costs and when</a>. Wondering about the subsidy? <a href="/guides/electric-scooter-subsidy-2026/">It's still on until March 2028</a>. Buying on EMI? Read <a href="/guides/scooter-on-emi-or-cash/">EMI or cash</a> first. Not sure what electricity to enter? See <a href="/guides/electric-scooter-charging-cost/">what charging adds to your bill</a>. Buying second-hand? <a href="/guides/buying-used-electric-scooter/">Check the battery first</a>.</p>
+  <h2>How the calculator works</h2>
+  <ul>
+    <li><strong>Total cost</strong> is everything you pay (down payment, EMIs, petrol or charging, insurance, service, any battery replacement) plus any loan still owed, minus what you sell it for.</li>
+    <li><strong>Petrol or charging:</strong> your km a month ÷ mileage × price, rising each year by the rate you set. Service rises at the same rate.</li>
+    <li><strong>Battery:</strong> for an electric vehicle, a replacement is paid once, in the year you choose, if that's within the years you keep it.</li>
+    <li><strong>Loan:</strong> the standard reducing-balance EMI, the same as our <a href="/emi-calculator/">EMI calculator</a>. If your lender quotes a flat rate, convert it first: a 7% flat rate over 3 years is about 12.8% reducing.</li>
+    <li><strong>Resale:</strong> the value falls by the same share each year, reaching your estimate at the end. Real two-wheelers lose more in the first year or two.</li>
+    <li><strong>Break-even distance:</strong> only petrol or charging grows with distance, so total cost rises in a straight line with km. Where the two lines cross is the break-even.</li>
+  </ul>
+  <p class="g-callout"><b>Commuting by car today?</b> Compare <a href="/guides/cheapest-way-to-commute-to-office/">car, two-wheeler, metro or cab</a> for the same trip.</p>
+
+  <h2 id="sources">Sources</h2>
+  <p>Petrol: Delhi retail price on 14 November 2026, ₹102.12 a litre (oil marketing companies' daily rates). Subsidy: <a href="https://pmedrive.heavyindustries.gov.in/" rel="noopener">PM E-DRIVE portal</a>, Ministry of Heavy Industries (e-2W terminal date extended to 31 March 2028 by S.O. 4424(E), 10 August 2026; ₹2,500 per kWh, capped at ₹5,000). GST: rates from 22 September 2025 after the 56th GST Council meeting. Third-party insurance: Motor Vehicles (Third Party Insurance Base Premium and Liability) Rules, 2022 (G.S.R. 394(E), 25 May 2022). Battery prices: 2026 replacement quotes of about ₹15,000 to ₹22,000 per kWh reported by battery and EV sites; check your maker's price. Tax: section 132 of the Income-tax Act, 2025. Read <a href="/methodology/">how we check our numbers</a>.</p>
+  <h2>Frequently asked questions</h2>
+  {faq_html(faqs)}
+</div></section>
+<div class="rb-bar" id="coBar" hidden><span id="coBarT"></span><button type="button" class="btn-sm pri" id="coBarBtn">See the result</button></div>
+"""
+    graph = [{"@type": "WebApplication", "name": "Petrol vs Electric Two-Wheeler Cost Calculator", "url": SITE + "/two-wheeler-cost-calculator/", "applicationCategory": "FinanceApplication",
+              "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "inLanguage": "en-IN",
+              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "dateModified": VERIFIED,
+              "description": "The full cost of owning a petrol or electric scooter or motorcycle in India, per month and per km, with battery replacement, a two-vehicle comparison and the break-even distance.", "publisher": {"@id": SITE + "/#org"}},
+             faq_ld(faqs)]
+    body = add_tips(body, "tw", TW_TIPS)
+    return layout("/two-wheeler-cost-calculator/", "Petrol vs Electric Scooter or Bike: Cost Calculator",
+                  "Petrol or electric scooter? The real cost per month and per km: price, fuel or charging, insurance, service, battery and resale. Free calculator.",
+                  body, crumbs=[("/", "Home"), ("/two-wheeler-cost-calculator/", "Two-Wheeler Cost Calculator")], graph=graph,
+                  css=("tool.css",), js=("two-wheeler.js",), og="og-two-wheeler-cost-calculator.png", og_title="Petrol or electric scooter: which costs less?")
+
+TW_TIPS = [
+    ("""<label for="co-price" id="co-priceLbl">On-road price</label>""", "on-road price",
+     "What you pay to ride it away: ex-showroom price, registration and the first insurance. For an electric scooter the PM E-DRIVE subsidy (up to ₹5,000) is already deducted, and many states charge lower or no road tax on EVs."),
+    ("""<label for="co-batCost" id="co-batLbl">Battery replacement cost</label>""", "battery replacement",
+     "What a new battery pack would cost out of warranty. 2026 quotes run about ₹15,000 to ₹22,000 per kWh, so ₹45,000 to ₹66,000 for a 3 kWh pack. Set the year to 0 if the battery warranty covers the years you'll keep it."),
+    ("""<label for="co-insLater" id="co-insLbl">Insurance, later years</label>""", "insurance renewals",
+     "An average renewal premium. Third-party cover for the first 5 years is in the first-year premium; after that, it's renewed each year with the own-damage part, which falls as the vehicle's insured value (IDV) drops."),
+    ("""<label for="co-resalePct" id="co-resaleLbl">Resale value at the end</label>""", "resale value",
+     "The share of the on-road price you expect when you sell. Petrol scooters sell easily; an electric scooter's price depends on its battery health and remaining warranty, so try a lower figure."),
+    ("""<label for="co-rate" id="co-rateLbl">Interest rate</label>""", "the interest rate",
+     "The reducing-balance rate. Some two-wheeler loans quote a flat rate, which looks lower: 7% flat over 3 years is about 12.8% reducing. The loan's Key Facts Statement must show the full annual percentage rate (APR), fees included."),
+    ("""<div class="l">Running cost per km</div>""", "running cost per km",
+     "Petrol or charging plus service, averaged over the years you keep it. Price, insurance, loan interest, battery and the value lost are left out, which is why it's much lower than the full cost per km."),
+]
+
+
+_T11C = {}
+def _t11():
+    if not _T11C: _T11C.update(_num("guide_t11_numbers.js"))
+    return _T11C
+def _lk(v):
+    """₹ in lakh with two decimals, e.g. ₹3.64 lakh; below a lakh, the full amount."""
+    a = abs(v); s = "−" if v < 0 else ""
+    return f"{s}₹{a/1e5:.2f} lakh" if a >= 1e5 else _inr(v)
+_ANANYA = "Ananya, 26, works in Delhi and rides about 1,000 km a month: a 15 km ride to office and back, plus errands. She'll keep the scooter 8 years and pay cash. She's choosing between a 110cc petrol scooter at ₹90,000 on-road and an electric scooter with a 3 kWh battery at ₹1,25,000 on-road, after the subsidy."
+_TW_METHOD = ('From the <a href="/two-wheeler-cost-calculator/">two-wheeler cost calculator</a>\'s own code with Ananya\'s numbers: petrol scooter ₹90,000, 45 km a litre, petrol ₹102.12 (Delhi, 14 November 2026), insurance ₹6,300 then ₹1,800 a year, service ₹4,500 a year, worth 30% after 8 years; '
+              'electric scooter ₹1,25,000, 30 km a unit, electricity ₹8 a unit, insurance ₹7,000 then ₹2,000, service ₹2,500, worth 20% after 8 years, battery replaced in year 6 for ₹45,000 unless stated. Fuel, electricity and service rise 3% a year; no loan unless stated. '
+              'These are examples, not quotes for any model. Read <a href="/methodology/">how we check our numbers</a>.')
+
+def guide_tw_cost():
+    G = _t11(); M = G["main"]; N = G["noBat"]; D = {x["km"]: x for x in G["dist"]}; Y = {x["y"]: x for x in G["years"]}
+    path = "/guides/petrol-vs-electric-scooter-cost-per-km/"
+    toc = [("short-answer", "The short answer"), ("example", "Ananya's two scooters"), ("per-km", "Cost per km: fuel and everything"), ("where", "Where the money goes"),
+           ("distance", "How far you ride decides it"), ("years", "How long you keep it"), ("petrol-wins", "When petrol still wins"), ("check", "Before you buy"), ("method", "How these numbers were worked out")]
+    body = guide_head(path, "An electric scooter costs more in the showroom and far less at the pump. Add the battery, insurance and resale, and here's what each really costs per km, and the distance at which electric pays off.",
+                      "A petrol scooter beside a fuel pump and an electric scooter beside a charging plug, with a rupee-per-km meter").replace("TYPE_LINE", "<span>Delhi prices, 14 Nov 2026</span>")
+    body += f"""
+<div class="wrap g-body prose">
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">At 1,000 km a month for 8 years, the electric scooter costs about <strong>{_lk(M['ev'])}</strong> to own against <strong>{_lk(M['pet'])}</strong> for the petrol one: <strong>{_lk(M['gap'])} less</strong>, even after paying {_inr(G['V']['batCost'])} for a new battery in year 6. That's {_inr(M['evM'])} a month against {_inr(M['petM'])}. Electric comes out ahead above about <strong>{M['be']} km a month</strong>. Below that, the petrol scooter's lower price wins.</p></div>
+<p class="g-cta"><a class="btn" href="/two-wheeler-cost-calculator/">Compare your two scooters</a></p>
+
+<h2 id="example">Ananya's two scooters</h2>
+<p><em>Made-up example.</em> {_ANANYA}</p>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col"></th><th scope="col">Petrol scooter</th><th scope="col">Electric scooter</th></tr></thead><tbody>
+<tr><th scope="row">On-road price</th><td data-l="Petrol">₹90,000</td><td data-l="Electric">₹1,25,000</td></tr>
+<tr><th scope="row">Mileage</th><td data-l="Petrol">45 km a litre</td><td data-l="Electric">30 km a unit (kWh)</td></tr>
+<tr><th scope="row">Fuel or charging, a month</th><td data-l="Petrol">{_inr(G['fuelMonth']['pet'])}</td><td data-l="Electric">{_inr(G['fuelMonth']['ev'])}</td></tr>
+<tr><th scope="row">Insurance, first year</th><td data-l="Petrol">₹6,300</td><td data-l="Electric">₹7,000</td></tr>
+<tr><th scope="row">Service a year</th><td data-l="Petrol">₹4,500</td><td data-l="Electric">₹2,500</td></tr>
+<tr><th scope="row">Worth after 8 years</th><td data-l="Petrol">30% ({_inr(M['petResale'])})</td><td data-l="Electric">20% ({_inr(M['evResale'])})</td></tr>
+</tbody></table></div>
+<p>Why 30 km a unit: a 3 kWh battery takes about 3.3 units from the wall to charge fully (chargers lose about a tenth), and about 100 km of real-world range from a charge gives 30 km a unit. Check your own scooter's real range, not the certified figure.</p>
+
+<h2 id="per-km">Cost per km: fuel and everything</h2>
+<ul>
+  <li><strong>Fuel alone:</strong> petrol at ₹102.12 ÷ 45 km = <strong>₹{G['fuelKm']['pet']:.2f} a km</strong>. Electricity at ₹8 ÷ 30 km = <strong>₹{G['fuelKm']['ev']:.2f} a km</strong>. That's about 8 times cheaper, and the gap that makes everything else work.</li>
+  <li><strong>Running cost</strong> (fuel or charging plus service, averaged over 8 years): ₹{M['petRun']:.2f} a km for petrol, ₹{M['evRun']:.2f} for electric.</li>
+  <li><strong>Everything</strong> (price less resale, insurance, service, battery): <strong>₹{M['petKm']:.2f} a km</strong> for petrol, <strong>₹{M['evKm']:.2f}</strong> for electric.</li>
+</ul>
+
+<h2 id="where">Where the money goes</h2>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">Over 8 years</th><th scope="col">Petrol</th><th scope="col">Electric</th></tr></thead><tbody>
+<tr><th scope="row">Value lost (price − resale)</th><td data-l="Petrol">{_inr(M['petParts']['depreciation'])}</td><td data-l="Electric">{_inr(M['evParts']['depreciation'])}</td></tr>
+<tr><th scope="row">Fuel or charging</th><td data-l="Petrol">{_inr(M['petParts']['fuel'])}</td><td data-l="Electric">{_inr(M['evParts']['fuel'])}</td></tr>
+<tr><th scope="row">Insurance</th><td data-l="Petrol">{_inr(M['petParts']['ins'])}</td><td data-l="Electric">{_inr(M['evParts']['ins'])}</td></tr>
+<tr><th scope="row">Service and repairs</th><td data-l="Petrol">{_inr(M['petParts']['service'])}</td><td data-l="Electric">{_inr(M['evParts']['service'])}</td></tr>
+<tr><th scope="row">Battery replacement</th><td data-l="Petrol">—</td><td data-l="Electric">{_inr(M['evParts']['battery'])}</td></tr>
+<tr><th scope="row"><b>Total</b></th><td data-l="Petrol"><b>{_inr(M['pet'])}</b></td><td data-l="Electric"><b>{_inr(M['ev'])}</b></td></tr>
+</tbody></table></div>
+<p>For the petrol scooter, petrol is two-thirds of the cost. For the electric one, the biggest costs are the value it loses and the battery. If the battery lasts the 8 years or the warranty covers it, the electric scooter costs {_lk(N['ev'])}, and wins above about {N['be']} km a month. Read <a href="/guides/electric-scooter-battery-replacement-cost/">what a battery replacement costs and when</a>.</p>
+
+<h2 id="distance">How far you ride decides it</h2>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">km a month (8 years)</th><th scope="col">Petrol</th><th scope="col">Electric</th><th scope="col">Cheaper</th></tr></thead><tbody>
+""" + "".join(f'<tr><th scope="row">{km:,}</th><td data-l="Petrol">{_lk(D[km]["pet"])} (₹{D[km]["petKm"]:.2f}/km)</td><td data-l="Electric">{_lk(D[km]["ev"])} (₹{D[km]["evKm"]:.2f}/km)</td><td data-l="Cheaper">{"Electric, by " + _lk(D[km]["gap"]) if D[km]["gap"] > 0 else "Petrol, by " + _lk(-D[km]["gap"])}</td></tr>' for km in (300, 500, 1000, 1500, 2000)) + f"""
+</tbody></table></div>
+<p>The price gap and the battery are fixed costs; the saving grows with every km. At 300 km a month (10 km a day) the two cost about the same. Every 1,000 km a month more saves about {_lk(D[2000]['gap'] - D[1000]['gap'])} over 8 years.</p>
+
+<h2 id="years">How long you keep it</h2>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">Kept for (1,000 km a month)</th><th scope="col">Petrol</th><th scope="col">Electric</th></tr></thead><tbody>
+""" + "".join(f'<tr><th scope="row">{y} years</th><td data-l="Petrol">{_lk(Y[y]["pet"])} (worth {Y[y]["resP"]}%)</td><td data-l="Electric">{_lk(Y[y]["ev"])} (worth {Y[y]["resE"]}%)</td></tr>' for y in (3, 5, 8, 10)) + f"""
+</tbody></table></div>
+<p>Even sold after 3 years, the electric scooter is {_lk(Y[3]['gap'])} cheaper here: the fuel saving of about {_inr(G['fuelMonth']['pet'] - G['fuelMonth']['ev'])} a month repays the ₹35,000 price gap in about 18 months. Resale values are examples; electric ones are less settled, so the table assumes they fall faster.</p>
+
+<h2 id="petrol-wins">When petrol still wins</h2>
+<ul>
+  <li><strong>You ride little:</strong> below about {M['be']} km a month with a battery replacement counted, the cheaper petrol scooter costs less.</li>
+  <li><strong>You can't charge at home:</strong> charging only at public points at ₹20 a unit raises the electric scooter's cost to {_lk(G['public']['ev'])}; still {_lk(G['public']['gap'])} less than petrol at 1,000 km, but break-even moves up to about {G['public']['be']} km a month.</li>
+  <li><strong>Resale collapses:</strong> if the electric scooter is worth only 5% after 8 years, it still costs {_lk(G['lowResale']['ev'])}, {_lk(G['lowResale']['gap'])} less than petrol at 1,000 km a month.</li>
+  <li><strong>Long rides with no charging stop:</strong> range, not money, may decide it. Check the real range against your longest regular trip, with a margin for winter and wear.</li>
+</ul>
+
+<h2 id="check">Before you buy</h2>
+<ol class="g-check">
+  <li><strong>Get the on-road price in writing</strong> for both, with insurance itemised. For an electric scooter, check the PM E-DRIVE subsidy (up to ₹5,000) is shown: <a href="/guides/electric-scooter-subsidy-2026/">it's still on until 31 March 2028</a>.</li>
+  <li><strong>Read the battery warranty:</strong> years, km and the health it guarantees. A longer warranty can be worth more than a lower price.</li>
+  <li><strong>Check where you'll charge</strong> and at what rate: <a href="/guides/electric-scooter-charging-cost/">what charging adds to your electricity bill</a>.</li>
+  <li><strong>Use your real distance</strong> and your city's petrol price in the <a href="/two-wheeler-cost-calculator/">calculator</a>.</li>
+  <li><strong>Buying on EMI?</strong> Read <a href="/guides/scooter-on-emi-or-cash/">EMI or cash</a>: a flat rate can hide the real cost.</li>
+</ol>
+<p>Comparing a scooter with your car or the metro? See <a href="/guides/cheapest-way-to-commute-to-office/">the cheapest way to commute to office</a>, or the <a href="/car-ownership-cost/">car ownership cost calculator</a>.</p>
+
+<h2 id="method">How these numbers were worked out</h2>
+<p>{_TW_METHOD} Sales: India sold over 21.4 million two-wheelers in FY26, and a record 1.4 million electric ones were registered (Vahan, as reported by Autocar India and Autocar Professional).</p>
+<p class="g-note">This article is for information. Prices, mileage, range and resale values vary by model, city and how you ride.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "Petrol or electric scooter: the real cost per km", body, "Petrol or electric scooter")
+
+def guide_tw_battery():
+    G = _t11(); B = {x["k"]: x for x in G["bat"]}; W = G["batWarranty"]; LK = {x["k"]: x for x in G["batLowKm"]}
+    path = "/guides/electric-scooter-battery-replacement-cost/"
+    toc = [("short-answer", "The short answer"), ("cost", "What a new battery costs"), ("when", "When you might need one"), ("warranty", "What the warranty covers"),
+           ("maths", "Does it change petrol vs electric?"), ("longer", "Make the battery last longer"), ("used", "Buying or selling a used one"), ("method", "How these numbers were worked out")]
+    body = guide_head(path, "The battery is the most expensive part of an electric scooter, and the cost most buyers forget. Here's what a replacement costs in 2026, when you might need one, and whether it changes the case for going electric.",
+                      "An electric scooter battery pack with a price tag, a health meter and a warranty shield").replace("TYPE_LINE", "<span>Two-wheeler cost calculator</span>")
+    body += f"""
+<div class="wrap g-body prose">
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">A replacement pack was quoted at about <strong>₹15,000 to ₹22,000 per kWh</strong> in 2026: <strong>₹45,000 to ₹66,000</strong> for a common 3 kWh scooter battery. Inside the warranty, it costs you nothing. Even paying {_inr(45000)} in year 6, our example electric scooter is {_lk(B['y6']['gap'])} cheaper than a petrol one over 8 years at 1,000 km a month; the battery moves the break-even from about {B['none']['be']} to {B['y6']['be']} km a month.</p></div>
+<p class="g-cta"><a class="btn" href="/two-wheeler-cost-calculator/">Add a battery to your comparison</a></p>
+
+<h2 id="cost">What a new battery costs</h2>
+<ul>
+  <li><strong>Priced by size:</strong> a battery's cost follows its capacity in kWh (units). 2026 quotes from battery and EV sites run about ₹15,000 to ₹22,000 per kWh, and have been falling as cells are made in India.</li>
+  <li><strong>For common scooters:</strong> 2 to 4 kWh packs mean roughly ₹35,000 to ₹90,000. Bigger packs on long-range models can cost more than a budget petrol scooter.</li>
+  <li><strong>Makers don't publish rate cards:</strong> ask the dealer for the out-of-warranty price for your exact model before you buy, and note it with your invoice.</li>
+</ul>
+
+<h2 id="when">When you might need one</h2>
+<ul>
+  <li><strong>Batteries fade, they rarely just die.</strong> Range drops slowly with charge cycles and age. A pack is usually treated as worn out at around 70% of its original capacity: a 100 km range becomes about 70 km.</li>
+  <li><strong>Whether you need a new one depends on your ride.</strong> If 70 km is still double your daily ride, you may never replace it before you sell. If you need the full range, you'll replace it sooner.</li>
+  <li><strong>Heat, full charges and deep discharges</strong> age a battery faster; gentle use ages it slower. There's no fixed year, which is why the calculator lets you choose.</li>
+</ul>
+
+<h2 id="warranty">What the warranty covers</h2>
+<ul>
+  <li><strong>Read two limits:</strong> years and km, "whichever comes first". Standard battery warranties are often 3 years with a km cap; some makers now include or sell 8 years and 80,000 km.</li>
+  <li><strong>Read what counts as a failure:</strong> the better warranties promise a minimum health, often 70%, over the period. Others cover only defects, not normal fading.</li>
+  <li><strong>Paid extensions</strong> of 8 years or 80,000 km cost about ₹8,000 to ₹10,000 on some models. In our example, paying ₹9,000 more for one instead of a ₹45,000 replacement makes the electric scooter {_lk(W['ev'])} over 8 years, {_inr(B['y6']['ev'] - W['ev'])} less than paying for the new battery.</li>
+  <li><strong>Check it's transferable:</strong> a warranty that passes to the next owner helps the resale price.</li>
+</ul>
+
+<h2 id="maths">Does it change petrol vs electric?</h2>
+<p><em>Made-up example.</em> {_ANANYA} Here's her 8-year total with different battery outcomes, against {_lk(B['none']['pet'])} for the petrol scooter:</p>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">Battery</th><th scope="col">Electric, 8 years</th><th scope="col">Cheaper than petrol by</th><th scope="col">Break-even</th></tr></thead><tbody>
+<tr><th scope="row">Lasts, or covered by warranty</th><td data-l="Electric">{_lk(B['none']['ev'])}</td><td data-l="Cheaper by">{_lk(B['none']['gap'])}</td><td data-l="Break-even">{B['none']['be']} km a month</td></tr>
+<tr><th scope="row">₹45,000 in year 6</th><td data-l="Electric">{_lk(B['y6']['ev'])}</td><td data-l="Cheaper by">{_lk(B['y6']['gap'])}</td><td data-l="Break-even">{B['y6']['be']} km a month</td></tr>
+<tr><th scope="row">₹70,000 in year 4</th><td data-l="Electric">{_lk(B['y4hi']['ev'])}</td><td data-l="Cheaper by">{_lk(B['y4hi']['gap'])}</td><td data-l="Break-even">{B['y4hi']['be']} km a month</td></tr>
+<tr><th scope="row">₹90,000 in year 5 (big pack)</th><td data-l="Electric">{_lk(B['two']['ev'])}</td><td data-l="Cheaper by">{_lk(B['two']['gap'])}</td><td data-l="Break-even">{B['two']['be']} km a month</td></tr>
+</tbody></table></div>
+<p>At 1,000 km a month the fuel saving is so large that even an expensive battery doesn't flip the answer. It matters more if you ride less: at 500 km a month, a ₹45,000 replacement cuts the electric scooter's lead from {_lk(LK['none']['gap'])} to {_inr(LK['y6']['gap'])}.</p>
+
+<h2 id="longer">Make the battery last longer</h2>
+<ul>
+  <li><strong>Charge between about 20% and 80%</strong> for daily use, if your scooter lets you set a limit; charge to full before a long ride.</li>
+  <li><strong>Avoid heat:</strong> park in shade, and don't charge right after a hard ride in summer.</li>
+  <li><strong>Use the maker's charger</strong> and keep the software updated; updates often change how the battery is managed.</li>
+  <li><strong>Don't leave it flat</strong> for weeks. If you won't ride for a while, store it about half charged.</li>
+</ul>
+
+<h2 id="used">Buying or selling a used one</h2>
+<ul>
+  <li><strong>Ask for the battery's state of health</strong> (most scooters show it in the app or at the service centre) and the remaining warranty.</li>
+  <li><strong>Price it in:</strong> a used electric scooter with a tired battery is worth its price minus most of a new pack. That's why their resale is lower and less certain than petrol scooters'.</li>
+  <li><strong>Selling soon after a replacement</strong> helps the price; keep the invoice.</li>
+  <li><strong>Buying one?</strong> See <a href="/guides/buying-used-electric-scooter/">the checks before you pay</a>.</li>
+</ul>
+
+<h2 id="method">How these numbers were worked out</h2>
+<p>{_TW_METHOD} The paid warranty case adds ₹9,000 to the price and counts no replacement. Battery prices: 2026 replacement estimates of ₹15,000 to ₹22,000 per kWh published by battery and EV sites (such as Maxwell Energy and EVSelect); warranty terms from makers' published warranty pages. Check your own model's prices and terms.</p>
+<p class="g-note">This article is for information. Battery life, prices and warranty terms vary by model and maker.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "Electric scooter battery replacement: cost and when", body, "Battery replacement cost")
+
+def guide_tw_subsidy():
+    G = _t11(); S = G["sub"]; NS = G["noSub"]; M = G["main"]
+    path = "/guides/electric-scooter-subsidy-2026/"
+    def L(u, t): return f'<a href="{u}" rel="noopener">{t}</a>'
+    toc = [("short-answer", "The short answer"), ("confusion", "Didn't it end on 31 July?"), ("how-much", "How much you get"), ("who", "Who and what qualifies"),
+           ("how", "How you get it at the dealer"), ("matter", "Does ₹5,000 change the decision?"), ("state", "State incentives and road tax"), ("method", "Sources")]
+    body = guide_head(path, "Many sites say the electric scooter subsidy ended on 31 July 2026. It didn't: it was extended to March 2028. Here's what you get, how the dealer applies it, and why it matters less than you'd think.",
+                      "An electric scooter with a ₹5,000 discount tag and a calendar showing March 2028").replace("TYPE_LINE", "<span>Two-wheeler cost calculator</span>")
+    body += f"""
+<div class="wrap g-body prose">
+<p class="hint" style="margin:0 0 12px"><b>Verified on 28 November 2026</b> against the PM E-DRIVE portal of the Ministry of Heavy Industries.</p>
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">Yes, there's still a central subsidy. Under <strong>PM E-DRIVE</strong>, an electric two-wheeler registered up to <strong>31 March 2028</strong> gets <strong>₹2,500 per kWh of battery, capped at ₹5,000</strong>, while the scheme's money lasts. The dealer takes it off the price after an Aadhaar face check; you don't apply anywhere. ₹5,000 is about {G['subMonths']} months of fuel saving at 1,000 km a month, so it helps, but it doesn't decide petrol vs electric.</p></div>
+<p class="g-cta"><a class="btn" href="/two-wheeler-cost-calculator/">Compare petrol and electric</a></p>
+
+<h2 id="confusion">Didn't it end on 31 July?</h2>
+<ul>
+  <li><strong>March 2026:</strong> the electric two-wheeler part of PM E-DRIVE was due to end on 31 March 2026, and was extended by four months to 31 July 2026.</li>
+  <li><strong>31 July 2026:</strong> it lapsed, and many articles reported it as ended.</li>
+  <li><strong>10 August 2026:</strong> an amendment (notification S.O. 4424(E)) extended it to <strong>31 March 2028</strong>, raised the two-wheeler budget to ₹2,767 crore and the number of vehicles covered to 45,79,120. The {L("https://pmedrive.heavyindustries.gov.in/", "PM E-DRIVE portal")} now says the scheme period runs to 31 March 2028.</li>
+  <li><strong>Fund-limited:</strong> the scheme can close a segment early if its money runs out, so it isn't guaranteed until the last day.</li>
+</ul>
+
+<h2 id="how-much">How much you get</h2>
+<p>₹2,500 per kWh of battery capacity, up to ₹5,000 a vehicle, and never more than 15% of the ex-factory price:</p>
+<div class="g-scroll"><table class="g-tbl"><thead><tr><th scope="col">Battery</th><th scope="col">Subsidy</th></tr></thead><tbody>
+""" + "".join(f'<tr><th scope="row">{s["kwh"]:g} kWh</th><td>{_inr(s["amt"])}</td></tr>' for s in S) + f"""
+</tbody></table></div>
+<p>Almost every scooter with a 2 kWh battery or bigger gets the full ₹5,000. It was ₹5,000 per kWh, capped at ₹10,000, for vehicles registered in 2024-25.</p>
+
+<h2 id="who">Who and what qualifies</h2>
+<ul>
+  <li><strong>The vehicle:</strong> an approved model with an advanced (lithium-type) battery and an ex-factory price up to ₹1.5 lakh, sold by a registered dealer. Ask the dealer if the model is on the scheme.</li>
+  <li><strong>You:</strong> only one electric two-wheeler per person gets it, checked through Aadhaar and the mobile number linked to it.</li>
+  <li><strong>Personal or business use:</strong> both privately and commercially registered two-wheelers qualify.</li>
+</ul>
+
+<h2 id="how">How you get it at the dealer</h2>
+<ol class="g-check">
+  <li><strong>The dealer runs an Aadhaar face check</strong> on the PM E-DRIVE app when you buy.</li>
+  <li><strong>You get an e-voucher</strong>: a download link is sent by SMS to your Aadhaar-linked mobile number.</li>
+  <li><strong>You sign it and give it to the dealer</strong>, who signs and uploads it.</li>
+  <li><strong>The subsidy comes off your invoice.</strong> The maker claims it back from the government; you don't wait for a refund.</li>
+  <li><strong>Check the invoice</strong> shows the subsidy, and keep the signed e-voucher with your papers.</li>
+</ol>
+
+<h2 id="matter">Does ₹5,000 change the decision?</h2>
+<p><em>Made-up example.</em> {_ANANYA}</p>
+<ul>
+  <li><strong>With the subsidy</strong> (₹1,25,000): the electric scooter costs {_lk(M['ev'])} over 8 years, {_lk(M['gap'])} less than petrol, and wins above about {M['be']} km a month.</li>
+  <li><strong>Without it</strong> (₹1,30,000): {_lk(NS['ev'])}, still {_lk(NS['gap'])} less than petrol, and wins above about {NS['be']} km a month.</li>
+  <li><strong>The bigger tax difference is GST:</strong> since 22 September 2025, electric two-wheelers carry 5% GST against 18% for petrol ones up to 350cc (40% above 350cc). It's already in the showroom price, and it's worth more than the subsidy on most scooters.</li>
+</ul>
+<p>So don't rush a purchase, or pick a model you don't want, to catch ₹5,000. The fuel saving, the battery warranty and the resale value move the total far more. See <a href="/guides/petrol-vs-electric-scooter-cost-per-km/">the full cost per km</a>.</p>
+
+<h2 id="state">State incentives and road tax</h2>
+<ul>
+  <li><strong>Road tax and registration:</strong> many states charge lower or no road tax on electric vehicles, which shows up in the on-road price.</li>
+  <li><strong>State subsidies</strong> come and go with each state's EV policy, sometimes with a scrapping bonus for an old two-wheeler. Check your state transport department's site, not a dealer's poster.</li>
+</ul>
+
+<h2 id="method">Sources</h2>
+<p>Ministry of Heavy Industries, {L("https://pmedrive.heavyindustries.gov.in/", "PM E-DRIVE portal")} (scheme period to 31 March 2028; amendment S.O. 4424(E), 10 August 2026; e-2W allocation ₹2,767 crore for 45,79,120 vehicles) and FAQs (one vehicle per individual; Aadhaar authentication); PIB, 8 August 2025 (earlier terminal date of 31 March 2026); PIB scheme note on the Aadhaar-authenticated e-voucher; incentive of ₹2,500 per kWh capped at ₹5,000 or 15% of the ex-factory price, and ex-factory limit of ₹1.5 lakh, as notified and reported by Autocar India (12 August 2026). GST rates from 22 September 2025, 56th GST Council. Example numbers from the <a href="/two-wheeler-cost-calculator/">two-wheeler cost calculator</a>; read <a href="/methodology/">how we check our numbers</a>.</p>
+<p class="g-note">For information. Scheme rules can change by notification; confirm the subsidy on your invoice with the dealer.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "Electric scooter subsidy 2026: still on until March 2028", body, "Electric scooter subsidy")
+
+def guide_tw_emi():
+    G = _t11(); E = {x["rt"]: x for x in G["emi"]}; F = G["flat"]; FD = {x["sl"]: x for x in G["fd"]}; LC = {x["sl"]: x for x in G["loanVsCash"]}; Z = G["zero"]; WL = G["withLoan"]; M = G["main"]
+    path = "/guides/scooter-on-emi-or-cash/"
+    toc = [("short-answer", "The short answer"), ("cost", "What the loan costs"), ("flat", "Flat rate: the number that looks smaller"), ("fees", "Fees and \"0% EMI\" offers"),
+           ("cash", "Cash, and the interest you give up"), ("when", "When a loan makes sense"), ("check", "Before you sign"), ("method", "How these numbers were worked out")]
+    body = guide_head(path, "Most two-wheelers are sold on EMI, and the dealer's finance desk makes it look easy. Here's what a scooter loan really costs, how a flat rate hides it, and when paying cash is better.",
+                      "A scooter on a scale balanced between an EMI calendar and a stack of cash").replace("TYPE_LINE", "<span>Two-wheeler cost calculator</span>")
+    body += f"""
+<div class="wrap g-body prose">
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">A ₹1 lakh two-wheeler loan at 12% for 3 years is an EMI of <strong>{_inr(E[12]['emi'])}</strong> and <strong>{_inr(E[12]['interest'])}</strong> in interest. Paying cash from an FD instead gives up about {_inr(FD[30]['gain'])} to {_inr(FD[20]['gain'])} of after-tax interest, so the loan costs you roughly <strong>{_inr(LC[20]['extra'])} to {_inr(LC[30]['extra'])} more</strong> once a 2% fee is added. If you have the cash without touching your emergency fund, pay cash. Never compare a flat rate with a bank's reducing rate: 7% flat is about {F['eff']}%.</p></div>
+<p class="g-cta"><a class="btn" href="/emi-calculator/">Work out your EMI</a></p>
+
+<h2 id="cost">What the loan costs</h2>
+<p><em>Made-up example.</em> {_ANANYA} Instead of cash, she could pay ₹25,000 down and borrow ₹1,00,000 for 3 years. Two-wheeler loans in 2026 range from about 10% to well over 20% a year, depending on the lender and your credit score:</p>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">Rate (reducing)</th><th scope="col">EMI</th><th scope="col">Total interest</th></tr></thead><tbody>
+""" + "".join(f'<tr><th scope="row">{rt}%</th><td data-l="EMI">{_inr(E[rt]["emi"])}</td><td data-l="Interest">{_inr(E[rt]["interest"])}</td></tr>' for rt in (10, 12, 15, 18)) + f"""
+</tbody></table></div>
+<p>Over 8 years of owning the electric scooter, a loan like this at 12% adds {_inr(WL['evParts']['interest'])} of interest, taking her total from {_lk(M['ev'])} to {_lk(WL['ev'])}. Some banks knock 0.5% off the rate for an electric two-wheeler; ask.</p>
+
+<h2 id="flat">Flat rate: the number that looks smaller</h2>
+<ul>
+  <li><strong>Reducing rate</strong> (banks, most lenders): interest each month is on what you still owe, so it falls as you repay. Our <a href="/emi-calculator/">EMI calculator</a> uses this.</li>
+  <li><strong>Flat rate</strong> (common at some dealers and finance companies): interest is on the full loan for the whole tenure. 7% flat on ₹1 lakh for 3 years is ₹21,000 of interest and an EMI of {_inr(F['emi'])}.</li>
+  <li><strong>The same loan as a reducing rate is about {F['eff']}%.</strong> A rule of thumb: a flat rate is close to double the reducing rate for the same EMI.</li>
+  <li><strong>Ask for the APR.</strong> Since 1 October 2024, the RBI has required every bank and NBFC to give retail borrowers a Key Facts Statement with the annual percentage rate: interest plus all fees, as one yearly figure. Compare offers on that number.</li>
+</ul>
+
+<h2 id="fees">Fees and "0% EMI" offers</h2>
+<ul>
+  <li><strong>Processing fees</strong> of 1% to 2.5% of the loan are common. A 2% fee on a ₹1 lakh loan at 12% takes the real cost to about {G['fee']['apr']}% a year.</li>
+  <li><strong>"0% EMI" isn't free</strong> if it comes with a fee or costs you a cash discount. ₹3,000 in fees plus a ₹4,000 discount given up on a ₹1 lakh, 3-year plan works out to about {Z['apr']}% a year: cheaper than most loans, but not zero.</li>
+  <li><strong>Insurance or extended warranty</strong> added to the loan raises what you borrow, and the interest on it.{(' From 1 January 2027, RBI rules stop lenders from making you buy insurance from a particular insurer to get a loan: <a href="/guides/forced-insurance-with-loan-rbi-rules/">what changes</a>.' if "t9" in RELEASED else '')}</li>
+  <li><strong>Foreclosure:</strong> check the charge for paying off early, in case a bonus arrives.</li>
+</ul>
+
+<h2 id="cash">Cash, and the interest you give up</h2>
+<p>Paying ₹1 lakh in cash isn't free either: that money could have stayed in an FD. At 7% for 3 years, the interest after tax would be about:</p>
+<ul>
+  <li><strong>20% slab:</strong> {FD[20]['net']:.2f}% a year after tax, about {_inr(FD[20]['gain'])}.</li>
+  <li><strong>30% slab:</strong> {FD[30]['net']:.2f}% a year after tax, about {_inr(FD[30]['gain'])}.</li>
+</ul>
+<p>Against {_inr(E[12]['interest'])} of loan interest and a ₹2,000 fee, the loan costs {_inr(LC[20]['extra'])} to {_inr(LC[30]['extra'])} more than paying cash. The higher your tax slab, the more cash wins, because FD interest is taxed and loan interest on a personal two-wheeler can't be deducted under either regime.</p>
+
+<h2 id="when">When a loan makes sense</h2>
+<ul>
+  <li><strong>Paying cash would empty your emergency fund.</strong> Keep three to six months of expenses aside; a small loan is cheaper than a crisis on a credit card.</li>
+  <li><strong>The rate is genuinely low</strong> (an APR near what your savings earn after tax), with no fee.</li>
+  <li><strong>You need the scooter to start a job</strong> and will be paid before the first EMI. Keep the tenure short.</li>
+  <li><strong>Not to afford a pricier model.</strong> If the EMI is the only way you can buy it, the cheaper one is probably the better buy. Budgeting a first salary? See <a href="/guides/first-salary-budget/">your first salary budget</a>.</li>
+</ul>
+
+<h2 id="check">Before you sign</h2>
+<ol class="g-check">
+  <li><strong>Get the Key Facts Statement</strong> and compare the APR, not the headline rate.</li>
+  <li><strong>Ask whether the rate is flat or reducing.</strong> If flat, convert it.</li>
+  <li><strong>Check your own bank's offer:</strong> it's often cheaper than the dealer's tie-up.</li>
+  <li><strong>Read the fees:</strong> processing, documentation, foreclosure, late payment.</li>
+  <li><strong>Put the EMI in your budget</strong> with the running costs, then compare the total in the <a href="/two-wheeler-cost-calculator/">two-wheeler cost calculator</a> (loan amount and rate are inputs).</li>
+</ol>
+
+<h2 id="method">How these numbers were worked out</h2>
+<p>EMIs use the standard reducing-balance formula, the same as the <a href="/emi-calculator/">EMI calculator</a>; effective rates for the flat rate, the fee and the "0% EMI" offer are the reducing rates that give the same EMI on the money actually received, over 36 months. FD: 7% a year compounded quarterly, taxed at 20% or 30% plus 4% cess. Rates on two-wheeler loans from lenders' published rate pages in 2026. RBI circular RBI/2024-25/18, Key Facts Statement for Loans and Advances, 15 April 2024 (applies to new retail loans from 1 October 2024). Tax: no deduction for personal two-wheeler loan interest; section 132 of the Income-tax Act, 2025 applied only to EV loans sanctioned from 1 April 2019 to 31 March 2023. {_TW_METHOD}</p>
+<p class="g-note">This article is for information. Loan offers vary by lender and borrower; read the Key Facts Statement before you sign.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "Scooter on EMI or cash? What the loan really costs", body, "Scooter on EMI or cash")
+
+
+def guide_tw_charging():
+    G = _t11(); C = {x["km"]: x for x in G["chg"]}; F = G["fullCharge"]; PM = dict(zip((500, 1000, 1500), G["petMonth"]))
+    path = "/guides/electric-scooter-charging-cost/"
+    def L(u, t): return f'<a href="{u}" rel="noopener">{t}</a>'
+    toc = [("short-answer", "The short answer"), ("work-out", "Work out your own cost"), ("table", "A month's charging, by distance and rate"), ("your-rate", "Your real rate is your top slab"),
+           ("subsidy", "Watch for subsidy limits"), ("ev-meter", "A separate EV meter"), ("public", "Charging away from home"), ("safely", "Charging safely at home"), ("method", "How these numbers were worked out")]
+    body = guide_head(path, "Charging an electric scooter at home costs a fraction of petrol. But the extra units land at the top of your bill, where the rate is highest. Here's how to work out what it really adds.",
+                      "An electric scooter plugged into a home socket beside an electricity meter and a monthly bill").replace("TYPE_LINE", "<span>Two-wheeler cost calculator</span>")
+    body += f"""
+<div class="wrap g-body prose">
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">Riding 1,000 km a month at about 30 km a unit uses about <strong>{C[1000]['units']} units</strong> of electricity. At ₹4.50 to ₹9 a unit that's <strong>{_inr(C[1000]['rates'][0])} to {_inr(C[1000]['rates'][2])} a month</strong>, against about {_inr(PM[1000])} of petrol for the same distance. A full charge of a 3 kWh battery takes about {F['units']} units: {_inr(F['cost'][0])} to {_inr(F['cost'][2])}. Use the rate of your top slab with surcharges, not the first slab on your bill.</p></div>
+<p class="g-cta"><a class="btn" href="/two-wheeler-cost-calculator/">Compare with petrol</a></p>
+
+<h2 id="work-out">Work out your own cost</h2>
+<ol class="g-check">
+  <li><strong>Units a month</strong> = km a month ÷ km per unit. Take km per unit from your own riding: real range ÷ units for a full charge.</li>
+  <li><strong>Units for a full charge</strong> are a little more than the battery size, because the charger loses some power as heat: about 3.3 units for a 3 kWh battery.</li>
+  <li><strong>Rate per unit</strong> = the energy charge of your highest slab, plus your state's surcharges and electricity duty. Divide last month's bill by its units only if you don't know your slab; that average understates the cost.</li>
+  <li><strong>Cost a month</strong> = units × rate. Put the rate into the <a href="/two-wheeler-cost-calculator/">two-wheeler cost calculator</a> as the electricity price.</li>
+</ol>
+
+<h2 id="table">A month's charging, by distance and rate</h2>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">km a month</th><th scope="col">Units</th><th scope="col">₹4.50 a unit</th><th scope="col">₹7</th><th scope="col">₹9</th><th scope="col">₹20 (public)</th><th scope="col">Petrol</th></tr></thead><tbody>
+""" + "".join(f'<tr><th scope="row">{km:,}</th><td data-l="Units">{C[km]["units"]}</td><td data-l="₹4.50">{_inr(C[km]["rates"][0])}</td><td data-l="₹7">{_inr(C[km]["rates"][1])}</td><td data-l="₹9">{_inr(C[km]["rates"][2])}</td><td data-l="₹20 public">{_inr(C[km]["rates"][3])}</td><td data-l="Petrol">{_inr(PM[km])}</td></tr>' for km in (500, 1000, 1500)) + f"""
+</tbody></table></div>
+<p>Even paying ₹20 a unit at public chargers, charging costs less than a third of petrol at 45 km a litre and ₹102.12. The scooter's price, battery and resale decide the rest: see <a href="/guides/petrol-vs-electric-scooter-cost-per-km/">the full cost per km</a>.</p>
+
+<h2 id="your-rate">Your real rate is your top slab</h2>
+<ul>
+  <li><strong>Domestic tariffs rise with use.</strong> In Delhi, the energy charge is ₹3 a unit up to 200 units a month, ₹4.50 for 201 to 400, ₹6.50 for 401 to 800, ₹7 for 801 to 1,200 and ₹8 above that (DERC tariff, 2025-26).</li>
+  <li><strong>Charging adds units at the top.</strong> A home already using 500 units pays the 401–800 rate on every unit the scooter adds, not the ₹3 of the first slab.</li>
+  <li><strong>Surcharges add more.</strong> Delhi's power purchase adjustment charge (PPAC) was about 36% to 41% of energy charges in June 2026, depending on the company, so a ₹6.50 unit costs nearer ₹9 with tax. Other states add their own fuel surcharges and electricity duty.</li>
+  <li><strong>So use ₹7 to ₹9</strong> for a typical city home in a middle or high slab, and less only if your bill really stays in a low slab with the scooter's units added.</li>
+</ul>
+
+<h2 id="subsidy">Watch for subsidy limits</h2>
+<p>Some states give free or cheaper power up to a set number of units. In Delhi, homes using up to 200 units a month get free electricity and those using 201 to 400 get a 50% subsidy. If your home is near a limit, the scooter's 20 to 50 units can push you over it, and the extra cost can be much more than the units alone. Check your state's rule and last year's bills before you assume charging is nearly free.</p>
+
+<h2 id="ev-meter">A separate EV meter</h2>
+<ul>
+  <li><strong>Some states have a special EV tariff</strong>, lower than domestic rates, for a separately metered charging point. In Delhi, the rate for electricity through such EV charging points is ₹4.50 a unit before taxes.</li>
+  <li><strong>It needs its own connection</strong> and an application to your power company, so it suits a home with a parking spot more than a scooter charged from a flat's socket.</li>
+  <li><strong>It also keeps the scooter's units off your domestic slabs</strong>, which matters most for a home near a subsidy limit.</li>
+</ul>
+
+<h2 id="public">Charging away from home</h2>
+<ul>
+  <li><strong>Public and company chargers cost more:</strong> about ₹11 to ₹20 a unit at public points, depending on the operator and speed.</li>
+  <li><strong>GST of 18% applies</strong> to charging at public stations, because it's treated as a service, not a sale of electricity.</li>
+  <li><strong>Office charging:</strong> if your employer lets you charge free, that's a real saving; if your society bills a common charger, ask the rate before you rely on it.</li>
+</ul>
+
+<h2 id="safely">Charging safely at home</h2>
+<ul>
+  <li><strong>Use the charger that came with the scooter</strong>, plugged into a properly earthed socket, not an extension board.</li>
+  <li><strong>Don't charge in a closed room or a stairwell</strong>, and don't leave it charging for days.</li>
+  <li><strong>In a flat, ask your society</strong> before running a cable to the parking; many have rules for charging points.</li>
+</ul>
+
+<h2 id="method">How these numbers were worked out</h2>
+<p>Units = km ÷ 30 km a unit (about 100 km of real range from a 3 kWh battery that takes about 3.3 units from the wall). Petrol: 45 km a litre at ₹102.12 (Delhi, 14 November 2026). Delhi slabs: DERC domestic tariff for 2025-26; PPAC rates for June 2026 as published by BSES Rajdhani, BSES Yamuna and Tata Power-DDL; subsidy as continued by the Delhi Cabinet for 2025-26; EV charging point tariff from {L("https://tatapower-ddl.com/corporate/ev-offering-overview", "Tata Power-DDL")}. Public charging rates and GST from operator and industry reports. Read <a href="/methodology/">how we check our numbers</a>.</p>
+<p class="g-note">For information. Tariffs, surcharges and subsidies change; check your power company's latest tariff and your own bill.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "Electric scooter charging cost: what it adds to your bill", body, "Charging cost")
+
+def guide_tw_used():
+    G = _t11(); U = {x["k"]: x for x in G["used"]}; UP = G["usedPet"]
+    path = "/guides/buying-used-electric-scooter/"
+    toc = [("short-answer", "The short answer"), ("example", "Ananya's three choices"), ("battery", "1. Battery health"), ("warranty", "2. The battery warranty"),
+           ("ride", "3. Test ride, charger and history"), ("papers", "4. The papers"), ("price", "5. Price it on the battery"), ("pay", "Paying safely"), ("method", "How these numbers were worked out")]
+    body = guide_head(path, "A used electric scooter can cost half of a new one. Whether it's a bargain depends almost entirely on its battery. Here are the checks to make before you pay, and how to price what you find.",
+                      "A used electric scooter with a battery health reading, a warranty card and an RC transfer form").replace("TYPE_LINE", "<span>Two-wheeler cost calculator</span>")
+    body += f"""
+<div class="wrap g-body prose">
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">Check the battery before anything else: its <strong>state of health</strong> and how much <strong>battery warranty</strong> is left. A cheap used scooter that needs a new battery soon can cost more over 5 years than a new one: in our example, <strong>{_lk(U['used']['total'])}</strong> against <strong>{_lk(U['new']['total'])}</strong>. One with a healthy, covered battery costs <strong>{_lk(U['usedOk']['total'])}</strong>, the cheapest of all. Then transfer the RC and insurance within 14 days.</p></div>
+<p class="g-cta"><a class="btn" href="/two-wheeler-cost-calculator/">Price a used scooter</a></p>
+
+<h2 id="example">Ananya's three choices</h2>
+<p><em>Made-up example.</em> Ananya, 26, rides 1,000 km a month in Delhi and will keep the scooter 5 years. She compares a new electric scooter at ₹1,25,000, a 3-year-old one at ₹60,000 whose 3-year battery warranty has just ended, and a similar 3-year-old one at ₹70,000 whose battery is covered (or was recently replaced) for the 5 years:</p>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">Over 5 years</th><th scope="col">Total cost</th><th scope="col">A month</th></tr></thead><tbody>
+<tr><th scope="row">New, ₹1,25,000</th><td data-l="Total">{_lk(U['new']['total'])}</td><td data-l="A month">{_inr(U['new']['m'])}</td></tr>
+<tr><th scope="row">Used, ₹60,000, new battery in year 3 (₹45,000)</th><td data-l="Total">{_lk(U['used']['total'])}</td><td data-l="A month">{_inr(U['used']['m'])}</td></tr>
+<tr><th scope="row">Used, ₹70,000, battery covered</th><td data-l="Total">{_lk(U['usedOk']['total'])}</td><td data-l="A month">{_inr(U['usedOk']['m'])}</td></tr>
+<tr><th scope="row">New petrol scooter, ₹90,000</th><td data-l="Total">{_lk(UP['total'])}</td><td data-l="A month">{_inr(UP['m'])}</td></tr>
+</tbody></table></div>
+<p>The ₹10,000 more for the scooter with a healthy battery saves about {_inr(U['used']['total'] - U['usedOk']['total'])}. The battery, not the odometer, sets the value.</p>
+
+<h2 id="battery">1. Battery health</h2>
+<ul>
+  <li><strong>Ask for the state of health (SoH)</strong>: the share of its original capacity the battery still holds. Many scooters show it in the app or at the service centre; ask the seller to get a service-centre reading, or go together.</li>
+  <li><strong>There's no standard certificate yet.</strong> India has no common way to measure or certify battery health for resale, so treat a seller's screenshot with care and prefer the maker's own reading.</li>
+  <li><strong>What the number means:</strong> a battery is usually treated as worn out at about 70%. At 85% or more on a 3-year-old scooter, it's ageing normally.</li>
+</ul>
+
+<h2 id="warranty">2. The battery warranty</h2>
+<ul>
+  <li><strong>It runs from the first registration date</strong> on the RC, not the date you buy. Count forward by the warranty's years and check the km limit against the odometer.</li>
+  <li><strong>Terms vary a lot:</strong> battery warranties run from about 3 years or 30,000 km to 8 years or 80,000 km, depending on the maker and model.</li>
+  <li><strong>Ask the service centre whether it passes to you</strong>, and what it needs: often an ownership change in the maker's app or records, and a service history at authorised centres.</li>
+</ul>
+
+<h2 id="ride">3. Test ride, charger and history</h2>
+<ul>
+  <li><strong>Ride it at least 10 to 15 km</strong> and watch the charge fall. A sudden drop, or the range on the screen jumping around, is a warning.</li>
+  <li><strong>Get the original charger</strong>, and check it isn't damaged. A cheap replacement charger is a safety risk.</li>
+  <li><strong>Ask for the service record</strong> and whether its software is up to date; a scooter that hasn't seen a service centre in years may have warranty trouble.</li>
+  <li><strong>Look for crash or water damage</strong> under the floorboard and around the battery.</li>
+</ul>
+
+<h2 id="papers">4. The papers</h2>
+<ul>
+  <li><strong>RC:</strong> the seller's name, the chassis number matching the scooter, and no loan marked on it. Many electric scooters were bought on EMI; if the RC shows a lender, get the loan closed and the lender's NOC, and have the hypothecation removed.</li>
+  <li><strong>Transfer of ownership:</strong> the seller signs Form 29 (notice of transfer) and the transfer is applied for with Form 30, on the Parivahan site or at the RTO: within 14 days for a scooter registered in your state, 45 days if it's from another state.</li>
+  <li><strong>Insurance:</strong> the policy is treated as passing with the vehicle, but you must apply to the insurer to move it into your name within 14 days, or an own-damage claim can be refused. The no-claim bonus stays with the seller.</li>
+  <li><strong>Keep a signed sale letter</strong> with the date and time of handover, so any later fine or accident isn't charged to the wrong person.</li>
+</ul>
+
+<h2 id="price">5. Price it on the battery</h2>
+<ul>
+  <li><strong>Start from the battery:</strong> a used scooter whose warranty has ended is worth roughly the price of one with a covered battery, minus a good part of a new pack. Packs were quoted at about ₹15,000 to ₹22,000 per kWh in 2026: <a href="/guides/electric-scooter-battery-replacement-cost/">what a battery replacement costs</a>.</li>
+  <li><strong>Then the rest:</strong> age, km, tyres, body condition and accessories.</li>
+  <li><strong>Run both options</strong> in the <a href="/two-wheeler-cost-calculator/">two-wheeler cost calculator</a>: enter the used price, a lower insurance (a renewal, not a new policy), and a battery replacement year if the warranty has run out.</li>
+</ul>
+
+<h2 id="pay">Paying safely</h2>
+<ul>
+  <li><strong>Never pay a token before you've seen the scooter</strong> and the original RC, especially from an online listing.</li>
+  <li><strong>Never scan a QR code to "receive" money.</strong> A QR code is only ever used to pay.</li>
+  <li><strong>Pay by bank transfer</strong> against the signed papers and the keys, and keep the receipt. Lost money to a fraud? Call 1930 at once: <a href="/stay-safe/">Stay safe from scams</a>.</li>
+</ul>
+
+<h2 id="method">How these numbers were worked out</h2>
+<p>From the <a href="/two-wheeler-cost-calculator/">two-wheeler cost calculator</a>'s own code, 1,000 km a month, 5 years, electricity ₹8 a unit at 30 km a unit, costs rising 3% a year. New electric: ₹1,25,000, insurance ₹7,000 then ₹2,000, service ₹2,500, worth 35% after 5 years, no battery cost. Used electric: ₹60,000 or ₹70,000, insurance ₹2,500 then ₹2,000, service ₹3,000, worth 20% of the price paid after 5 years; ₹45,000 battery in year 3 for the cheaper one. New petrol: ₹90,000, 45 km a litre at ₹102.12, insurance ₹6,300 then ₹1,800, service ₹4,500, worth 45% after 5 years. All examples, not quotes. Transfer deadlines: Central Motor Vehicles Rules (Forms 29 and 30) and section 157 of the Motor Vehicles Act, 1988 (insurance), as explained by insurers and Autocar India. Read <a href="/methodology/">how we check our numbers</a>.</p>
+<p class="g-note">For information. Check the rules and fees with your RTO and the maker's warranty terms for the model you're buying.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "Buying a used electric scooter: checks before you pay", body, "Used electric scooter")
+
+
+def guide_rbi_atm_card():
+    path = "/guides/rbi-atm-card-rules-2026/"
+    def L(u, t): return f'<a href="{u}" rel="noopener">{t}</a>'
+    ch = lambda n: round(n * 23 * 1.18)
+    toc = [("short-answer", "The short answer"), ("what", "What RBI did on 27 November"), ("atm", "Free ATM withdrawals and the ₹23 charge"), ("example", "What extra withdrawals cost"),
+           ("failed", "Failed withdrawals: not counted, and money back in 5 days"), ("shop", "Cash at a shop counter"), ("cards", "Your card's settings"), ("checklist", "Check your cards today"), ("method", "Sources")]
+    body = guide_head(path, "On 27 November RBI put its card and ATM rules into two new rulebooks. Most of the rules aren't new, but many card users have never used them. Here's what they say, what extra ATM withdrawals cost, and the settings to check on every card today.",
+                      "A debit card with switches for online, international and contactless use beside an ATM counting free withdrawals").replace("TYPE_LINE", "<span>Stay safe</span>")
+    body += f"""
+<div class="wrap g-body prose">
+<p class="hint" style="margin:0 0 12px"><b>Checked on 29 November 2026</b> against reports of the two RBI directions of 27 November 2026 and RBI's 2019 circular on failed transactions.</p>
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">RBI's new rulebooks mostly <strong>restate rules already in force</strong>. You still get <strong>5 free ATM transactions a month at your own bank</strong> and 3 at other banks' ATMs in the six metros (5 elsewhere); after that, banks can charge up to <strong>₹23 plus GST</strong>. Failed withdrawals don't count. New cards start with <strong>online, international and tap-to-pay switched off</strong>, and you can switch each on or off, any time, in your bank's app. Today: switch off what you don't use, and plan your cash withdrawals around the free ones.</p></div>
+
+<h2 id="what">What RBI did on 27 November</h2>
+<ul>
+  <li><strong>Two consolidated rulebooks</strong>, issued with immediate effect: the Digital Payments – Card-based Transaction Directions, 2026, which replace 25 older circulars, and the Cash Withdrawal Transactions through ATMs and PoS Terminals Directions, 2026 (RBI/DPSS/2026-27/478), which replace 17.</li>
+  <li><strong>Mostly old rules in one place.</strong> Free ATM limits, the ₹23 cap, the ₹5,000 tap-to-pay limit and card controls were all in force before. The value of this news is a reminder: most people have never changed their card settings or counted their free withdrawals.</li>
+</ul>
+
+<h2 id="atm">Free ATM withdrawals and the ₹23 charge</h2>
+<div class="g-scroll"><table class="g-tbl"><thead><tr><th scope="col">Where</th><th scope="col">Free each month</th></tr></thead><tbody>
+<tr><th scope="row">Your own bank's ATMs</th><td>5 (cash withdrawals and balance checks together)</td></tr>
+<tr><th scope="row">Other banks' ATMs in Mumbai, New Delhi, Chennai, Kolkata, Bengaluru, Hyderabad</th><td>3</td></tr>
+<tr><th scope="row">Other banks' ATMs elsewhere</th><td>5 (3 in metros + others still adds up to 5 at most)</td></tr>
+</tbody></table></div>
+<ul>
+  <li><strong>After that:</strong> up to <strong>₹23 a transaction plus GST</strong>, as your bank's board-approved policy sets.</li>
+  <li><strong>Your bank must warn you</strong> how many free transactions you've used in the month and what later ones will cost.</li>
+  <li><strong>Other banks' ATMs</strong> pay out up to ₹10,000 per withdrawal.</li>
+  <li><strong>Cash without a card:</strong> banks and ATM networks may let you withdraw cash by scanning a QR code with a UPI app at the ATM, with the same limits.</li>
+</ul>
+
+<h2 id="example">What extra withdrawals cost</h2>
+<p><em>Made-up example.</em> Rahul, 27, in Bengaluru, takes out cash 8 times a month, always from whichever ATM is nearest, usually another bank's:</p>
+<ul>
+  <li><strong>8 other-bank withdrawals:</strong> 3 free, 5 charged at ₹23 plus 18% GST = about <strong>{_inr(ch(5))} a month, {_inr(ch(5) * 12)} a year</strong>.</li>
+  <li><strong>5 at his own bank's ATM and 3 at others:</strong> all 8 free.</li>
+  <li><strong>Fewer, larger withdrawals</strong>, or UPI for small payments, cut it further.</li>
+</ul>
+<p>Small on its own, but it's money for nothing. See where else it leaks in <a href="/guides/monthly-budget/">your monthly budget</a>.</p>
+
+<h2 id="failed">Failed withdrawals: not counted, and money back in 5 days</h2>
+<ul>
+  <li><strong>Not counted as a free transaction:</strong> a withdrawal that fails for a technical reason, because the ATM has no cash, because the bank or network declined it, or because of a wrong PIN, and no charge applies.</li>
+  <li><strong>Money debited but no cash?</strong> Under RBI's rules on failed transactions, the bank must reverse it within 5 days of the transaction, or pay you <strong>₹100 for every day of delay</strong> after that, without you having to claim it.</li>
+  <li><strong>Not credited back?</strong> Complain to your bank, then to the RBI Ombudsman at cms.rbi.org.in.</li>
+</ul>
+
+<h2 id="shop">Cash at a shop counter</h2>
+<p>Some shops can give you cash on a debit card, full-KYC prepaid card or UPI: up to <strong>₹2,000 a transaction and ₹10,000 a month</strong>, with no purchase needed. Any charge can't be more than 1% of the amount, and if it's added to a purchase, the receipt must show the cash separately.</p>
+
+<h2 id="cards">Your card's settings</h2>
+<ul>
+  <li><strong>New and reissued cards</strong> work only at ATMs and card machines in India, with the card inserted. Online, international and tap-to-pay use stay off until you switch them on.</li>
+  <li><strong>You can switch each on or off</strong>, and set your own limits, any time of day, in the bank's app, net banking, an ATM or phone banking. You get an SMS or email each time a setting changes.</li>
+  <li><strong>Tap to pay</strong> works without a PIN up to ₹5,000 a payment; above that you insert the card and enter the PIN. Your bank can set a lower limit, and nobody can make you pay by tapping.</li>
+  <li><strong>Saved cards:</strong> apps and shops can keep only the last four digits; saving a card means a token, which is free and needs your clear consent. When a card is renewed or replaced, you're asked again before it's linked to apps, so saved cards may stop working until you re-add them.</li>
+  <li><strong>No extra charge for paying by debit card.</strong> A shop can't pass its card fee on to you.</li>
+  <li><strong>Credit card network:</strong> banks with more than 10 lakh active cards must let you choose the network (such as RuPay, Visa or Mastercard) when a card is issued, and existing holders at renewal.</li>
+</ul>
+
+<h2 id="checklist">Check your cards today</h2>
+<ol class="g-check">
+  <li><strong>Open each bank's app</strong> and find card controls (often under "Manage card").</li>
+  <li><strong>Switch off international use</strong> on every card unless you're travelling or buying from a foreign site.</li>
+  <li><strong>Switch off online use</strong> on a debit card you only use at ATMs.</li>
+  <li><strong>Turn off tap-to-pay</strong>, or lower its limit, if you don't use it.</li>
+  <li><strong>Set a daily limit</strong> close to what you really spend, especially on a debit card linked to your savings.</li>
+  <li><strong>Do the same for your parents'</strong> cards, and a card you've stopped using: block it or switch everything off.</li>
+  <li><strong>Count your ATM use</strong>: use your own bank's ATM, or UPI, after the third withdrawal at other banks in a metro.</li>
+</ol>
+<p>Lost money from a card or account? Call <strong>1930</strong> at once, and report it to your bank: under RBI's rules, if the fault was elsewhere in the system and you tell the bank within three working days, you don't bear the loss. Then read <a href="/guides/get-frozen-cyber-fraud-money-back/">how to get frozen money back</a>. RBI has also proposed a <a href="/guides/rbi-stop-switch-trusted-person/">"stop switch" for all your payments</a>.</p>
+
+<h2 id="method">Sources</h2>
+<p>Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026, RBI/DPSS/2026-27/478, 27 November 2026, paras 3–8 (text as reproduced by Taxguru; also reported by ANI and BFSI Network); Reserve Bank of India (Digital Payments – Card-based Transaction) Directions, 2026, 27 November 2026 (as summarised by ANI, BFSI Network and Daily Financial; one report gives 1 January as the effective date, most say immediately); RBI circular {L("https://rbi.org.in/Scripts/NotificationUser.aspx?Id=11693", "RBI/2019-20/67")} on failed transactions (20 September 2019); RBI circular {L("https://rbi.org.in/Scripts/NotificationUser.aspx?Id=11040", "RBI/2017-18/15")} on customer liability (6 July 2017). We'll update this page against the directions' text on rbi.org.in.</p>
+<p class="g-note">For information. Your bank's charges and app settings may differ; check its schedule of charges.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "RBI's new ATM and card rules: what to check on your cards", body, "RBI ATM and card rules")
+
+def guide_apk_first_hour():
+    path = "/guides/installed-apk-from-link-what-to-do/"
+    toc = [("short-answer", "The short answer"), ("lures", "The links that install these apps"), ("signs", "Signs your phone has been taken over"), ("first-hour", "The first hour, in order"),
+           ("after", "The next few days"), ("liability", "Will the bank pay you back?"), ("prevent", "Stop it happening"), ("method", "Sources")]
+    body = guide_head(path, "A traffic fine, a wedding card, a free movie app, a \"system update\": the message changes, but the trap is the same. A file installs an app that reads your SMS and takes over your bank. Here's what to do in the first hour, in order.",
+                      "A phone with an unknown app installing, a warning sign, and a checklist with a phone call to 1930").replace("TYPE_LINE", "<span>Stay safe</span>")
+    body += f"""
+<div class="wrap g-body prose">
+<p class="hint" style="margin:0 0 12px"><b>Checked on 29 November 2026.</b> General information, not legal advice. In an emergency, call <b>1930</b> first and read this after.</p>
+{toc_html(toc)}
+<div class="g-callout" id="short-answer"><p style="margin:0 0 8px"><b>The short answer</b></p>
+<p style="margin:0">If you installed an app from a link or a file someone sent you: <strong>1.</strong> cut the phone off (airplane mode, or take out the SIM); <strong>2.</strong> from <em>another</em> phone or computer, call your bank and card issuers to block cards, UPI and net banking; <strong>3.</strong> call <strong>1930</strong> and file on cybercrime.gov.in; <strong>4.</strong> change your banking, UPI and email passwords from the other device; <strong>5.</strong> only then remove the app and reset the phone. Speed matters: the sooner the money is frozen and reported, the more of it you can get back.</p></div>
+
+<h2 id="lures">The links that install these apps</h2>
+<p>The file usually ends in <strong>.apk</strong>, an Android app installer, and comes by WhatsApp, SMS, Telegram or a social media ad. Common disguises:</p>
+<ul>
+  <li><strong>A traffic challan or RTO notice</strong> asking you to check or pay a fine.</li>
+  <li><strong>A wedding invitation</strong> sent by an unknown number or a hacked contact: see <a href="/guides/wedding-invite-apk-scam/">the wedding invite scam</a>.</li>
+  <li><strong>A "free movies" app</strong> from a social media ad.</li>
+  <li><strong>A bill or KYC warning</strong>: gas, electricity, bank KYC, PAN or PM Kisan, saying your service will stop.</li>
+  <li><strong>A "system update"</strong> or a fake version of a real app.</li>
+</ul>
+<p>Recent cases: police in Cyberabad warned against "free movie" ads after a man lost ₹1.75 lakh from two bank accounts through a fake streaming app; a Mumbai police inspector lost ₹2.99 lakh after opening a fake "RTO Chalan" file; and in Ahmedabad, a trader lost ₹31.42 lakh through an e-challan file, and another ₹6.68 lakh through a fake gas-bill app.</p>
+
+<h2 id="signs">Signs your phone has been taken over</h2>
+<ul>
+  <li>The app asked for permission to read SMS, show over other apps, or use accessibility features, and then disappeared from the screen.</li>
+  <li>A screen saying "updating" or "please wait" that won't go away, or the phone going blank.</li>
+  <li>OTPs or bank messages you didn't ask for, or bank messages that stop arriving.</li>
+  <li>New payees, UPI registrations or debits you didn't make.</li>
+</ul>
+<p>Any one of these: treat it as a takeover and start the first hour now.</p>
+
+<h2 id="first-hour">The first hour, in order</h2>
+<ol class="g-check">
+  <li><strong>Cut the phone off.</strong> Turn on airplane mode and switch off Wi-Fi, or take out the SIM. The app needs the network and your SMS to keep working.</li>
+  <li><strong>Use another device for everything below.</strong> Assume the phone is watching what you type.</li>
+  <li><strong>Call each bank and card issuer</strong> on the number printed on your card or on its official website: block debit and credit cards, UPI and net banking. Ask for a complaint number.</li>
+  <li><strong>Call 1930</strong>, the national cyber fraud helpline, and give the transaction details. Then file the complaint on <strong>cybercrime.gov.in</strong>. The faster it's reported, the more can be frozen in the fraudsters' accounts.</li>
+  <li><strong>Change passwords</strong> from the other device: net banking, UPI PIN (once the bank re-enables it), email linked to your bank, and any app that saved your cards.</li>
+  <li><strong>Then clean the phone:</strong> uninstall the app; better, back up photos and reset the phone to factory settings. Doing this first won't undo access the fraudsters already have, such as your passwords or a UPI registration on their own phone, so block and report first.</li>
+</ol>
+
+<h2 id="after">The next few days</h2>
+<ul>
+  <li><strong>Follow up the complaint</strong> and keep its number, the bank's complaint numbers, screenshots and statements.</li>
+  <li><strong>Check every account linked to the phone number</strong>, including a spouse's or parent's account whose UPI runs on your phone.</li>
+  <li><strong>Get a new SIM</strong> from your telecom store if you think the number was compromised.</li>
+  <li><strong>If money was frozen</strong>, it won't come back on its own: <a href="/guides/get-frozen-cyber-fraud-money-back/">how to get frozen money back</a>.</li>
+</ul>
+
+<h2 id="liability">Will the bank pay you back?</h2>
+<ul>
+  <li><strong>RBI's 2017 rules on unauthorised transactions:</strong> if the fault lies neither with you nor the bank but elsewhere in the system, and you report within three working days of the bank's message, you bear nothing. A delay of four to seven days limits what you bear.</li>
+  <li><strong>But if you shared a PIN or OTP</strong>, the bank can treat it as your negligence and you bear the loss until you report it. After you report, further losses are the bank's.</li>
+  <li><strong>So report at once, in writing,</strong> even if you think you were at fault, and let the bank decide. If you're not satisfied, complain to the RBI Ombudsman at cms.rbi.org.in.</li>
+</ul>
+
+<h2 id="prevent">Stop it happening</h2>
+<ol class="g-check">
+  <li><strong>Install apps only from the Play Store.</strong> Keep "Install unknown apps" turned off for WhatsApp, your browser and your file manager (Settings, then Apps, then Special app access), and keep Google Play Protect on.</li>
+  <li><strong>Never open a file to check a fine, a bill or an invitation.</strong> Check a challan on the official e-challan site, and a bill in the company's own app, by typing the address yourself.</li>
+  <li><strong>Keep a small UPI account.</strong> Link UPI to an account with a few weeks' spending, say ₹20,000, and keep savings in another account with no UPI. A takeover then can't empty everything.</li>
+  <li><strong>Set your own limits:</strong> lower the UPI daily limit and switch off card uses you don't need: <a href="/guides/rbi-atm-card-rules-2026/">check your card settings</a>.</li>
+  <li><strong>Set up your parents' phones</strong> the same way; they're often the target.</li>
+</ol>
+<p>More scams: <a href="/guides/digital-arrest-scam/">digital arrest</a>, <a href="/guides/whatsapp-web-safety-i4c-advisory/">WhatsApp Web safety</a> and <a href="/stay-safe/">all Stay safe guides</a>.</p>
+
+<h2 id="method">Sources</h2>
+<p>Cases as reported from police statements: Cyberabad Cyber Crime Police "free movie" app warning (Newsmeter, Siasat); Mumbai, Tardeo police station, "RTO Chalan" file (Free Press Journal); Ahmedabad Cyber Crime Police, e-challan file ₹31.42 lakh, arrest in May 2026, and gas-bill app ₹6.68 lakh (Gujarat Samachar). Customer liability: RBI circular RBI/2017-18/15, 6 July 2017. Reporting: National Cyber Crime Helpline 1930 and cybercrime.gov.in (Indian Cyber Crime Coordination Centre). Android setting names vary a little by phone maker.</p>
+<p class="g-note">For information. If you've lost money, call 1930 and your bank before anything else.</p>
+</div>
+</article>
+{related(path)}
+"""
+    return article(path, "x", "Installed an app from a link? What to do in the first hour", body, "APK first hour")
+
 
 def sections_page():
     faqs = [
@@ -5232,22 +6027,22 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
      "2026-11-25", "guide-fi-epfnps", "Your investments"),
     ("/guides/swp-monthly-income-explained/", "How much monthly income can your investments give? One SWP plan, worked out",
      "What a systematic withdrawal plan is and how one retiree's ₹1 crore pays a rising monthly income: how long it lasts, tax and what to watch.",
-     "2026-11-19", "guide-sw-main", "Your investments"),
+     "2026-11-29", "guide-sw-main", "Your investments"),
     ("/guides/swp-vs-fd-monthly-income/", "SWP or FD interest: which gives more monthly income after tax?",
      "₹1 crore in an FD vs an SWP: monthly income after tax in years 1, 10 and 20, why the SWP pulls ahead, and when an FD still makes sense.",
-     "2026-11-19", "guide-sw-fd", "Your investments"),
+     "2026-11-29", "guide-sw-fd", "Your investments"),
     ("/guides/how-swp-is-taxed/", "How SWP withdrawals are taxed",
      "Only the gain in each withdrawal is taxed: equity-oriented vs debt funds, the ₹1.25 lakh exemption, one retiree's tax year by year, and how to keep it low.",
-     "2026-11-19", "guide-sw-tax", "Your investments"),
+     "2026-11-29", "guide-sw-tax", "Your investments"),
     ("/guides/safe-swp-withdrawal-rate/", "How much can you safely withdraw each month?",
      "The most you can take from ₹1 crore each month to last 20, 30 or 40 years, by return and yearly rise, and a safe withdrawal rate for India.",
-     "2026-11-19", "guide-sw-safe", "Your investments"),
+     "2026-11-29", "guide-sw-safe", "Your investments"),
     ("/guides/should-swp-rise-with-inflation/", "Should your SWP rise with inflation?",
      "A fixed monthly withdrawal lasts longer but loses value; a rising one keeps up with prices. One retiree's ₹1 crore compared at 0%, 5% and 6% a year.",
-     "2026-11-19", "guide-sw-rise", "Your investments"),
+     "2026-11-29", "guide-sw-rise", "Your investments"),
     ("/guides/annuity-or-swp/", "Annuity or SWP: which pays a better pension?",
      "₹1 crore as an annuity for life or an SWP: monthly income after tax, what each gives and costs you, and why a mix often works best.",
-     "2026-11-19", "guide-sw-annuity", "Your investments"),
+     "2026-11-29", "guide-sw-annuity", "Your investments"),
     ("/guides/rsu-tax-india-worked-example/", "How are RSUs taxed in India? One vest, worked out",
      "One person's 100 RSUs from a US-listed employer: salary tax on vesting, surcharge above ₹50 lakh, capital gains on sale, and what he keeps.",
      "2026-11-20", "guide-so-main", "Your tax"),
@@ -5551,6 +6346,30 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
     ("/guides/epf-wage-ceiling-25000/", "The ₹25,000 EPF wage ceiling: what it changes for your PF, pension and take-home",
      "From 17 September 2026 the EPF wage ceiling is ₹25,000. Who it covers, what it does to contributions, take-home pay and your EPS pension.",
      "2026-11-14", "guide-wage-ceiling", "Your investments"),
+    ("/guides/petrol-vs-electric-scooter-cost-per-km/", "Petrol or electric scooter: what each really costs per km",
+     "Fuel at ₹2.27 a km against ₹0.27, plus price, insurance, a battery and resale: the full cost of each, and the distance at which electric pays off.",
+     "2026-11-28", "guide-tw-cost", "Your car"),
+    ("/guides/electric-scooter-battery-replacement-cost/", "Electric scooter battery replacement: what it costs and when",
+     "About ₹15,000 to ₹22,000 per kWh in 2026. When a pack wears out, what the warranty covers, and whether a replacement changes petrol vs electric.",
+     "2026-11-28", "guide-tw-battery", "Your car"),
+    ("/guides/electric-scooter-subsidy-2026/", "Electric scooter subsidy in 2026: still on, and how much you get",
+     "PM E-DRIVE was extended to 31 March 2028: ₹2,500 per kWh, up to ₹5,000. Who qualifies, how the dealer applies it, and how much it changes the cost.",
+     "2026-11-28", "guide-tw-subsidy", "Your car"),
+    ("/guides/electric-scooter-charging-cost/", "Electric scooter charging cost: what it adds to your electricity bill",
+     "About 33 units a month at 1,000 km: ₹150 to ₹300 at home against ₹2,269 of petrol. Why your real rate is your top slab, subsidy limits, EV meters and public chargers.",
+     "2026-11-28", "guide-tw-charging", "Your car"),
+    ("/guides/buying-used-electric-scooter/", "Buying a used electric scooter: the battery checks before you pay",
+     "Battery health and warranty decide a used e-scooter's value. The checks, the RC and insurance transfer within 14 days, and how to price what you find.",
+     "2026-11-28", "guide-tw-used", "Your car"),
+    ("/guides/scooter-on-emi-or-cash/", "Scooter or bike on EMI or cash? What the loan really costs",
+     "EMIs and interest at 10% to 18%, flat rates that look lower, fees and '0% EMI' offers, the FD interest you give up with cash, and when a loan makes sense.",
+     "2026-11-28", "guide-tw-emi", "Your car"),
+    ("/guides/rbi-atm-card-rules-2026/", "RBI's new ATM and card rules: what to check on your cards",
+     "Free ATM limits, the ₹23 charge, failed withdrawals, cash at shops, and card settings that start switched off: what RBI's 27 November rulebooks say, and a checklist.",
+     "2026-11-29", "guide-atm-card-rules", "Stay safe"),
+    ("/guides/installed-apk-from-link-what-to-do/", "Installed an app from a link? What to do in the first hour",
+     "Challan, wedding invite, free movies or a fake update: if a file installed an app on your phone, cut it off, block cards from another device and call 1930. In order.",
+     "2026-11-29", "guide-apk-first-hour", "Stay safe"),
     ("/guides/get-frozen-cyber-fraud-money-back/", "Lost money to a cyber fraud? How to get frozen money back",
      "A freeze holds the money but doesn't return it. The Money Restoration Module, the 12 December Lok Adalat, a magistrate's order, and the papers you need.",
      "2026-11-27", "guide-frozen-money", "Stay safe"),
@@ -6784,7 +7603,8 @@ def _catalog():
                         ("/health-insurance-cover-calculator/", "Health Insurance Cover Calculator", "How much health cover your family and parents need, with medical inflation: base policy plus super top-up.", L("/health-insurance-cover-calculator/"), "Coming soon", ["/guides/how-much-health-insurance-do-you-need/", "/guides/super-top-up-health-insurance/", "/guides/is-employer-health-insurance-enough/", "/guides/health-insurance-for-parents/", "/guides/medical-inflation-health-cover/", "/guides/health-insurance-checklist-before-you-buy/", "/guides/health-insurance-opd-maternity-cataract/"])]),
         ("Your car", [("/company-car-lease-vs-loan/", "Car Lease vs Car Loan", "Lease a car through your company or buy it on a loan? After tax, running costs and resale.", L("/company-car-lease-vs-loan/"), "Coming soon",
                        ["/guides/company-car-lease-vs-car-loan/", "/guides/company-car-lease-policy/", "/guides/company-car-perquisite-value-2026/", "/guides/car-lease-new-tax-regime/", "/guides/car-lease-20-percent-slab-and-ev/", "/guides/car-lease-job-change-buy-back-or-hand-back/"]),
-                      ("/car-ownership-cost/", "Car Ownership Cost", "What a petrol, diesel, CNG or electric car really costs per month and per km, after resale. Compare two.", L("/car-ownership-cost/"), "Coming soon", ["/guides/petrol-cng-or-ev-cost-per-km/", "/guides/ev-worth-it-1000-km-a-month/", "/guides/car-loan-or-cash/", "/guides/new-or-used-car/", "/guides/government-ev-rule-should-you-switch/", "/guides/buy-car-december-or-january/", "/guides/motor-insurance-four-layer-15-december/"])]),
+                      ("/car-ownership-cost/", "Car Ownership Cost", "What a petrol, diesel, CNG or electric car really costs per month and per km, after resale. Compare two.", L("/car-ownership-cost/"), "Coming soon", ["/guides/petrol-cng-or-ev-cost-per-km/", "/guides/ev-worth-it-1000-km-a-month/", "/guides/car-loan-or-cash/", "/guides/new-or-used-car/", "/guides/government-ev-rule-should-you-switch/", "/guides/buy-car-december-or-january/", "/guides/motor-insurance-four-layer-15-december/"]),
+                      ("/two-wheeler-cost-calculator/", "Two-Wheeler Cost Calculator", "Petrol or electric scooter or bike: the real cost per month and per km, with battery and resale. Compare two.", L("/two-wheeler-cost-calculator/"), "Coming soon", ["/guides/petrol-vs-electric-scooter-cost-per-km/", "/guides/electric-scooter-battery-replacement-cost/", "/guides/electric-scooter-subsidy-2026/", "/guides/scooter-on-emi-or-cash/", "/guides/electric-scooter-charging-cost/", "/guides/buying-used-electric-scooter/"])]),
     ]
 QUICK_SOON = (["SIP calculator"] if not SIP_LIVE else []) + (["FD, PPF and RD"] if not DEPOSITS_LIVE else []) + (["Gratuity"] if not GRATUITY_LIVE else []) + ["Old vs new regime", "HRA exemption"] + (["Vehicle ownership cost"] if not CAROWN_LIVE else []) + (["Old-to-new section finder"] if not SECTIONS_LIVE else [])
 
@@ -12778,6 +13598,7 @@ def guide_digital_arrest():
   <li><strong>Keep an emergency fund</strong> so a shock doesn't push you into a panicked decision: see the <a href="/budget-planner/">budget planner</a>.</li>
 </ul>
 
+{"<p class=\"g-callout\"><b>Installed an app from a link?</b> Cut the phone off and block your cards from another device: <a href=\"/guides/installed-apk-from-link-what-to-do/\">what to do in the first hour</a>.</p>" if "s10" in RELEASED else ""}
 {"<p class=\"g-callout\"><b>Already lost money, and some of it was frozen?</b> It won\u2019t come back on its own: <a href=\"/guides/get-frozen-cyber-fraud-money-back/\">how to get frozen money back</a>, including the 12 December Lok Adalat.</p>" if "s9" in RELEASED else ""}
 <h2 id="method">Sources</h2>
 <p>Ministry of Home Affairs, "Steps taken to address the issue of digital arrest scams" (PIB, 12 March 2025): blocked WhatsApp and Skype accounts, SIM cards and IMEIs, the 1930 helpline, cybercrime.gov.in, and the Citizen Financial Cyber Fraud Reporting and Management System. Cases and losses for 2022–2024 as reported to Parliament in March 2025; 2025 from I4C data reported by ThePrint (April 2026). Department of Telecommunications, Sanchar Saathi (Chakshu). Supreme Court order of 1 December 2025 in Suo Motu Writ Petition (Criminal) No. 3 of 2025. The Delhi case as reported by PTI in January 2026. "Ruko, socho, action lo" from the Prime Minister's Mann Ki Baat of 27 October 2024. Read <a href="/methodology/">how we check our facts</a>.</p>
@@ -12843,6 +13664,7 @@ def guide_gta6_scams():
 <p>The same trick comes dressed as a wedding card too: see <a href="/guides/wedding-invite-apk-scam/">the fake wedding invite APK scam</a>.</p>
 <p>Want the game? The real cost on a console is about ₹71,000 with a PS5. See <a href="/guides/gta-6-ps5-cost-emi-or-save/">GTA 6 and a PS5: what it really costs</a>.</p>
 
+{"<p class=\"g-callout\"><b>Installed an app from a link?</b> Cut the phone off and block your cards from another device: <a href=\"/guides/installed-apk-from-link-what-to-do/\">what to do in the first hour</a>.</p>" if "s10" in RELEASED else ""}
 {"<p class=\"g-callout\"><b>Already lost money, and some of it was frozen?</b> It won\u2019t come back on its own: <a href=\"/guides/get-frozen-cyber-fraud-money-back/\">how to get frozen money back</a>, including the 12 December Lok Adalat.</p>" if "s9" in RELEASED else ""}
 <h2 id="method">Sources</h2>
 <p>Launch date, platforms and India prices from PlayStation India store listings as reported by YourStory, Analytics Insight and Digit (November 2026). Fake demo and installer campaigns from Malwarebytes (via TechRepublic) and Huntress (via Esquire India); fake beta keys and Android apps from NordVPN (via Notebookcheck and Digital Trends); fake “leaked” ISO from Cybernews. Reporting: cybercrime.gov.in and the 1930 helpline. Read <a href="/methodology/">how we check our facts</a>.</p>
@@ -13087,6 +13909,7 @@ def guide_whatsapp_web():
 </ol>
 <p>More scams and where to report them: <a href="/stay-safe/">Stay safe from scams</a>. Got a call from a fake officer? Read <a href="/guides/digital-arrest-scam/">the digital arrest scam</a>. Got a “wedding card” that ends in .apk? Read <a href="/guides/wedding-invite-apk-scam/">the fake invite APK scam</a>.</p>
 
+{"<p class=\"g-callout\"><b>Installed an app from a link?</b> Cut the phone off and block your cards from another device: <a href=\"/guides/installed-apk-from-link-what-to-do/\">what to do in the first hour</a>.</p>" if "s10" in RELEASED else ""}
 {"<p class=\"g-callout\"><b>Already lost money, and some of it was frozen?</b> It won\u2019t come back on its own: <a href=\"/guides/get-frozen-cyber-fraud-money-back/\">how to get frozen money back</a>, including the 12 December Lok Adalat.</p>" if "s9" in RELEASED else ""}
 <h2 id="method">Sources</h2>
 <p>I4C (National Cybercrime Threat Analytics Unit) advisory on WhatsApp Web misuse, 18 November 2026, as shared by the Ministry of Information and Broadcasting and reported by Organiser and Nation Path (23–24 November 2026). Reporting: cybercrime.gov.in and the 1930 helpline. Menu names are from the current WhatsApp app and may change. Read <a href="/methodology/">how we check our facts</a>.</p>
@@ -13188,6 +14011,7 @@ def guide_wedding_apk():
 </ul>
 <p>More scams and where to report them: <a href="/stay-safe/">Stay safe from scams</a>. Also read <a href="/guides/digital-arrest-scam/">the digital arrest scam</a> and <a href="/guides/whatsapp-web-safety-i4c-advisory/">the WhatsApp Web warning</a>.</p>
 
+{"<p class=\"g-callout\"><b>Installed an app from a link?</b> Cut the phone off and block your cards from another device: <a href=\"/guides/installed-apk-from-link-what-to-do/\">what to do in the first hour</a>.</p>" if "s10" in RELEASED else ""}
 {"<p class=\"g-callout\"><b>Already lost money, and some of it was frozen?</b> It won\u2019t come back on its own: <a href=\"/guides/get-frozen-cyber-fraud-money-back/\">how to get frozen money back</a>, including the 12 December Lok Adalat.</p>" if "s9" in RELEASED else ""}
 <h2 id="method">Sources</h2>
 <ul>
@@ -13208,6 +14032,14 @@ def guide_wedding_apk():
 """
     return article(path, "x", "Wedding invite APK scam", body, "Wedding invite scam")
 
+# U1 (trend scout, 29 Nov): clearer 24-hour points in the stop-switch guide; live with batch S10.
+_U1 = "s10" in RELEASED
+_U1_CEIL = ("for the first 24 hours after you switch a channel on, the bank would cap the total that can go out, at a level set by its own risk checks. Only after the 24 hours could the limit go up, by the bank or by you. That makes it harder to empty an account through a channel that has only just been activated, for example on a scammer's phone."
+            if _U1 else "for the first 24 hours after a channel is switched on, the bank would cap how much can go out.")
+_U1_TP = ("The check starts working <strong>24 hours after you set it up</strong>. Changing or removing the trusted person, or changing the amount or the channels it covers, also needs a security check and <strong>a 24-hour wait</strong>, so a scammer can't remove it in the middle of a call."
+          if _U1 else "Turning it on, changing it or switching it off <strong>takes 24 hours to apply</strong>, so a scammer can't remove it in the middle of a call.")
+_U1_ROW = "Takes 24 hours to apply, and the bank alerts Ramesh to the change" if _U1 else "Takes 24 hours to apply, and Anjali is told about it"
+_U1_NOTE = '<p class="hint" style="margin:0 0 12px"><b>Updated 29 November 2026:</b> more detail on the two 24-hour waits in the draft.</p>' if _U1 else ""
 def guide_stop_switch():
     path = "/guides/rbi-stop-switch-trusted-person/"
     toc = [("short-answer", "The short answer"), ("what", "What RBI has proposed"), ("switch", "The stop switch"), ("limits", "Limits you set yourself"),
@@ -13217,6 +14049,7 @@ def guide_stop_switch():
                       "A banking app with a switch that pauses all outgoing payments").replace("TYPE_LINE", "<span>Stay safe from scams</span>")
     body += f"""
 <div class="wrap g-body prose">
+{_U1_NOTE}
 {toc_html(toc)}
 <h2 id="short-answer">The short answer</h2>
 <p>On 23 November 2026, RBI put out draft rules that would make banks give you three new controls:</p>
@@ -13246,7 +14079,7 @@ def guide_stop_switch():
   <li><strong>Per payment, per payee, per day:</strong> for example, no more than ₹10,000 in one go through net banking, or ₹20,000 a day to any one payee. Your limit would apply even if the bank's own limit is higher.</li>
   <li><strong>Channels off by default:</strong> on a new account, net banking, UPI and other digital channels would stay off until you turn them on with your consent and a security check. You can switch any channel off and on later.</li>
   <li><strong>Time windows:</strong> you could keep a channel shut at certain hours, for example net banking from 10 PM to 7 AM.</li>
-  <li><strong>New channel, small ceiling:</strong> for the first 24 hours after a channel is switched on, the bank would cap how much can go out.</li>
+  <li><strong>New channel, small ceiling:</strong> {_U1_CEIL}</li>
   <li><strong>Cards:</strong> separate on/off for domestic and international use, and for ATM, shop, online and contactless use.</li>
 </ul>
 
@@ -13256,7 +14089,7 @@ def guide_stop_switch():
   <li>They must be <strong>18 or older</strong>, have a valid ID, and use a different mobile number from yours.</li>
   <li>They <strong>can't be</strong> a joint holder, nominee or signatory on the account. They don't see your balance, deposits or investments, only the details of the payment waiting for approval. They aren't liable for what they approve.</li>
   <li>They have <strong>one hour</strong> to approve. If they reject it or don't answer in time, the payment is declined.</li>
-  <li>Turning it on, changing it or switching it off <strong>takes 24 hours to apply</strong>, so a scammer can't remove it in the middle of a call.</li>
+  <li>{_U1_TP}</li>
   <li>It does <strong>not</strong> cover UPI payments, payments to shops, or regular payments through standing instructions, e-mandates or NACH.</li>
 </ul>
 <p>Both you and the trusted person must agree to it. It's optional.</p>
@@ -13272,7 +14105,7 @@ def guide_stop_switch():
 <div class="g-scroll"><table class="g-tbl"><thead><tr><th scope="col">What the scammer tries</th><th scope="col">Without the controls</th><th scope="col">With them</th></tr></thead><tbody>
 <tr><th scope="row">₹4 lakh by NEFT</th><td>Gone in minutes</td><td>Sent to Anjali for approval. She calls her father and rejects it.</td></tr>
 <tr><th scope="row">Then ₹1 lakh by UPI</th><td>Gone</td><td>Stopped at ₹10,000. That much is lost, so call 1930.</td></tr>
-<tr><th scope="row">Remove Anjali as trusted person</th><td>—</td><td>Takes 24 hours to apply, and Anjali is told about it</td></tr>
+<tr><th scope="row">Remove Anjali as trusted person</th><td>—</td><td>{_U1_ROW}</td></tr>
 <tr><th scope="row"><b>Lost</b></th><td><b>₹5,00,000</b></td><td><b>₹10,000 at most</b></td></tr>
 </tbody></table></div>
 <p>Once Anjali realises what's happening, she can ask her father to press the stop switch, or he can do it from any ATM. Every new payment stops. His pension still comes in and his existing autopays still go out.</p>
@@ -13300,6 +14133,7 @@ def guide_stop_switch():
 <p style="margin:0"><b>Lost money?</b> Call <a href="tel:1930">1930</a> at once, then file at <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> and call your bank's fraud line to block the account. Got a suspicious call or SMS but paid nothing? Report it on <a href="https://sancharsaathi.gov.in/sfc/" rel="noopener">Chakshu</a>.</p>
 </div>
 
+{"<p class=\"g-callout\"><b>Installed an app from a link?</b> Cut the phone off and block your cards from another device: <a href=\"/guides/installed-apk-from-link-what-to-do/\">what to do in the first hour</a>.</p>" if "s10" in RELEASED else ""}
 {"<p class=\"g-callout\"><b>Already lost money, and some of it was frozen?</b> It won\u2019t come back on its own: <a href=\"/guides/get-frozen-cyber-fraud-money-back/\">how to get frozen money back</a>, including the 12 December Lok Adalat.</p>" if "s9" in RELEASED else ""}
 <h2 id="method">Sources</h2>
 <p>RBI draft amendment directions on safeguards against fraudulent digital banking transactions, issued 23 November 2026 for public comments by 14 December 2026, as reported by Business Standard (23 and 24 November 2026), The Tribune/ANI, The Pioneer, Republic and The 420 (23–24 November 2026). RBI discussion paper "Exploring safeguards in digital payments to curb frauds", 9 April 2026. Ramesh is an illustration; the ₹25,000 and ₹10,000 limits are his choices, not RBI figures. Read <a href="/methodology/">how we check our facts</a>.</p>
@@ -14436,6 +15270,7 @@ def guide_rt_modes():
   <li><strong>Metro or bus:</strong> ₹50 each way. Add an auto for the last stretch and it's about {_inr(ma['newM'])} a month.</li>
   <li><strong>Cab or auto:</strong> ₹450 each way; surge pricing at rush hour can push it higher.</li>
 </ul>
+{('<p class="g-callout"><b>Petrol or electric two-wheeler?</b> Electric costs about ₹0.27 a km to charge against ₹2.27 for petrol: <a href="/guides/petrol-vs-electric-scooter-cost-per-km/">the full cost per km</a>.</p>' if TW_LIVE else '')}
 <p>More than half of urban Indian workers already commute by two-wheeler. It's cheap and quick, but weigh safety, weather and pollution on a 40 km round trip every day.</p>
 
 <h2 id="time">Money against time</h2>
@@ -15971,12 +16806,15 @@ def guide_mf_tax():
 TOPICS = [("retire", "Retirement and pension"), ("invest", "Investing"), ("home", "Home and loans"), ("tax", "Tax"), ("car", "Car"), ("money", "Pay, budget, insurance and leave")] + ([("safe", "Scams and safety")] if S2_LIVE else [])
 TOOL_TOPIC = {"/superannuation-calculator/": "retire", "/return-to-office-cost-calculator/": "pay", "/health-insurance-cover-calculator/": "money", "/esop-rsu-tax-calculator/": "tax", "/salary-hike-vs-inflation/": "money", "/epf-calculator/": "retire", "/eps-pension-calculator/": "retire", "/nps-calculator/": "retire", "/retirement-planner/": "retire", "/gratuity-calculator/": "retire",
               "/sip-calculator/": "invest", "/fd-ppf-rd-calculator/": "invest", "/rent-vs-buy/": "home", "/prepay-vs-invest/": "home", "/emi-calculator/": "home",
-              "/income-tax-section-finder/": "tax", "/company-car-lease-vs-loan/": "car", "/car-ownership-cost/": "car", "/budget-planner/": "money", "/leave-planner-2027/": "money", "/full-and-final-settlement/": "money", "/labour-codes-salary-calculator/": "money", "/best-day-to-resign/": "money", "/fire-calculator/": "invest", "/swp-calculator/": "invest", "/job-offer-comparator/": "money", "/term-insurance-calculator/": "money", "/sukanya-samriddhi-calculator/": "invest"}
+              "/income-tax-section-finder/": "tax", "/company-car-lease-vs-loan/": "car", "/car-ownership-cost/": "car", "/two-wheeler-cost-calculator/": "car", "/budget-planner/": "money", "/leave-planner-2027/": "money", "/full-and-final-settlement/": "money", "/labour-codes-salary-calculator/": "money", "/best-day-to-resign/": "money", "/fire-calculator/": "invest", "/swp-calculator/": "invest", "/job-offer-comparator/": "money", "/term-insurance-calculator/": "money", "/sukanya-samriddhi-calculator/": "invest"}
 # Guides listed under more than one tool appear once on /guides/, under the tool they belong to most.
 GUIDE_HOME = {"/guides/nps-vs-ppf-vs-epf/": "/nps-calculator/", "/guides/eps-pension-explained/": "/eps-pension-calculator/",
               "/guides/epf-wage-ceiling-25000/": "/epf-calculator/", "/guides/transfer-pf-dont-withdraw/": "/epf-calculator/",
               "/guides/superannuation-explained/": "/superannuation-calculator/", "/guides/superannuation-on-resignation-withdraw-or-nps/": "/superannuation-calculator/",
-              "/guides/move-superannuation-to-nps/": "/superannuation-calculator/", "/guides/garden-leave-pay-pf-joining/": "/full-and-final-settlement/"}
+              "/guides/move-superannuation-to-nps/": "/superannuation-calculator/", "/guides/garden-leave-pay-pf-joining/": "/full-and-final-settlement/",
+              "/guides/petrol-vs-electric-scooter-cost-per-km/": "/two-wheeler-cost-calculator/", "/guides/electric-scooter-battery-replacement-cost/": "/two-wheeler-cost-calculator/",
+              "/guides/electric-scooter-subsidy-2026/": "/two-wheeler-cost-calculator/", "/guides/scooter-on-emi-or-cash/": "/two-wheeler-cost-calculator/",
+              "/guides/electric-scooter-charging-cost/": "/two-wheeler-cost-calculator/", "/guides/buying-used-electric-scooter/": "/two-wheeler-cost-calculator/"}
 # Used by /guides/ and by related(): a guide's Related tools start with this home tool (26 Nov fix: related() had ignored it).
 # check_links() stops the build if a guide sits under 2+ live tools without an entry here.
 TAX_WORDS = ("tax", "tds", "regime", "section", "perquisite", "hra", "80c")
@@ -16178,10 +17016,17 @@ def main():
     if SO_LIVE: write("/esop-rsu-tax-calculator/", so_page())
     if HC_LIVE: write("/health-insurance-cover-calculator/", hc_page())
     if SA_LIVE: write("/superannuation-calculator/", sa_page())
+    if TW_LIVE: write("/two-wheeler-cost-calculator/", tw_page())
+    for _p, _f in (("/guides/petrol-vs-electric-scooter-cost-per-km/", guide_tw_cost), ("/guides/electric-scooter-battery-replacement-cost/", guide_tw_battery),
+                   ("/guides/electric-scooter-subsidy-2026/", guide_tw_subsidy), ("/guides/scooter-on-emi-or-cash/", guide_tw_emi),
+                   ("/guides/electric-scooter-charging-cost/", guide_tw_charging), ("/guides/buying-used-electric-scooter/", guide_tw_used)):
+        if _p not in HELD: write(_p, _f())
     for _p, _f in [("/guides/superannuation-explained/", guide_sa_main), ("/guides/superannuation-on-resignation-withdraw-or-nps/", guide_sa_resign), ("/guides/move-superannuation-to-nps/", guide_sa_nps),
                    ("/guides/superannuation-at-retirement-commute-and-pension/", guide_sa_retire), ("/guides/superannuation-7-5-lakh-limit/", guide_sa_limit)]:
         if _p not in HELD: write(_p, _f())
     if "/guides/get-frozen-cyber-fraud-money-back/" not in HELD: write("/guides/get-frozen-cyber-fraud-money-back/", guide_frozen_money())
+    if "/guides/rbi-atm-card-rules-2026/" not in HELD: write("/guides/rbi-atm-card-rules-2026/", guide_rbi_atm_card())
+    if "/guides/installed-apk-from-link-what-to-do/" not in HELD: write("/guides/installed-apk-from-link-what-to-do/", guide_apk_first_hour())
     if "/guides/forced-insurance-with-loan-rbi-rules/" not in HELD: write("/guides/forced-insurance-with-loan-rbi-rules/", guide_loan_insurance_rbi())
     if "/guides/keep-health-cover-after-leaving-job/" not in HELD: write("/guides/keep-health-cover-after-leaving-job/", guide_keep_health_cover())
     for _p, _f in [("/guides/life-certificate-30-november-pension/", guide_life_certificate), ("/guides/motor-insurance-four-layer-15-december/", guide_motor_insurance), ("/guides/garden-leave-pay-pf-joining/", guide_garden_leave)]:
@@ -16364,7 +17209,7 @@ def main():
     write("/guides/prepay-home-loan-early-or-later/", guide_prepay_timing())
     for p, (name, title, desc, h1, b) in PAGES.items(): write(p, text_page(p, name, title, desc, h1, b))
     write("/404.html", page_404())
-    urls = [("/", "1.0"), ("/tools/", "0.6"), ("/leave-planner-2027/", "0.9"), ("/prepay-vs-invest/", "0.9"), ("/rent-vs-buy/", "0.9"), ("/guides/", "0.6"), ("/guides/rent-vs-buy/", "0.8"), ("/guides/long-weekends-2027/", "0.8"), ("/guides/monthly-budget/", "0.8"), ("/budget-planner/", "0.9"), ("/guides/prepay-home-loan-or-invest/", "0.8"), ("/guides/under-construction-vs-ready-to-move/", "0.7"), ("/guides/hra-vs-home-loan-tax-benefits/", "0.7"), ("/guides/restricted-holidays-2027/", "0.7"), ("/guides/budget-on-50000-1-lakh-2-lakh-salary/", "0.7"), ("/guides/company-car-lease-vs-car-loan/", "0.8"), ("/guides/company-car-lease-policy/", "0.7"), ("/guides/digital-arrest-scam/", "0.8"), ("/guides/gta-6-scams-fake-downloads/", "0.7"), ("/guides/gta-6-ps5-cost-emi-or-save/", "0.7"), ("/guides/day-off-for-gta-6-leave-rules/", "0.6"), ("/guides/advance-tax-15-december-salaried/", "0.8"), ("/guides/buy-car-december-or-january/", "0.7"), ("/guides/voluntary-exit-offer-how-to-judge/", "0.8"), ("/guides/whatsapp-web-safety-i4c-advisory/", "0.7"), ("/guides/wedding-invite-apk-scam/", "0.8"), ("/guides/rbi-stop-switch-trusted-person/", "0.8"), ("/guides/belated-itr-31-december/", "0.8"), ("/guides/company-car-perquisite-value-2026/", "0.7"), ("/guides/best-months-for-a-week-long-break-2027/", "0.7"), ("/guides/long-weekends-2027-six-day-week/", "0.7"), ("/guides/how-part-payments-cut-your-home-loan/", "0.8"), ("/guides/car-lease-new-tax-regime/", "0.7"), ("/guides/plan-for-school-fees-and-yearly-costs/", "0.7"), ("/guides/how-much-sip-do-you-need/", "0.8"), ("/guides/step-up-sip/", "0.7"), ("/guides/how-mutual-fund-gains-are-taxed/", "0.7"), ("/guides/gratuity-new-labour-codes/", "0.8"), ("/guides/new-income-tax-section-numbers/", "0.8"), ("/guides/fd-rd-or-ppf/", "0.8"), ("/guides/working-hours-new-labour-codes/", "0.7"), ("/guides/salary-under-new-labour-codes/", "0.8"), ("/guides/rsu-tax-india-worked-example/", "0.8"), ("/guides/esop-tax-exercise-and-sale/", "0.7"), ("/guides/sell-rsus-at-vest-or-hold/", "0.7"), ("/guides/startup-esop-tax-deferral/", "0.7"), ("/guides/foreign-rsu-schedule-fa-tax-credit/", "0.7"), ("/guides/rsu-esop-price-falls-after-vesting/", "0.7"), ("/guides/did-your-hike-beat-inflation/", "0.8"), ("/guides/real-salary-hike-after-inflation/", "0.7"), ("/guides/personal-inflation-rate/", "0.7"), ("/guides/hike-take-home-after-tax/", "0.7"), ("/guides/what-hike-to-ask-for/", "0.7"), ("/guides/real-pay-growth-since-you-started/", "0.7"), ("/guides/compare-job-offers-worked-example/", "0.8"), ("/guides/higher-ctc-less-in-hand/", "0.7"), ("/guides/switch-jobs-before-5-years-gratuity/", "0.7"), ("/guides/value-variable-pay-job-offer/", "0.7"), ("/guides/office-days-commute-cost/", "0.7"), ("/guides/joining-bonus-stock-job-offer/", "0.7"), ("/guides/swp-monthly-income-explained/", "0.8"), ("/guides/swp-vs-fd-monthly-income/", "0.7"), ("/guides/how-swp-is-taxed/", "0.7"), ("/guides/safe-swp-withdrawal-rate/", "0.7"), ("/guides/should-swp-rise-with-inflation/", "0.7"), ("/guides/annuity-or-swp/", "0.7"), ("/guides/fire-number-india/", "0.8"), ("/guides/retire-at-45-bridge-epf-nps/", "0.7"), ("/guides/is-25x-enough-early-retirement/", "0.7"), ("/guides/lean-fat-coast-fire/", "0.7"), ("/guides/savings-rate-early-retirement/", "0.7"), ("/guides/epf-nps-if-you-retire-early/", "0.7"), ("/guides/when-to-resign-best-last-day/", "0.8"), ("/guides/resign-before-or-after-rsu-vesting/", "0.7"), ("/guides/joining-bonus-clawback/", "0.7"), ("/guides/when-to-hand-in-notice/", "0.7"), ("/guides/use-or-encash-leave-before-resigning/", "0.7"), ("/guides/wait-for-bonus-or-join-now/", "0.7"), ("/guides/take-home-fell-ctc-same/", "0.7"), ("/guides/basic-pay-50-percent-rule/", "0.7"), ("/guides/higher-basic-more-tax/", "0.7"), ("/guides/pf-full-basic-or-capped/", "0.7"), ("/guides/bonus-variable-pay-wages-labour-codes/", "0.7"), ("/guides/eps-family-pension/", "0.7"), ("/guides/budgeting-with-a-bonus/", "0.7"), ("/guides/prepay-with-bonus-or-invest/", "0.7"), ("/guides/laddering-term-insurance/", "0.7"), ("/guides/rent-or-buy-by-age-and-moving-cities/", "0.7"), ("/guides/keep-or-sell-your-home/", "0.7"), ("/guides/double-income-family-budget/", "0.7"), ("/guides/car-lease-20-percent-slab-and-ev/", "0.7"), ("/guides/car-lease-job-change-buy-back-or-hand-back/", "0.7"), ("/guides/sukanya-samriddhi-two-daughters/", "0.7"), ("/guides/revive-sukanya-samriddhi-account/", "0.7"), ("/guides/first-salary-budget/", "0.7"), ("/guides/home-loan-insurance-vs-term-plan/", "0.7"), ("/guides/three-bucket-retirement-plan/", "0.7"), ("/guides/government-ev-rule-should-you-switch/", "0.7"), ("/guides/open-sukanya-samriddhi-account/", "0.7"), ("/guides/why-eps-pension-is-low/", "0.7"), ("/guides/bonus-when-you-resign/", "0.7"), ("/guides/settlement-not-paid-on-time/", "0.7"), ("/guides/new-or-used-car/", "0.7"), ("/guides/notice-period-buyout/", "0.7"), ("/guides/two-employers-one-year-tax/", "0.7"), ("/guides/term-insurance-tax-new-regime/", "0.7"), ("/guides/sukanya-samriddhi-at-maturity/", "0.7"), ("/guides/floating-or-fixed-home-loan/", "0.7"), ("/guides/epf-withdrawal-rules-2026/", "0.7"), ("/guides/epf-withdrawal-changes-november-2026/", "0.7"), ("/guides/tax-year-explained/", "0.7"), ("/guides/payslip-form-130-new-section-numbers/", "0.7"), ("/guides/eps-higher-pension/", "0.7"), ("/guides/fd-for-senior-citizens-tds-and-tax/", "0.7"), ("/guides/home-loan-down-payment/", "0.7"), ("/guides/car-loan-or-cash/", "0.7"), ("/guides/part-pay-car-or-personal-loan/", "0.7"), ("/guides/how-long-will-retirement-savings-last/", "0.7"), ("/guides/retirement-planning-in-your-40s/", "0.7"), ("/guides/home-loan-rate-rise-emi-or-tenure/", "0.7"), ("/guides/ev-worth-it-1000-km-a-month/", "0.7"), ("/guides/sukanya-samriddhi-or-sip/", "0.7"), ("/guides/retire-at-50-55-or-60/", "0.7"), ("/guides/term-insurance-until-60-or-70/", "0.7"), ("/guides/how-much-term-insurance-do-you-need/", "0.8"), ("/guides/return-to-office-cost/", "0.8"), ("/guides/cheapest-way-to-commute-to-office/", "0.7"), ("/guides/move-closer-to-office-or-commute/", "0.7"), ("/guides/what-is-your-commute-time-worth/", "0.7"), ("/guides/pay-rise-to-cover-return-to-office/", "0.7"), ("/guides/meal-card-tax-free-200-per-meal/", "0.7"), ("/guides/how-much-health-insurance-do-you-need/", "0.8"), ("/guides/super-top-up-health-insurance/", "0.7"), ("/guides/is-employer-health-insurance-enough/", "0.7"), ("/guides/health-insurance-for-parents/", "0.7"), ("/guides/medical-inflation-health-cover/", "0.7"), ("/guides/health-insurance-checklist-before-you-buy/", "0.7"), ("/guides/health-insurance-opd-maternity-cataract/", "0.7"), ("/guides/is-employer-group-cover-enough/", "0.7"), ("/guides/ppf-after-15-years/", "0.7"), ("/guides/leave-encashment-tax-on-resignation/", "0.7"), ("/guides/first-sip-on-first-salary/", "0.7"), ("/guides/sukanya-samriddhi-explained/", "0.8"), ("/guides/sip-lower-return/", "0.7"), ("/guides/low-basic-salary-gratuity/", "0.7"), ("/guides/cumulative-fd-or-monthly-payout/", "0.7"), ("/guides/eps-pension-50-58-or-60/", "0.7"), ("/guides/full-and-final-settlement-explained/", "0.8"), ("/guides/gratuity-fixed-term-employees/", "0.7"), ("/guides/form-121-stop-tds-fd-interest/", "0.7"), ("/guides/eps-pension-calculation-example/", "0.8"), ("/guides/eps-withdrawal-benefit-or-scheme-certificate/", "0.7"), ("/guides/vpf-worth-it/", "0.7"), ("/guides/how-much-do-you-need-to-retire/", "0.8"), ("/guides/25x-rule-retirement-india/", "0.7"), ("/guides/transfer-pf-dont-withdraw/", "0.7"), ("/guides/how-much-epf-at-58/", "0.8"), ("/guides/eps-pension-explained/", "0.8"), ("/guides/epf-wage-ceiling-25000/", "0.7"), ("/guides/nps-new-exit-rules/", "0.8"), ("/guides/employer-nps-14-percent-new-regime/", "0.7"), ("/guides/nps-80-percent-withdrawal-tax/", "0.7"), ("/guides/nps-vs-ppf-vs-epf/", "0.7"), ("/guides/petrol-cng-or-ev-cost-per-km/", "0.8"), ("/guides/sip-or-lump-sum-bonus/", "0.7"), ("/guides/is-gratuity-taxable-20-lakh-limit/", "0.7"), ("/guides/fd-interest-tax-below-50000/", "0.7"), ("/guides/ppf-deposit-by-5-april/", "0.7"), ("/guides/gratuity-six-month-rule-when-to-resign/", "0.7"), ("/guides/are-your-sips-on-track/", "0.7"), ("/guides/is-rent-really-dead-money/", "0.7"), ("/guides/prepay-home-loan-early-or-later/", "0.7"), ("/guides/superannuation-explained/", "0.8"), ("/guides/superannuation-on-resignation-withdraw-or-nps/", "0.7"), ("/guides/move-superannuation-to-nps/", "0.7"), ("/guides/superannuation-at-retirement-commute-and-pension/", "0.7"), ("/guides/superannuation-7-5-lakh-limit/", "0.7"), ("/guides/life-certificate-30-november-pension/", "0.7"), ("/guides/motor-insurance-four-layer-15-december/", "0.7"), ("/guides/garden-leave-pay-pf-joining/", "0.7"), ("/guides/keep-health-cover-after-leaving-job/", "0.7"), ("/guides/get-frozen-cyber-fraud-money-back/", "0.8"), ("/guides/forced-insurance-with-loan-rbi-rules/", "0.7")] + ([("/company-car-lease-vs-loan/", "0.9")] if CAR_LIVE else []) + ([("/emi-calculator/", "0.9")] if EMI_LIVE else []) + ([("/sip-calculator/", "0.9")] if SIP_LIVE else []) + ([("/gratuity-calculator/", "0.9")] if GRATUITY_LIVE else []) + ([("/income-tax-section-finder/", "0.9")] if SECTIONS_LIVE else []) + ([("/fd-ppf-rd-calculator/", "0.9")] if DEPOSITS_LIVE else []) + ([("/car-ownership-cost/", "0.9")] if CAROWN_LIVE else []) + ([("/nps-calculator/", "0.9")] if NPS_LIVE else []) + ([("/epf-calculator/", "0.9")] if EPF_LIVE else []) + ([("/retirement-planner/", "0.9")] if RETIRE_LIVE else []) + ([("/eps-pension-calculator/", "0.9")] if EPS_LIVE else []) + ([("/full-and-final-settlement/", "0.9")] if FNF_LIVE else []) + ([("/term-insurance-calculator/", "0.9")] if TERM_LIVE else []) + ([("/sukanya-samriddhi-calculator/", "0.9")] if SSY_LIVE else []) + ([("/labour-codes-salary-calculator/", "0.9")] if LC_LIVE else []) + ([("/best-day-to-resign/", "0.9")] if RD_LIVE else []) + ([("/fire-calculator/", "0.9")] if FIRE_LIVE else []) + ([("/swp-calculator/", "0.9")] if SWPC_LIVE else []) + ([("/job-offer-comparator/", "0.9")] if JO_LIVE else []) + ([("/salary-hike-vs-inflation/", "0.9")] if HV_LIVE else []) + ([("/esop-rsu-tax-calculator/", "0.9")] if SO_LIVE else []) + ([("/health-insurance-cover-calculator/", "0.9")] if HC_LIVE else []) + ([("/superannuation-calculator/", "0.9")] if SA_LIVE else []) + ([("/return-to-office-cost-calculator/", "0.9")] if RT_LIVE else []) + [(p, "0.7") for p in SIT_PATHS] + [(p, "0.3") for p in PAGES]
+    urls = [("/", "1.0"), ("/tools/", "0.6"), ("/leave-planner-2027/", "0.9"), ("/prepay-vs-invest/", "0.9"), ("/rent-vs-buy/", "0.9"), ("/guides/", "0.6"), ("/guides/rent-vs-buy/", "0.8"), ("/guides/long-weekends-2027/", "0.8"), ("/guides/monthly-budget/", "0.8"), ("/budget-planner/", "0.9"), ("/guides/prepay-home-loan-or-invest/", "0.8"), ("/guides/under-construction-vs-ready-to-move/", "0.7"), ("/guides/hra-vs-home-loan-tax-benefits/", "0.7"), ("/guides/restricted-holidays-2027/", "0.7"), ("/guides/budget-on-50000-1-lakh-2-lakh-salary/", "0.7"), ("/guides/company-car-lease-vs-car-loan/", "0.8"), ("/guides/company-car-lease-policy/", "0.7"), ("/guides/digital-arrest-scam/", "0.8"), ("/guides/gta-6-scams-fake-downloads/", "0.7"), ("/guides/gta-6-ps5-cost-emi-or-save/", "0.7"), ("/guides/day-off-for-gta-6-leave-rules/", "0.6"), ("/guides/advance-tax-15-december-salaried/", "0.8"), ("/guides/buy-car-december-or-january/", "0.7"), ("/guides/voluntary-exit-offer-how-to-judge/", "0.8"), ("/guides/whatsapp-web-safety-i4c-advisory/", "0.7"), ("/guides/wedding-invite-apk-scam/", "0.8"), ("/guides/rbi-stop-switch-trusted-person/", "0.8"), ("/guides/belated-itr-31-december/", "0.8"), ("/guides/company-car-perquisite-value-2026/", "0.7"), ("/guides/best-months-for-a-week-long-break-2027/", "0.7"), ("/guides/long-weekends-2027-six-day-week/", "0.7"), ("/guides/how-part-payments-cut-your-home-loan/", "0.8"), ("/guides/car-lease-new-tax-regime/", "0.7"), ("/guides/plan-for-school-fees-and-yearly-costs/", "0.7"), ("/guides/how-much-sip-do-you-need/", "0.8"), ("/guides/step-up-sip/", "0.7"), ("/guides/how-mutual-fund-gains-are-taxed/", "0.7"), ("/guides/gratuity-new-labour-codes/", "0.8"), ("/guides/new-income-tax-section-numbers/", "0.8"), ("/guides/fd-rd-or-ppf/", "0.8"), ("/guides/working-hours-new-labour-codes/", "0.7"), ("/guides/salary-under-new-labour-codes/", "0.8"), ("/guides/rsu-tax-india-worked-example/", "0.8"), ("/guides/esop-tax-exercise-and-sale/", "0.7"), ("/guides/sell-rsus-at-vest-or-hold/", "0.7"), ("/guides/startup-esop-tax-deferral/", "0.7"), ("/guides/foreign-rsu-schedule-fa-tax-credit/", "0.7"), ("/guides/rsu-esop-price-falls-after-vesting/", "0.7"), ("/guides/did-your-hike-beat-inflation/", "0.8"), ("/guides/real-salary-hike-after-inflation/", "0.7"), ("/guides/personal-inflation-rate/", "0.7"), ("/guides/hike-take-home-after-tax/", "0.7"), ("/guides/what-hike-to-ask-for/", "0.7"), ("/guides/real-pay-growth-since-you-started/", "0.7"), ("/guides/compare-job-offers-worked-example/", "0.8"), ("/guides/higher-ctc-less-in-hand/", "0.7"), ("/guides/switch-jobs-before-5-years-gratuity/", "0.7"), ("/guides/value-variable-pay-job-offer/", "0.7"), ("/guides/office-days-commute-cost/", "0.7"), ("/guides/joining-bonus-stock-job-offer/", "0.7"), ("/guides/swp-monthly-income-explained/", "0.8"), ("/guides/swp-vs-fd-monthly-income/", "0.7"), ("/guides/how-swp-is-taxed/", "0.7"), ("/guides/safe-swp-withdrawal-rate/", "0.7"), ("/guides/should-swp-rise-with-inflation/", "0.7"), ("/guides/annuity-or-swp/", "0.7"), ("/guides/fire-number-india/", "0.8"), ("/guides/retire-at-45-bridge-epf-nps/", "0.7"), ("/guides/is-25x-enough-early-retirement/", "0.7"), ("/guides/lean-fat-coast-fire/", "0.7"), ("/guides/savings-rate-early-retirement/", "0.7"), ("/guides/epf-nps-if-you-retire-early/", "0.7"), ("/guides/when-to-resign-best-last-day/", "0.8"), ("/guides/resign-before-or-after-rsu-vesting/", "0.7"), ("/guides/joining-bonus-clawback/", "0.7"), ("/guides/when-to-hand-in-notice/", "0.7"), ("/guides/use-or-encash-leave-before-resigning/", "0.7"), ("/guides/wait-for-bonus-or-join-now/", "0.7"), ("/guides/take-home-fell-ctc-same/", "0.7"), ("/guides/basic-pay-50-percent-rule/", "0.7"), ("/guides/higher-basic-more-tax/", "0.7"), ("/guides/pf-full-basic-or-capped/", "0.7"), ("/guides/bonus-variable-pay-wages-labour-codes/", "0.7"), ("/guides/eps-family-pension/", "0.7"), ("/guides/budgeting-with-a-bonus/", "0.7"), ("/guides/prepay-with-bonus-or-invest/", "0.7"), ("/guides/laddering-term-insurance/", "0.7"), ("/guides/rent-or-buy-by-age-and-moving-cities/", "0.7"), ("/guides/keep-or-sell-your-home/", "0.7"), ("/guides/double-income-family-budget/", "0.7"), ("/guides/car-lease-20-percent-slab-and-ev/", "0.7"), ("/guides/car-lease-job-change-buy-back-or-hand-back/", "0.7"), ("/guides/sukanya-samriddhi-two-daughters/", "0.7"), ("/guides/revive-sukanya-samriddhi-account/", "0.7"), ("/guides/first-salary-budget/", "0.7"), ("/guides/home-loan-insurance-vs-term-plan/", "0.7"), ("/guides/three-bucket-retirement-plan/", "0.7"), ("/guides/government-ev-rule-should-you-switch/", "0.7"), ("/guides/open-sukanya-samriddhi-account/", "0.7"), ("/guides/why-eps-pension-is-low/", "0.7"), ("/guides/bonus-when-you-resign/", "0.7"), ("/guides/settlement-not-paid-on-time/", "0.7"), ("/guides/new-or-used-car/", "0.7"), ("/guides/notice-period-buyout/", "0.7"), ("/guides/two-employers-one-year-tax/", "0.7"), ("/guides/term-insurance-tax-new-regime/", "0.7"), ("/guides/sukanya-samriddhi-at-maturity/", "0.7"), ("/guides/floating-or-fixed-home-loan/", "0.7"), ("/guides/epf-withdrawal-rules-2026/", "0.7"), ("/guides/epf-withdrawal-changes-november-2026/", "0.7"), ("/guides/tax-year-explained/", "0.7"), ("/guides/payslip-form-130-new-section-numbers/", "0.7"), ("/guides/eps-higher-pension/", "0.7"), ("/guides/fd-for-senior-citizens-tds-and-tax/", "0.7"), ("/guides/home-loan-down-payment/", "0.7"), ("/guides/car-loan-or-cash/", "0.7"), ("/guides/part-pay-car-or-personal-loan/", "0.7"), ("/guides/how-long-will-retirement-savings-last/", "0.7"), ("/guides/retirement-planning-in-your-40s/", "0.7"), ("/guides/home-loan-rate-rise-emi-or-tenure/", "0.7"), ("/guides/ev-worth-it-1000-km-a-month/", "0.7"), ("/guides/sukanya-samriddhi-or-sip/", "0.7"), ("/guides/retire-at-50-55-or-60/", "0.7"), ("/guides/term-insurance-until-60-or-70/", "0.7"), ("/guides/how-much-term-insurance-do-you-need/", "0.8"), ("/guides/return-to-office-cost/", "0.8"), ("/guides/cheapest-way-to-commute-to-office/", "0.7"), ("/guides/move-closer-to-office-or-commute/", "0.7"), ("/guides/what-is-your-commute-time-worth/", "0.7"), ("/guides/pay-rise-to-cover-return-to-office/", "0.7"), ("/guides/meal-card-tax-free-200-per-meal/", "0.7"), ("/guides/how-much-health-insurance-do-you-need/", "0.8"), ("/guides/super-top-up-health-insurance/", "0.7"), ("/guides/is-employer-health-insurance-enough/", "0.7"), ("/guides/health-insurance-for-parents/", "0.7"), ("/guides/medical-inflation-health-cover/", "0.7"), ("/guides/health-insurance-checklist-before-you-buy/", "0.7"), ("/guides/health-insurance-opd-maternity-cataract/", "0.7"), ("/guides/is-employer-group-cover-enough/", "0.7"), ("/guides/ppf-after-15-years/", "0.7"), ("/guides/leave-encashment-tax-on-resignation/", "0.7"), ("/guides/first-sip-on-first-salary/", "0.7"), ("/guides/sukanya-samriddhi-explained/", "0.8"), ("/guides/sip-lower-return/", "0.7"), ("/guides/low-basic-salary-gratuity/", "0.7"), ("/guides/cumulative-fd-or-monthly-payout/", "0.7"), ("/guides/eps-pension-50-58-or-60/", "0.7"), ("/guides/full-and-final-settlement-explained/", "0.8"), ("/guides/gratuity-fixed-term-employees/", "0.7"), ("/guides/form-121-stop-tds-fd-interest/", "0.7"), ("/guides/eps-pension-calculation-example/", "0.8"), ("/guides/eps-withdrawal-benefit-or-scheme-certificate/", "0.7"), ("/guides/vpf-worth-it/", "0.7"), ("/guides/how-much-do-you-need-to-retire/", "0.8"), ("/guides/25x-rule-retirement-india/", "0.7"), ("/guides/transfer-pf-dont-withdraw/", "0.7"), ("/guides/how-much-epf-at-58/", "0.8"), ("/guides/eps-pension-explained/", "0.8"), ("/guides/epf-wage-ceiling-25000/", "0.7"), ("/guides/nps-new-exit-rules/", "0.8"), ("/guides/employer-nps-14-percent-new-regime/", "0.7"), ("/guides/nps-80-percent-withdrawal-tax/", "0.7"), ("/guides/nps-vs-ppf-vs-epf/", "0.7"), ("/guides/petrol-cng-or-ev-cost-per-km/", "0.8"), ("/guides/sip-or-lump-sum-bonus/", "0.7"), ("/guides/is-gratuity-taxable-20-lakh-limit/", "0.7"), ("/guides/fd-interest-tax-below-50000/", "0.7"), ("/guides/ppf-deposit-by-5-april/", "0.7"), ("/guides/gratuity-six-month-rule-when-to-resign/", "0.7"), ("/guides/are-your-sips-on-track/", "0.7"), ("/guides/is-rent-really-dead-money/", "0.7"), ("/guides/prepay-home-loan-early-or-later/", "0.7"), ("/guides/superannuation-explained/", "0.8"), ("/guides/superannuation-on-resignation-withdraw-or-nps/", "0.7"), ("/guides/move-superannuation-to-nps/", "0.7"), ("/guides/superannuation-at-retirement-commute-and-pension/", "0.7"), ("/guides/superannuation-7-5-lakh-limit/", "0.7"), ("/guides/life-certificate-30-november-pension/", "0.7"), ("/guides/motor-insurance-four-layer-15-december/", "0.7"), ("/guides/garden-leave-pay-pf-joining/", "0.7"), ("/guides/keep-health-cover-after-leaving-job/", "0.7"), ("/guides/get-frozen-cyber-fraud-money-back/", "0.8"), ("/guides/rbi-atm-card-rules-2026/", "0.8"), ("/guides/installed-apk-from-link-what-to-do/", "0.8"), ("/guides/forced-insurance-with-loan-rbi-rules/", "0.7"), ("/guides/petrol-vs-electric-scooter-cost-per-km/", "0.8"), ("/guides/electric-scooter-battery-replacement-cost/", "0.7"), ("/guides/electric-scooter-subsidy-2026/", "0.7"), ("/guides/scooter-on-emi-or-cash/", "0.7"), ("/guides/electric-scooter-charging-cost/", "0.7"), ("/guides/buying-used-electric-scooter/", "0.7")] + ([("/two-wheeler-cost-calculator/", "0.9")] if TW_LIVE else []) + ([("/company-car-lease-vs-loan/", "0.9")] if CAR_LIVE else []) + ([("/emi-calculator/", "0.9")] if EMI_LIVE else []) + ([("/sip-calculator/", "0.9")] if SIP_LIVE else []) + ([("/gratuity-calculator/", "0.9")] if GRATUITY_LIVE else []) + ([("/income-tax-section-finder/", "0.9")] if SECTIONS_LIVE else []) + ([("/fd-ppf-rd-calculator/", "0.9")] if DEPOSITS_LIVE else []) + ([("/car-ownership-cost/", "0.9")] if CAROWN_LIVE else []) + ([("/nps-calculator/", "0.9")] if NPS_LIVE else []) + ([("/epf-calculator/", "0.9")] if EPF_LIVE else []) + ([("/retirement-planner/", "0.9")] if RETIRE_LIVE else []) + ([("/eps-pension-calculator/", "0.9")] if EPS_LIVE else []) + ([("/full-and-final-settlement/", "0.9")] if FNF_LIVE else []) + ([("/term-insurance-calculator/", "0.9")] if TERM_LIVE else []) + ([("/sukanya-samriddhi-calculator/", "0.9")] if SSY_LIVE else []) + ([("/labour-codes-salary-calculator/", "0.9")] if LC_LIVE else []) + ([("/best-day-to-resign/", "0.9")] if RD_LIVE else []) + ([("/fire-calculator/", "0.9")] if FIRE_LIVE else []) + ([("/swp-calculator/", "0.9")] if SWPC_LIVE else []) + ([("/job-offer-comparator/", "0.9")] if JO_LIVE else []) + ([("/salary-hike-vs-inflation/", "0.9")] if HV_LIVE else []) + ([("/esop-rsu-tax-calculator/", "0.9")] if SO_LIVE else []) + ([("/health-insurance-cover-calculator/", "0.9")] if HC_LIVE else []) + ([("/superannuation-calculator/", "0.9")] if SA_LIVE else []) + ([("/return-to-office-cost-calculator/", "0.9")] if RT_LIVE else []) + [(p, "0.7") for p in SIT_PATHS] + [(p, "0.3") for p in PAGES]
     # lastmod: the date each page's content last changed. A page's date moves only when its HTML changes
     # (ignoring the ?v= cache-busting hashes), tracked in src/data/lastmod.json.
     import hashlib, datetime

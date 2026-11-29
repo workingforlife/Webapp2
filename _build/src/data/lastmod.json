@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-11-27",
-  "hash": "68b3ad9a985bff3b"
+  "date": "2026-11-29",
+  "hash": "a7be2a21e54fd465"
  },
  "/about/": {
   "date": "2026-11-27",
@@ -24,8 +24,8 @@
   "hash": "6ca151c67c8cef15"
  },
  "/car-ownership-cost/": {
-  "date": "2026-11-27",
-  "hash": "3bd64e85a8898cd8"
+  "date": "2026-11-28",
+  "hash": "f4927cc18915c636"
  },
  "/changing-jobs/": {
   "date": "2026-11-27",
@@ -48,8 +48,8 @@
   "hash": "f6997f89d12a0bb9"
  },
  "/epf-calculator/": {
-  "date": "2026-11-27",
-  "hash": "f7862ef774b4a9d9"
+  "date": "2026-11-29",
+  "hash": "b40007e660441b69"
  },
  "/eps-pension-calculator/": {
   "date": "2026-11-27",
@@ -60,36 +60,40 @@
   "hash": "73d9924bc375598e"
  },
  "/fd-ppf-rd-calculator/": {
-  "date": "2026-11-27",
-  "hash": "5a2795f7214dc675"
+  "date": "2026-11-29",
+  "hash": "72c90edf056b138d"
  },
  "/fire-calculator/": {
-  "date": "2026-11-27",
-  "hash": "20269133d248ff12"
+  "date": "2026-11-29",
+  "hash": "a4cd8ca3cc1481d5"
  },
  "/full-and-final-settlement/": {
-  "date": "2026-11-27",
-  "hash": "b6c6269e4f3817e0"
+  "date": "2026-11-29",
+  "hash": "1ef5bfcce4032598"
  },
  "/got-a-bonus/": {
   "date": "2026-11-27",
   "hash": "0d547ccf305ccf40"
  },
  "/gratuity-calculator/": {
-  "date": "2026-11-27",
-  "hash": "ddca8baa0af6fef8"
+  "date": "2026-11-29",
+  "hash": "b7c31b01518c3b5e"
  },
  "/guides/": {
-  "date": "2026-11-27",
-  "hash": "310d8a61e073feb7"
+  "date": "2026-11-29",
+  "hash": "4494673f4e775791"
  },
  "/guides/25x-rule-retirement-india/": {
-  "date": "2026-11-27",
-  "hash": "84e73e7ff5746004"
+  "date": "2026-11-29",
+  "hash": "622eb3fd6ac195e2"
  },
  "/guides/advance-tax-15-december-salaried/": {
   "date": "2026-11-27",
   "hash": "ff76ae57bf6caa06"
+ },
+ "/guides/annuity-or-swp/": {
+  "date": "2026-11-29",
+  "hash": "135ff538d7b4a9bb"
  },
  "/guides/are-your-sips-on-track/": {
   "date": "2026-11-27",
@@ -160,16 +164,16 @@
   "hash": "cb118d986de650f8"
  },
  "/guides/cumulative-fd-or-monthly-payout/": {
-  "date": "2026-11-27",
-  "hash": "d4dd181c3bf9d324"
+  "date": "2026-11-29",
+  "hash": "7df3599631acf073"
  },
  "/guides/day-off-for-gta-6-leave-rules/": {
   "date": "2026-11-27",
   "hash": "d6136e13f4810aff"
  },
  "/guides/digital-arrest-scam/": {
-  "date": "2026-11-27",
-  "hash": "f59a68d549ac2f12"
+  "date": "2026-11-29",
+  "hash": "36b2b313c4d15806"
  },
  "/guides/double-income-family-budget/": {
   "date": "2026-11-27",
@@ -180,16 +184,16 @@
   "hash": "766124f4a4fe84eb"
  },
  "/guides/epf-nps-if-you-retire-early/": {
-  "date": "2026-11-27",
-  "hash": "ea0ee6a62a06e573"
+  "date": "2026-11-29",
+  "hash": "6b5d0d94155e6ab6"
  },
  "/guides/epf-wage-ceiling-25000/": {
   "date": "2026-11-27",
   "hash": "7a04720ce7e417c0"
  },
  "/guides/epf-withdrawal-changes-november-2026/": {
-  "date": "2026-11-27",
-  "hash": "d40a47fd1025e4b7"
+  "date": "2026-11-29",
+  "hash": "be5a9dbec5b5e430"
  },
  "/guides/epf-withdrawal-rules-2026/": {
   "date": "2026-11-27",
@@ -228,20 +232,20 @@
   "hash": "89f3dbab6e355063"
  },
  "/guides/fd-for-senior-citizens-tds-and-tax/": {
-  "date": "2026-11-27",
-  "hash": "683967470c5f67e9"
+  "date": "2026-11-29",
+  "hash": "90cc378c74156f13"
  },
  "/guides/fd-interest-tax-below-50000/": {
-  "date": "2026-11-27",
-  "hash": "722ade1135791b2a"
+  "date": "2026-11-29",
+  "hash": "512a222e6fdf469b"
  },
  "/guides/fd-rd-or-ppf/": {
-  "date": "2026-11-27",
-  "hash": "6f0a5f4effec8cd3"
+  "date": "2026-11-29",
+  "hash": "62834488fbf9a84b"
  },
  "/guides/fire-number-india/": {
-  "date": "2026-11-27",
-  "hash": "e4784526a5d96862"
+  "date": "2026-11-29",
+  "hash": "141a8fddd269f601"
  },
  "/guides/first-salary-budget/": {
   "date": "2026-11-27",
@@ -264,8 +268,8 @@
   "hash": "676a0e2abaaaa8bd"
  },
  "/guides/form-121-stop-tds-fd-interest/": {
-  "date": "2026-11-27",
-  "hash": "575b1e71c51b9cec"
+  "date": "2026-11-29",
+  "hash": "04339e567f3a3082"
  },
  "/guides/full-and-final-settlement-explained/": {
   "date": "2026-11-27",
@@ -300,8 +304,8 @@
   "hash": "a99ca19766688b5e"
  },
  "/guides/gta-6-scams-fake-downloads/": {
-  "date": "2026-11-27",
-  "hash": "2f9c29e3edd14046"
+  "date": "2026-11-29",
+  "hash": "7d6ca9156a000e0b"
  },
  "/guides/higher-basic-more-tax/": {
   "date": "2026-11-27",
@@ -320,12 +324,12 @@
   "hash": "c0e59e1f1c7bbdd7"
  },
  "/guides/how-long-will-retirement-savings-last/": {
-  "date": "2026-11-27",
-  "hash": "662f5d20c1119c3e"
+  "date": "2026-11-29",
+  "hash": "ee8f7e25517cacd7"
  },
  "/guides/how-much-do-you-need-to-retire/": {
-  "date": "2026-11-27",
-  "hash": "96da790480897e9f"
+  "date": "2026-11-29",
+  "hash": "f435ed9a43191896"
  },
  "/guides/how-much-epf-at-58/": {
   "date": "2026-11-27",
@@ -347,13 +351,17 @@
   "date": "2026-11-27",
   "hash": "3cbcdcf8df8b9346"
  },
+ "/guides/how-swp-is-taxed/": {
+  "date": "2026-11-29",
+  "hash": "975d855edf95c37e"
+ },
  "/guides/hra-vs-home-loan-tax-benefits/": {
   "date": "2026-11-27",
   "hash": "cdd559b3b7538535"
  },
  "/guides/is-25x-enough-early-retirement/": {
-  "date": "2026-11-27",
-  "hash": "4a23dcbf0ce0963f"
+  "date": "2026-11-29",
+  "hash": "50f359fb4eb0afd6"
  },
  "/guides/is-employer-group-cover-enough/": {
   "date": "2026-11-27",
@@ -380,8 +388,8 @@
   "hash": "a361221a07f8c180"
  },
  "/guides/lean-fat-coast-fire/": {
-  "date": "2026-11-27",
-  "hash": "c74f2e492944e337"
+  "date": "2026-11-29",
+  "hash": "602b19f3c691c055"
  },
  "/guides/leave-encashment-tax-on-resignation/": {
   "date": "2026-11-27",
@@ -472,12 +480,12 @@
   "hash": "65e9559ed0d7d1b4"
  },
  "/guides/ppf-after-15-years/": {
-  "date": "2026-11-27",
-  "hash": "592e9abdc2ab200e"
+  "date": "2026-11-29",
+  "hash": "23ce313912ef1c57"
  },
  "/guides/ppf-deposit-by-5-april/": {
-  "date": "2026-11-27",
-  "hash": "99563a5e0607b209"
+  "date": "2026-11-29",
+  "hash": "0d99ac348fa2345b"
  },
  "/guides/prepay-home-loan-early-or-later/": {
   "date": "2026-11-27",
@@ -492,8 +500,8 @@
   "hash": "2fda9362da09aadc"
  },
  "/guides/rbi-stop-switch-trusted-person/": {
-  "date": "2026-11-27",
-  "hash": "fec5c11d5270576f"
+  "date": "2026-11-29",
+  "hash": "172cd479c859a2f0"
  },
  "/guides/rent-or-buy-by-age-and-moving-cities/": {
   "date": "2026-11-27",
@@ -512,16 +520,16 @@
   "hash": "9896177c846ef69e"
  },
  "/guides/retire-at-45-bridge-epf-nps/": {
-  "date": "2026-11-27",
-  "hash": "e7fe6c803006fadf"
+  "date": "2026-11-29",
+  "hash": "dd24895a70e58da6"
  },
  "/guides/retire-at-50-55-or-60/": {
-  "date": "2026-11-27",
-  "hash": "f065946b3adfdd36"
+  "date": "2026-11-29",
+  "hash": "65a9db225fec3adb"
  },
  "/guides/retirement-planning-in-your-40s/": {
-  "date": "2026-11-27",
-  "hash": "eedf0279e555cde8"
+  "date": "2026-11-29",
+  "hash": "95cdb5fe04127b80"
  },
  "/guides/return-to-office-cost/": {
   "date": "2026-11-27",
@@ -539,13 +547,17 @@
   "date": "2026-11-20",
   "hash": "0c3bf854890a43fa"
  },
+ "/guides/safe-swp-withdrawal-rate/": {
+  "date": "2026-11-29",
+  "hash": "e7afd39019a543e1"
+ },
  "/guides/salary-under-new-labour-codes/": {
   "date": "2026-11-27",
   "hash": "6794d261122ab882"
  },
  "/guides/savings-rate-early-retirement/": {
-  "date": "2026-11-27",
-  "hash": "c9cce7dee161628b"
+  "date": "2026-11-29",
+  "hash": "65fa8bce48ff9163"
  },
  "/guides/sell-rsus-at-vest-or-hold/": {
   "date": "2026-11-20",
@@ -554,6 +566,10 @@
  "/guides/settlement-not-paid-on-time/": {
   "date": "2026-11-27",
   "hash": "27d19bc8d8347a2a"
+ },
+ "/guides/should-swp-rise-with-inflation/": {
+  "date": "2026-11-29",
+  "hash": "600f5a9600d06cd2"
  },
  "/guides/sip-lower-return/": {
   "date": "2026-11-27",
@@ -587,6 +603,14 @@
   "date": "2026-11-27",
   "hash": "5db9eaeec440f72e"
  },
+ "/guides/swp-monthly-income-explained/": {
+  "date": "2026-11-29",
+  "hash": "5dab14015a0e4d74"
+ },
+ "/guides/swp-vs-fd-monthly-income/": {
+  "date": "2026-11-29",
+  "hash": "0a77c3b53a722487"
+ },
  "/guides/take-home-fell-ctc-same/": {
   "date": "2026-11-27",
   "hash": "c9cff7d2a5ace697"
@@ -604,8 +628,8 @@
   "hash": "9af77793de6ec471"
  },
  "/guides/three-bucket-retirement-plan/": {
-  "date": "2026-11-27",
-  "hash": "3ee3c614ad128c3b"
+  "date": "2026-11-29",
+  "hash": "b74fcb3fcbf95d17"
  },
  "/guides/transfer-pf-dont-withdraw/": {
   "date": "2026-11-27",
@@ -636,16 +660,16 @@
   "hash": "18563e2d1c67f532"
  },
  "/guides/wedding-invite-apk-scam/": {
-  "date": "2026-11-27",
-  "hash": "6cb1451f2bc9cc44"
+  "date": "2026-11-29",
+  "hash": "0b5580d11a16adad"
  },
  "/guides/what-is-your-commute-time-worth/": {
   "date": "2026-11-27",
   "hash": "bfc7cdaf96720012"
  },
  "/guides/whatsapp-web-safety-i4c-advisory/": {
-  "date": "2026-11-27",
-  "hash": "209b0c9734f2f49a"
+  "date": "2026-11-29",
+  "hash": "7ec1a7d57245598c"
  },
  "/guides/when-to-hand-in-notice/": {
   "date": "2026-11-27",
@@ -680,12 +704,12 @@
   "hash": "d511138f94d66190"
  },
  "/nps-calculator/": {
-  "date": "2026-11-27",
-  "hash": "a9075f1685a9273f"
+  "date": "2026-11-29",
+  "hash": "59c7967dca2bd61b"
  },
  "/planning-retirement/": {
-  "date": "2026-11-27",
-  "hash": "ca1bb1d32a2dfe89"
+  "date": "2026-11-29",
+  "hash": "1d4e1913ae1ba644"
  },
  "/prepay-vs-invest/": {
   "date": "2026-11-27",
@@ -700,16 +724,16 @@
   "hash": "ea53d633c3602fd6"
  },
  "/retirement-planner/": {
-  "date": "2026-11-27",
-  "hash": "8b2ea9e3b78b7d6a"
+  "date": "2026-11-29",
+  "hash": "fcba147ba87aa996"
  },
  "/return-to-office-cost-calculator/": {
   "date": "2026-11-27",
   "hash": "89f81f987b191600"
  },
  "/sip-calculator/": {
-  "date": "2026-11-27",
-  "hash": "190c55f9de78ba5d"
+  "date": "2026-11-29",
+  "hash": "120878d89c26dc9a"
  },
  "/stay-safe/": {
   "date": "2026-11-27",
@@ -718,6 +742,10 @@
  "/sukanya-samriddhi-calculator/": {
   "date": "2026-11-27",
   "hash": "8dfaaf0af372d74d"
+ },
+ "/swp-calculator/": {
+  "date": "2026-11-29",
+  "hash": "4069e34f5412d141"
  },
  "/tax-season/": {
   "date": "2026-11-27",
@@ -732,7 +760,7 @@
   "hash": "8e04d7227d35f66c"
  },
  "/tools/": {
-  "date": "2026-11-27",
-  "hash": "9374634ce0b8e5ed"
+  "date": "2026-11-29",
+  "hash": "2c0f253930df1d88"
  }
 }

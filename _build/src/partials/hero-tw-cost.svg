@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="A petrol scooter beside a fuel pump and an electric scooter beside a charging plug, with a rupee-per-km meter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5FE0"/><stop offset="1" stop-color="#0B2A6B"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="#FFFFFF" opacity=".08"><circle cx="190" cy="760" r="80"/><circle cx="1450" cy="740" r="64"/><circle cx="230" cy="160" r="46"/></g><g id="art" transform="translate(-52 33)"><g transform="translate(230 420)"><rect width="150" height="250" rx="18" fill="#E5484D"/><rect x="25" y="30" width="100" height="70" rx="10" fill="#EAF1FF"/>
+<text x="75" y="78" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="34" fill="#0B2A6B">₹</text><rect x="-10" y="240" width="170" height="24" rx="8" fill="#0E1B3D"/>
+<path d="M150 70 h30 q20 0 20 20 v90 q0 20 -20 20 h-10" stroke="#0E1B3D" stroke-width="12" fill="none" stroke-linecap="round"/></g><g transform="translate(400 440) scale(0.9)">
+<path d="M60 170 Q60 110 120 100 L250 100 Q290 100 300 140 L310 170 Z" fill="#EAF1FF"/>
+<path d="M300 140 L340 30 L360 30 L330 150 Z" fill="#EAF1FF"/><rect x="320" y="10" width="70" height="20" rx="10" fill="#0E1B3D"/>
+<path d="M110 100 Q120 60 170 60 L240 60 Q262 60 262 82 L262 100 Z" fill="#7FB0FF"/>
+<circle cx="100" cy="190" r="48" fill="#0E1B3D"/><circle cx="100" cy="190" r="20" fill="#B8C7E6"/>
+<circle cx="330" cy="190" r="48" fill="#0E1B3D"/><circle cx="330" cy="190" r="20" fill="#B8C7E6"/></g><g transform="translate(600 150)"><rect width="420" height="170" rx="24" fill="#FFFFFF"/><text x="210" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" fill="#5876B8">PER KM</text>
+<text x="210" y="132" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="50" fill="#0B2A6B">₹2.27 · ₹0.27</text></g><g transform="translate(900 440) scale(0.9)">
+<path d="M60 170 Q60 110 120 100 L250 100 Q290 100 300 140 L310 170 Z" fill="#D9F5E8"/>
+<path d="M300 140 L340 30 L360 30 L330 150 Z" fill="#D9F5E8"/><rect x="320" y="10" width="70" height="20" rx="10" fill="#0E1B3D"/>
+<path d="M110 100 Q120 60 170 60 L240 60 Q262 60 262 82 L262 100 Z" fill="#3DBE8B"/>
+<circle cx="100" cy="190" r="48" fill="#0E1B3D"/><circle cx="100" cy="190" r="20" fill="#B8C7E6"/>
+<circle cx="330" cy="190" r="48" fill="#0E1B3D"/><circle cx="330" cy="190" r="20" fill="#B8C7E6"/></g><g transform="translate(1290 420)"><rect width="150" height="250" rx="18" fill="#0B7F5A"/><path d="M85 40 L45 130 L78 130 L62 210 L110 110 L78 110 L95 40 Z" fill="#FFD27A"/>
+<rect x="-10" y="240" width="170" height="24" rx="8" fill="#0E1B3D"/>
+<path d="M150 80 h25 q20 0 20 20 v80 q0 20 -20 20 h-10" stroke="#0E1B3D" stroke-width="12" fill="none" stroke-linecap="round"/></g></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="An electric scooter plugged into a home socket beside an electricity meter and a monthly bill">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5FE0"/><stop offset="1" stop-color="#0B2A6B"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="#FFFFFF" opacity=".08"><circle cx="190" cy="760" r="80"/><circle cx="1450" cy="740" r="64"/><circle cx="230" cy="160" r="46"/></g><g id="art" transform="translate(2 33)"><g transform="translate(150 420) scale(0.9)">
+<path d="M60 170 Q60 110 120 100 L250 100 Q290 100 300 140 L310 170 Z" fill="#D9F5E8"/>
+<path d="M300 140 L340 30 L360 30 L330 150 Z" fill="#D9F5E8"/><rect x="320" y="10" width="70" height="20" rx="10" fill="#0E1B3D"/>
+<path d="M110 100 Q120 60 170 60 L240 60 Q262 60 262 82 L262 100 Z" fill="#3DBE8B"/>
+<circle cx="100" cy="190" r="48" fill="#0E1B3D"/><circle cx="100" cy="190" r="20" fill="#B8C7E6"/>
+<circle cx="330" cy="190" r="48" fill="#0E1B3D"/><circle cx="330" cy="190" r="20" fill="#B8C7E6"/></g><g transform="translate(700 330)"><rect width="110" height="130" rx="18" fill="#FFFFFF"/><circle cx="35" cy="55" r="10" fill="#0E1B3D"/><circle cx="75" cy="55" r="10" fill="#0E1B3D"/><circle cx="55" cy="95" r="12" fill="#0E1B3D"/></g>
+<path d="M520 520 Q640 560 700 420" stroke="#0E1B3D" stroke-width="12" fill="none" stroke-linecap="round"/><g transform="translate(860 200)"><rect width="300" height="360" rx="26" fill="#EAF1FF"/><rect x="40" y="40" width="220" height="90" rx="12" fill="#0E1B3D"/>
+<text x="150" y="102" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="50" fill="#7FFFC4">+33 kWh</text><circle cx="150" cy="240" r="70" fill="#FFFFFF"/><path d="M150 240 L195 200" stroke="#E5484D" stroke-width="10" stroke-linecap="round"/></g><g transform="translate(1200 260)"><rect width="200" height="260" rx="16" fill="#FFFFFF"/><rect x="30" y="40" width="140" height="16" rx="8" fill="#B8C7E6"/><rect x="30" y="80" width="110" height="16" rx="8" fill="#B8C7E6"/><rect x="30" y="120" width="140" height="16" rx="8" fill="#B8C7E6"/>
+<text x="100" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="40" fill="#0B2A6B">₹</text></g></g>
+</svg>

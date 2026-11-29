@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="An electric scooter with a ₹5,000 discount tag and a calendar showing 31 March 2028">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5FE0"/><stop offset="1" stop-color="#0B2A6B"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="#FFFFFF" opacity=".08"><circle cx="190" cy="760" r="80"/><circle cx="1450" cy="740" r="64"/><circle cx="230" cy="160" r="46"/></g><g id="art" transform="translate(-29 21)"><g transform="translate(300 400) scale(1.1)">
+<path d="M60 170 Q60 110 120 100 L250 100 Q290 100 300 140 L310 170 Z" fill="#D9F5E8"/>
+<path d="M300 140 L340 30 L360 30 L330 150 Z" fill="#D9F5E8"/><rect x="320" y="10" width="70" height="20" rx="10" fill="#0E1B3D"/>
+<path d="M110 100 Q120 60 170 60 L240 60 Q262 60 262 82 L262 100 Z" fill="#3DBE8B"/>
+<circle cx="100" cy="190" r="48" fill="#0E1B3D"/><circle cx="100" cy="190" r="20" fill="#B8C7E6"/>
+<circle cx="330" cy="190" r="48" fill="#0E1B3D"/><circle cx="330" cy="190" r="20" fill="#B8C7E6"/></g><g transform="translate(420 250)"><path d="M0 40 L40 0 L250 0 L250 120 L40 120 Z" fill="#FFD27A"/><circle cx="34" cy="60" r="12" fill="#0B2A6B"/>
+<text x="150" y="80" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="46" fill="#8A5A00">−₹5,000</text></g><g transform="translate(980 220)"><rect width="320" height="330" rx="26" fill="#FFFFFF"/><path d="M0 26 A26 26 0 0 1 26 0 L294 0 A26 26 0 0 1 320 26 L320 95 L0 95 Z" fill="#0B7F5A"/>
+<text x="160" y="66" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="40" fill="#fff">MAR 2028</text><text x="160" y="250" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="150" fill="#0B2A6B">31</text>
+<rect x="70" y="-24" width="20" height="50" rx="10" fill="#0E1B3D"/><rect x="230" y="-24" width="20" height="50" rx="10" fill="#0E1B3D"/></g></g>
+</svg>
