@@ -88,7 +88,7 @@ HOLD = {
     "t3": ["/fire-calculator/", "/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/is-25x-enough-early-retirement/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/", "/guides/wedding-invite-apk-scam/"],  # wedding-invite APK guide added 24 Nov (your call), source for YouTube video 3
     "t2": ["/best-day-to-resign/", "/guides/when-to-resign-best-last-day/", "/guides/resign-before-or-after-rsu-vesting/", "/guides/joining-bonus-clawback/", "/guides/when-to-hand-in-notice/", "/guides/use-or-encash-leave-before-resigning/", "/guides/wait-for-bonus-or-join-now/"],
 }
-RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec
+RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5", "t11"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec; t11 2 Dec
 # Review builds only: SALARIST_PREVIEW=t1 python3 build.py builds a held batch too (never push such a build).
 RELEASED |= {b for b in os.environ.get("SALARIST_PREVIEW", "").split(",") if b}
 HELD = {p for b, ps in HOLD.items() if b not in RELEASED for p in ps}
@@ -5992,7 +5992,7 @@ CL_TIPS = [
 GUIDES = [  # (path, title, short description, published, image base name, section)
     ("/guides/rent-vs-buy/", "Rent or buy a home in India? How to decide, with a worked example",
      "How to compare renting and buying properly, what each number in the Rent or Buy calculator means, and what changes the answer, worked through one salaried buyer's numbers.",
-     "2026-11-13", "guide-rent-vs-buy", "Your home"),
+     "2026-12-02", "guide-rent-vs-buy", "Your home"),
     ("/guides/long-weekends-2027/", "Long weekends 2027 in India: plan your leave for the longest breaks",
      "Every 2027 central government holiday, the long weekends that need no leave, and the leave days that turn into week-long breaks, worked out with the Salarist leave planner.",
      "2026-11-13", "guide-leave-planner-2027", "Your time off"),
@@ -6439,7 +6439,7 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
      "2026-11-28", "guide-tw-subsidy", "Your car"),
     ("/guides/electric-scooter-charging-cost/", "Electric scooter charging cost: what it adds to your electricity bill",
      "About 33 units a month at 1,000 km: ₹150 to ₹300 at home against ₹2,269 of petrol. Why your real rate is your top slab, subsidy limits, EV meters and public chargers.",
-     "2026-11-28", "guide-tw-charging", "Your car"),
+     "2026-12-02", "guide-tw-charging", "Your car"),
     ("/guides/buying-used-electric-scooter/", "Buying a used electric scooter: the battery checks before you pay",
      "Battery health and warranty decide a used e-scooter's value. The checks, the RC and insurance transfer within 14 days, and how to price what you find.",
      "2026-11-28", "guide-tw-used", "Your car"),

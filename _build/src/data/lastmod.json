@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-01",
-  "hash": "f7b964d0cbf6f6ea"
+  "date": "2026-12-02",
+  "hash": "6fcee3ed128336a1"
  },
  "/about/": {
   "date": "2026-12-01",
@@ -16,16 +16,16 @@
   "hash": "002041c84fffc029"
  },
  "/buying-a-car/": {
-  "date": "2026-12-01",
-  "hash": "a0600f4cc2d5aa37"
+  "date": "2026-12-02",
+  "hash": "1405a97f61a54b6b"
  },
  "/buying-a-home/": {
   "date": "2026-12-01",
   "hash": "3cc7b0ee50c44d1b"
  },
  "/car-ownership-cost/": {
-  "date": "2026-12-01",
-  "hash": "967acd4d3a08c933"
+  "date": "2026-12-02",
+  "hash": "af89da57293cce34"
  },
  "/changing-jobs/": {
   "date": "2026-12-01",
@@ -80,8 +80,8 @@
   "hash": "e865b8b7dee69464"
  },
  "/guides/": {
-  "date": "2026-12-01",
-  "hash": "0ff6c888c01f20a4"
+  "date": "2026-12-02",
+  "hash": "c0733093ff508a70"
  },
  "/guides/25x-rule-retirement-india/": {
   "date": "2026-12-01",
@@ -128,8 +128,12 @@
   "hash": "17203adb37aedaea"
  },
  "/guides/buy-car-december-or-january/": {
-  "date": "2026-12-01",
-  "hash": "c266edb61010b4da"
+  "date": "2026-12-02",
+  "hash": "960de628bc7d45e1"
+ },
+ "/guides/buying-used-electric-scooter/": {
+  "date": "2026-12-02",
+  "hash": "8a60ebdc70cbf3e3"
  },
  "/guides/car-lease-20-percent-slab-and-ev/": {
   "date": "2026-12-01",
@@ -144,8 +148,8 @@
   "hash": "2f1eb4247d5ae1a7"
  },
  "/guides/car-loan-or-cash/": {
-  "date": "2026-12-01",
-  "hash": "57c59b33957c7a9d"
+  "date": "2026-12-02",
+  "hash": "8f3462369e1d8649"
  },
  "/guides/cheapest-way-to-commute-to-office/": {
   "date": "2026-11-27",
@@ -182,6 +186,18 @@
  "/guides/double-income-family-budget/": {
   "date": "2026-12-01",
   "hash": "e45b73fe63974fdf"
+ },
+ "/guides/electric-scooter-battery-replacement-cost/": {
+  "date": "2026-12-02",
+  "hash": "13f708467fe3415c"
+ },
+ "/guides/electric-scooter-charging-cost/": {
+  "date": "2026-12-02",
+  "hash": "769762ed7ee2195e"
+ },
+ "/guides/electric-scooter-subsidy-2026/": {
+  "date": "2026-12-02",
+  "hash": "192543745369bd2a"
  },
  "/guides/employer-nps-14-percent-new-regime/": {
   "date": "2026-12-01",
@@ -232,8 +248,8 @@
   "hash": "045a16e7e3fc9098"
  },
  "/guides/ev-worth-it-1000-km-a-month/": {
-  "date": "2026-12-01",
-  "hash": "53a1998ff50b8589"
+  "date": "2026-12-02",
+  "hash": "7f15e7b0a990099d"
  },
  "/guides/fd-for-senior-citizens-tds-and-tax/": {
   "date": "2026-12-01",
@@ -288,8 +304,8 @@
   "hash": "5a82c025bc8cd287"
  },
  "/guides/government-ev-rule-should-you-switch/": {
-  "date": "2026-12-01",
-  "hash": "f862180faec77fec"
+  "date": "2026-12-02",
+  "hash": "53368f2f4dcb4c71"
  },
  "/guides/gratuity-fixed-term-employees/": {
   "date": "2026-12-01",
@@ -436,8 +452,8 @@
   "hash": "60e8e41759d83752"
  },
  "/guides/motor-insurance-four-layer-15-december/": {
-  "date": "2026-12-01",
-  "hash": "276602b85853a9bb"
+  "date": "2026-12-02",
+  "hash": "0cebf6a776931d9a"
  },
  "/guides/move-closer-to-office-or-commute/": {
   "date": "2026-11-27",
@@ -448,8 +464,8 @@
   "hash": "97907cec2db66ff1"
  },
  "/guides/new-or-used-car/": {
-  "date": "2026-12-01",
-  "hash": "502d5934e4c2f429"
+  "date": "2026-12-02",
+  "hash": "5f2f8efccbab7096"
  },
  "/guides/notice-period-buyout/": {
   "date": "2026-12-01",
@@ -492,8 +508,12 @@
   "hash": "c0f3639483dc95cc"
  },
  "/guides/petrol-cng-or-ev-cost-per-km/": {
-  "date": "2026-12-01",
-  "hash": "246703f272189b41"
+  "date": "2026-12-02",
+  "hash": "c916984f9b0f0ed5"
+ },
+ "/guides/petrol-vs-electric-scooter-cost-per-km/": {
+  "date": "2026-12-02",
+  "hash": "97b124888f803743"
  },
  "/guides/pf-full-basic-or-capped/": {
   "date": "2026-12-01",
@@ -536,8 +556,8 @@
   "hash": "44722cd19cd67239"
  },
  "/guides/rent-vs-buy/": {
-  "date": "2026-12-01",
-  "hash": "a2fa2c0e8dca06bd"
+  "date": "2026-12-02",
+  "hash": "91ae686fca11624c"
  },
  "/guides/resign-before-or-after-rsu-vesting/": {
   "date": "2026-12-01",
@@ -586,6 +606,10 @@
  "/guides/savings-rate-early-retirement/": {
   "date": "2026-12-01",
   "hash": "79323f31310fec58"
+ },
+ "/guides/scooter-on-emi-or-cash/": {
+  "date": "2026-12-02",
+  "hash": "9004b7ce78584e55"
  },
  "/guides/sell-rsus-at-vest-or-hold/": {
   "date": "2026-11-20",
@@ -800,7 +824,11 @@
   "hash": "a3ec85c905b6b177"
  },
  "/tools/": {
-  "date": "2026-12-01",
-  "hash": "fa4da4d9e0578b7e"
+  "date": "2026-12-02",
+  "hash": "85602af213d38f35"
+ },
+ "/two-wheeler-cost-calculator/": {
+  "date": "2026-12-02",
+  "hash": "6a59dae48a183c78"
  }
 }
