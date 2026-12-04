@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="A cardboard office box beside a calendar with 30 days marked and a rupee coin">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5FE0"/><stop offset="1" stop-color="#0B2A6B"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="#FFFFFF" opacity=".08"><circle cx="190" cy="760" r="80"/><circle cx="1450" cy="740" r="64"/><circle cx="230" cy="160" r="46"/></g><g id="art" transform="translate(105 15)"><g transform="translate(260 300)"><path d="M0 80 L340 80 L340 330 L0 330 Z" fill="#C8955A"/><path d="M0 80 L60 0 L400 0 L340 80 Z" fill="#E0B27A"/><path d="M340 80 L400 0 L400 250 L340 330 Z" fill="#A8773F"/>
+<rect x="40" y="20" width="60" height="110" rx="8" fill="#EAF1FF" transform="rotate(-8 70 75)"/><rect x="120" y="10" width="90" height="70" rx="8" fill="#3DBE8B"/>
+<rect x="110" y="170" width="120" height="40" rx="8" fill="#F2D3A6"/></g><g transform="translate(760 220)"><rect x="0" y="0" width="300" height="300" rx="28" fill="#FFFFFF"/><rect x="0" y="0" width="300" height="80" rx="28" fill="#E5484D"/><rect x="0" y="50" width="300" height="30" fill="#E5484D"/>
+<text x="150" y="215" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="140" fill="#0B2A6B">30</text><text x="150" y="268" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="34" fill="#0B2A6B">DAYS</text></g><g transform="translate(1000 520)"><circle cx="60" cy="60" r="70" fill="#FFD27A"/><circle cx="60" cy="60" r="54" fill="#F2B84B"/><text x="60" y="88" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="80" fill="#0B2A6B">₹</text></g></g>
+</svg>

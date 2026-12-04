@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-03",
-  "hash": "ddea2b3193de139b"
+  "date": "2026-12-04",
+  "hash": "185557ab8007d758"
  },
  "/about/": {
   "date": "2026-12-03",
@@ -28,8 +28,8 @@
   "hash": "5d3cd03711598ce8"
  },
  "/changing-jobs/": {
-  "date": "2026-12-03",
-  "hash": "2727acc4673d42d9"
+  "date": "2026-12-04",
+  "hash": "e7c182a43dc35b1e"
  },
  "/company-car-lease-vs-loan/": {
   "date": "2026-12-03",
@@ -68,8 +68,8 @@
   "hash": "62bff94dc6516b19"
  },
  "/full-and-final-settlement/": {
-  "date": "2026-12-03",
-  "hash": "7209e525367c40ea"
+  "date": "2026-12-04",
+  "hash": "12f64e027610f27b"
  },
  "/got-a-bonus/": {
   "date": "2026-12-03",
@@ -80,8 +80,8 @@
   "hash": "91746dfa7398f36a"
  },
  "/guides/": {
-  "date": "2026-12-03",
-  "hash": "8f9a65ea26d94f28"
+  "date": "2026-12-04",
+  "hash": "a853335c4206f4e8"
  },
  "/guides/25x-rule-retirement-india/": {
   "date": "2026-12-03",
@@ -352,8 +352,8 @@
   "hash": "d496b8de028bb9fa"
  },
  "/guides/home-loan-rate-rise-emi-or-tenure/": {
-  "date": "2026-12-03",
-  "hash": "4251e1d2f0d7d814"
+  "date": "2026-12-04",
+  "hash": "e6b21cc173ff4f19"
  },
  "/guides/how-long-will-retirement-savings-last/": {
   "date": "2026-12-03",
@@ -426,6 +426,10 @@
  "/guides/laddering-term-insurance/": {
   "date": "2026-12-03",
   "hash": "1f21a9da8c2718d6"
+ },
+ "/guides/laid-off-severance-tax-first-30-days/": {
+  "date": "2026-12-04",
+  "hash": "fd225061d1f9a21d"
  },
  "/guides/lean-fat-coast-fire/": {
   "date": "2026-12-03",
@@ -852,8 +856,8 @@
   "hash": "82a6f1bc5f2fd8a1"
  },
  "/tools/": {
-  "date": "2026-12-03",
-  "hash": "571e8ef7732450e6"
+  "date": "2026-12-04",
+  "hash": "364033b314bbd4a2"
  },
  "/two-wheeler-cost-calculator/": {
   "date": "2026-12-03",
