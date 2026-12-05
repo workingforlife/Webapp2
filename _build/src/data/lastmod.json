@@ -1,15 +1,15 @@
 {
  "/": {
-  "date": "2026-12-04",
-  "hash": "185557ab8007d758"
+  "date": "2026-12-05",
+  "hash": "cc0fbd2a9cdcb365"
  },
  "/about/": {
   "date": "2026-12-03",
   "hash": "ecfc1838e9505e4d"
  },
  "/best-day-to-resign/": {
-  "date": "2026-12-03",
-  "hash": "648bad172272808c"
+  "date": "2026-12-05",
+  "hash": "46f9703c304e4639"
  },
  "/budget-planner/": {
   "date": "2026-12-03",
@@ -28,8 +28,8 @@
   "hash": "5d3cd03711598ce8"
  },
  "/changing-jobs/": {
-  "date": "2026-12-04",
-  "hash": "e7c182a43dc35b1e"
+  "date": "2026-12-05",
+  "hash": "db1897a698651ecd"
  },
  "/company-car-lease-vs-loan/": {
   "date": "2026-12-03",
@@ -56,8 +56,8 @@
   "hash": "9bfb6fb91ef9f4d9"
  },
  "/esop-rsu-tax-calculator/": {
-  "date": "2026-11-20",
-  "hash": "73d9924bc375598e"
+  "date": "2026-12-05",
+  "hash": "fbf56e40973b0b29"
  },
  "/fd-ppf-rd-calculator/": {
   "date": "2026-12-03",
@@ -80,8 +80,8 @@
   "hash": "91746dfa7398f36a"
  },
  "/guides/": {
-  "date": "2026-12-04",
-  "hash": "a853335c4206f4e8"
+  "date": "2026-12-05",
+  "hash": "1f038e285a623c27"
  },
  "/guides/25x-rule-retirement-india/": {
   "date": "2026-12-03",
@@ -168,8 +168,8 @@
   "hash": "f099aacd7970df3a"
  },
  "/guides/compare-job-offers-worked-example/": {
-  "date": "2026-12-03",
-  "hash": "fc213b18991cf7d1"
+  "date": "2026-12-05",
+  "hash": "c201f2ba56ae9ce6"
  },
  "/guides/cumulative-fd-or-monthly-payout/": {
   "date": "2026-12-03",
@@ -248,8 +248,8 @@
   "hash": "4061cc620575a5d9"
  },
  "/guides/esop-tax-exercise-and-sale/": {
-  "date": "2026-11-20",
-  "hash": "045a16e7e3fc9098"
+  "date": "2026-12-05",
+  "hash": "705dec72e2d5426f"
  },
  "/guides/ev-worth-it-1000-km-a-month/": {
   "date": "2026-12-03",
@@ -288,8 +288,8 @@
   "hash": "8adcf1bec144c153"
  },
  "/guides/foreign-rsu-schedule-fa-tax-credit/": {
-  "date": "2026-11-20",
-  "hash": "676a0e2abaaaa8bd"
+  "date": "2026-12-05",
+  "hash": "4ce3d356e37b12b9"
  },
  "/guides/form-121-stop-tds-fd-interest/": {
   "date": "2026-12-03",
@@ -336,8 +336,8 @@
   "hash": "0a2bb7ae0a61ff76"
  },
  "/guides/higher-ctc-less-in-hand/": {
-  "date": "2026-12-03",
-  "hash": "e6504ea00accdca6"
+  "date": "2026-12-05",
+  "hash": "27da8b44c4c8f302"
  },
  "/guides/hike-take-home-after-tax/": {
   "date": "2026-12-03",
@@ -412,12 +412,12 @@
   "hash": "26b9dd267999969c"
  },
  "/guides/joining-bonus-clawback/": {
-  "date": "2026-12-03",
-  "hash": "1765288cbe71bf0b"
+  "date": "2026-12-05",
+  "hash": "9316a1157a791664"
  },
  "/guides/joining-bonus-stock-job-offer/": {
-  "date": "2026-12-03",
-  "hash": "468e2d7ebe70364c"
+  "date": "2026-12-05",
+  "hash": "fa7383477f8bc299"
  },
  "/guides/keep-or-sell-your-home/": {
   "date": "2026-12-03",
@@ -496,8 +496,8 @@
   "hash": "ecbc6dd9f26a5134"
  },
  "/guides/office-days-commute-cost/": {
-  "date": "2026-12-03",
-  "hash": "b0e3ee00b419dcf9"
+  "date": "2026-12-05",
+  "hash": "2dd93a353cfd25fd"
  },
  "/guides/open-sukanya-samriddhi-account/": {
   "date": "2026-12-03",
@@ -584,8 +584,8 @@
   "hash": "81b438a374468196"
  },
  "/guides/resign-before-or-after-rsu-vesting/": {
-  "date": "2026-12-03",
-  "hash": "ef7dbcebb8b6b175"
+  "date": "2026-12-05",
+  "hash": "60f7fc55611e405a"
  },
  "/guides/restricted-holidays-2027/": {
   "date": "2026-12-03",
@@ -612,12 +612,12 @@
   "hash": "a4be57fd1156297c"
  },
  "/guides/rsu-esop-price-falls-after-vesting/": {
-  "date": "2026-11-20",
-  "hash": "48af9488bcfabf2e"
+  "date": "2026-12-05",
+  "hash": "552c52cbce40fab0"
  },
  "/guides/rsu-tax-india-worked-example/": {
-  "date": "2026-11-20",
-  "hash": "0c3bf854890a43fa"
+  "date": "2026-12-05",
+  "hash": "85036e5a1a690657"
  },
  "/guides/safe-swp-withdrawal-rate/": {
   "date": "2026-12-03",
@@ -636,8 +636,8 @@
   "hash": "15baefcf9c2fee1d"
  },
  "/guides/sell-rsus-at-vest-or-hold/": {
-  "date": "2026-11-20",
-  "hash": "9c122e0d27800367"
+  "date": "2026-12-05",
+  "hash": "3909d47f456530c5"
  },
  "/guides/settlement-not-paid-on-time/": {
   "date": "2026-12-03",
@@ -656,8 +656,8 @@
   "hash": "e2bb47eb1c2e7f9c"
  },
  "/guides/startup-esop-tax-deferral/": {
-  "date": "2026-11-20",
-  "hash": "10e3a5a7ab148805"
+  "date": "2026-12-05",
+  "hash": "5ba5cb365e16e1fe"
  },
  "/guides/step-up-sip/": {
   "date": "2026-12-03",
@@ -680,8 +680,8 @@
   "hash": "4c2e135fb2b1f50a"
  },
  "/guides/switch-jobs-before-5-years-gratuity/": {
-  "date": "2026-12-03",
-  "hash": "4227fb7c6949a154"
+  "date": "2026-12-05",
+  "hash": "833c6b66fe4c9090"
  },
  "/guides/swp-monthly-income-explained/": {
   "date": "2026-12-03",
@@ -724,24 +724,24 @@
   "hash": "7da75b5305fe9d59"
  },
  "/guides/use-or-encash-leave-before-resigning/": {
-  "date": "2026-12-03",
-  "hash": "d6718f440181c6df"
+  "date": "2026-12-05",
+  "hash": "3de197a350bd6cda"
  },
  "/guides/value-variable-pay-job-offer/": {
-  "date": "2026-12-03",
-  "hash": "1453f8a690fc6152"
+  "date": "2026-12-05",
+  "hash": "f72096dac57549e1"
  },
  "/guides/voluntary-exit-offer-how-to-judge/": {
-  "date": "2026-12-03",
-  "hash": "c2d52da1ed1f2b2e"
+  "date": "2026-12-05",
+  "hash": "2976d812c79249d4"
  },
  "/guides/vpf-worth-it/": {
   "date": "2026-12-03",
   "hash": "55edeb92b2c1f860"
  },
  "/guides/wait-for-bonus-or-join-now/": {
-  "date": "2026-12-03",
-  "hash": "1dbe88da9a1fcbd9"
+  "date": "2026-12-05",
+  "hash": "cf1bb19e0034393a"
  },
  "/guides/wedding-invite-apk-scam/": {
   "date": "2026-12-03",
@@ -760,12 +760,12 @@
   "hash": "f4f2e8f494fba657"
  },
  "/guides/when-to-hand-in-notice/": {
-  "date": "2026-12-03",
-  "hash": "83e9b8b4caa84b48"
+  "date": "2026-12-05",
+  "hash": "d9be380c670561e1"
  },
  "/guides/when-to-resign-best-last-day/": {
-  "date": "2026-12-03",
-  "hash": "834e922464c47b14"
+  "date": "2026-12-05",
+  "hash": "d6d9a82ef975fe8e"
  },
  "/guides/why-eps-pension-is-low/": {
   "date": "2026-12-03",
@@ -780,8 +780,8 @@
   "hash": "c7429a890ac0d675"
  },
  "/job-offer-comparator/": {
-  "date": "2026-12-03",
-  "hash": "9219878209cc1df4"
+  "date": "2026-12-05",
+  "hash": "3eedd9b0503a6937"
  },
  "/labour-codes-salary-calculator/": {
   "date": "2026-12-03",
@@ -844,8 +844,8 @@
   "hash": "11dba6a55b2bc006"
  },
  "/tax-season/": {
-  "date": "2026-12-03",
-  "hash": "90024aac85977f8c"
+  "date": "2026-12-05",
+  "hash": "977a658343ab3b36"
  },
  "/term-insurance-calculator/": {
   "date": "2026-12-03",
@@ -856,8 +856,8 @@
   "hash": "82a6f1bc5f2fd8a1"
  },
  "/tools/": {
-  "date": "2026-12-04",
-  "hash": "364033b314bbd4a2"
+  "date": "2026-12-05",
+  "hash": "00f4b2beeba09783"
  },
  "/two-wheeler-cost-calculator/": {
   "date": "2026-12-03",

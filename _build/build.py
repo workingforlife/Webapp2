@@ -89,7 +89,7 @@ HOLD = {
     "t3": ["/fire-calculator/", "/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/is-25x-enough-early-retirement/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/", "/guides/wedding-invite-apk-scam/"],  # wedding-invite APK guide added 24 Nov (your call), source for YouTube video 3
     "t2": ["/best-day-to-resign/", "/guides/when-to-resign-best-last-day/", "/guides/resign-before-or-after-rsu-vesting/", "/guides/joining-bonus-clawback/", "/guides/when-to-hand-in-notice/", "/guides/use-or-encash-leave-before-resigning/", "/guides/wait-for-bonus-or-join-now/"],
 }
-RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5", "t11", "t6", "s12"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec; t11 2 Dec; t6 3 Dec; s12 4 Dec
+RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5", "t11", "t6", "s12", "t7"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec; t11 2 Dec; t6 3 Dec; s12 4 Dec; t7 5 Dec
 # Review builds only: SALARIST_PREVIEW=t1 python3 build.py builds a held batch too (never push such a build).
 RELEASED |= {b for b in os.environ.get("SALARIST_PREVIEW", "").split(",") if b}
 HELD = {p for b, ps in HOLD.items() if b not in RELEASED for p in ps}
@@ -6130,22 +6130,22 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
      "2026-11-29", "guide-sw-annuity", "Your investments"),
     ("/guides/rsu-tax-india-worked-example/", "How are RSUs taxed in India? One vest, worked out",
      "One person's 100 RSUs from a US-listed employer: salary tax on vesting, surcharge above ₹50 lakh, capital gains on sale, and what he keeps.",
-     "2026-11-20", "guide-so-main", "Your tax"),
+     "2026-12-05", "guide-so-main", "Your tax"),
     ("/guides/esop-tax-exercise-and-sale/", "ESOP tax in India: what you pay when you exercise and when you sell",
      "No tax at grant or vesting; tax on exercise as salary, then capital gains on sale. One person's 1,000 options, with the cash you need.",
-     "2026-11-20", "guide-so-esop", "Your tax"),
+     "2026-12-05", "guide-so-esop", "Your tax"),
     ("/guides/sell-rsus-at-vest-or-hold/", "Should you sell your RSUs when they vest or hold them?",
      "Selling at vest costs no extra tax; holding is a bet on one company. One person's RSUs at five sale prices, sold at 14 and 25 months.",
-     "2026-11-20", "guide-so-hold", "Your tax"),
+     "2026-12-05", "guide-so-hold", "Your tax"),
     ("/guides/startup-esop-tax-deferral/", "Start-up ESOPs: when do you pay the tax?",
      "Eligible start-up employees can defer ESOP tax for up to 60 months, until a sale or until they leave. Who qualifies and when the tax falls due.",
-     "2026-11-20", "guide-so-startup", "Your tax"),
+     "2026-12-05", "guide-so-startup", "Your tax"),
     ("/guides/foreign-rsu-schedule-fa-tax-credit/", "Foreign RSUs in India: Schedule FA and the 24-month rule",
      "US and other foreign shares count as unlisted in India: 24 months to long-term, no ₹1.25 lakh exemption, and Schedule FA every year.",
-     "2026-11-20", "guide-so-foreign", "Your tax"),
+     "2026-12-05", "guide-so-foreign", "Your tax"),
     ("/guides/rsu-esop-price-falls-after-vesting/", "What happens to your tax if the share price falls after vesting?",
      "The salary tax on vesting or exercise stays even if the price falls. What it costs one person, and what the capital loss can still do.",
-     "2026-11-20", "guide-so-fall", "Your tax"),
+     "2026-12-05", "guide-so-fall", "Your tax"),
     ("/guides/did-your-hike-beat-inflation/", "Did your hike beat inflation? One raise, checked month by month",
      "One person's 7% hike against the official price index for the exact months: real raise, what's left at today's prices, after tax and against her own costs.",
      "2026-12-03", "guide-hv-main", "Your pay"),
