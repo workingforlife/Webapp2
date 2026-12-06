@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-05",
-  "hash": "cc0fbd2a9cdcb365"
+  "date": "2026-12-06",
+  "hash": "3f7d33512c7ec5f5"
  },
  "/about/": {
   "date": "2026-12-03",
@@ -60,8 +60,8 @@
   "hash": "fbf56e40973b0b29"
  },
  "/fd-ppf-rd-calculator/": {
-  "date": "2026-12-03",
-  "hash": "de6475d16b3e5f08"
+  "date": "2026-12-06",
+  "hash": "ca8bd640b6e3ef86"
  },
  "/fire-calculator/": {
   "date": "2026-12-03",
@@ -72,16 +72,16 @@
   "hash": "12f64e027610f27b"
  },
  "/got-a-bonus/": {
-  "date": "2026-12-03",
-  "hash": "fadbc5718608dcb9"
+  "date": "2026-12-06",
+  "hash": "ea92a1323871123e"
  },
  "/gratuity-calculator/": {
   "date": "2026-12-03",
   "hash": "91746dfa7398f36a"
  },
  "/guides/": {
-  "date": "2026-12-05",
-  "hash": "1f038e285a623c27"
+  "date": "2026-12-06",
+  "hash": "1e9ab7f7b034e9c5"
  },
  "/guides/25x-rule-retirement-india/": {
   "date": "2026-12-03",
@@ -263,6 +263,10 @@
   "date": "2026-12-03",
   "hash": "9f702dce5a8f3f20"
  },
+ "/guides/fd-rates-rising-lock-in-ladder-or-wait/": {
+  "date": "2026-12-06",
+  "hash": "32c58e96bfd9c0dc"
+ },
  "/guides/fd-rd-or-ppf/": {
   "date": "2026-12-03",
   "hash": "5ad153189dca9f3e"
@@ -352,8 +356,8 @@
   "hash": "d496b8de028bb9fa"
  },
  "/guides/home-loan-rate-rise-emi-or-tenure/": {
-  "date": "2026-12-04",
-  "hash": "e6b21cc173ff4f19"
+  "date": "2026-12-05",
+  "hash": "7c90e8df35cafa17"
  },
  "/guides/how-long-will-retirement-savings-last/": {
   "date": "2026-12-03",
@@ -856,8 +860,8 @@
   "hash": "82a6f1bc5f2fd8a1"
  },
  "/tools/": {
-  "date": "2026-12-05",
-  "hash": "00f4b2beeba09783"
+  "date": "2026-12-06",
+  "hash": "6b03e1370f13f408"
  },
  "/two-wheeler-cost-calculator/": {
   "date": "2026-12-03",
