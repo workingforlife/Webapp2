@@ -90,7 +90,7 @@ HOLD = {
     "t3": ["/fire-calculator/", "/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/is-25x-enough-early-retirement/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/", "/guides/wedding-invite-apk-scam/"],  # wedding-invite APK guide added 24 Nov (your call), source for YouTube video 3
     "t2": ["/best-day-to-resign/", "/guides/when-to-resign-best-last-day/", "/guides/resign-before-or-after-rsu-vesting/", "/guides/joining-bonus-clawback/", "/guides/when-to-hand-in-notice/", "/guides/use-or-encash-leave-before-resigning/", "/guides/wait-for-bonus-or-join-now/"],
 }
-RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5", "t11", "t6", "s12", "t7", "s13"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec; t11 2 Dec; t6 3 Dec; s12 4 Dec; t7 5 Dec; s13 6 Dec
+RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5", "t11", "t6", "s12", "t7", "s13", "t8"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec; t11 2 Dec; t6 3 Dec; s12 4 Dec; t7 5 Dec; s13 6 Dec; t8 7 Dec
 # Review builds only: SALARIST_PREVIEW=t1 python3 build.py builds a held batch too (never push such a build).
 RELEASED |= {b for b in os.environ.get("SALARIST_PREVIEW", "").split(",") if b}
 HELD = {p for b, ps in HOLD.items() if b not in RELEASED for p in ps}
@@ -6331,25 +6331,25 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
      "2026-11-19", "guide-term-until", "Your money"),
     ("/guides/how-much-health-insurance-do-you-need/", "How much health insurance do you need? One family's numbers",
      "How to size your family's health cover from what a bad year in hospital costs, with medical inflation, a super top-up, employer cover and parents.",
-     "2026-11-20", "guide-hc-main", "Your money"),
+     "2026-12-07", "guide-hc-main", "Your money"),
     ("/guides/super-top-up-health-insurance/", "Base policy plus super top-up: the cheapest way to high health cover",
      "How a super top-up and its aggregate deductible work, one big claim step by step, and how it differs from a plain top-up.",
-     "2026-11-20", "guide-hc-supertop", "Your money"),
+     "2026-12-07", "guide-hc-supertop", "Your money"),
     ("/guides/is-employer-health-insurance-enough/", "Is your employer's health insurance enough?",
      "What group cover gives you, why it isn't enough on its own, what happens when you leave, and how to use it with your own policy.",
-     "2026-11-20", "guide-hc-employer", "Your money"),
+     "2026-12-07", "guide-hc-employer", "Your money"),
     ("/guides/health-insurance-for-parents/", "Health insurance for parents: their own policy or your family floater?",
      "Why parents are better on a separate policy, how much cover they need, buying after 60, and the extra tax deduction.",
-     "2026-11-20", "guide-hc-parents", "Your money"),
+     "2026-12-07", "guide-hc-parents", "Your money"),
     ("/guides/medical-inflation-health-cover/", "Is ₹5 lakh of health cover enough? What medical inflation does to it",
      "Medical costs rise about 10% a year. What that does to a fixed cover, and how much a family needs to keep up.",
-     "2026-11-20", "guide-hc-inflation", "Your money"),
+     "2026-12-07", "guide-hc-inflation", "Your money"),
     ("/guides/health-insurance-checklist-before-you-buy/", "What to check before you buy health insurance",
      "Eight clauses that decide how much a claim pays, with a room rent example and the waiting periods in one table.",
-     "2026-11-20", "guide-hc-checklist", "Your money"),
+     "2026-12-07", "guide-hc-checklist", "Your money"),
     ("/guides/health-insurance-opd-maternity-cataract/", "What health insurance doesn't fully cover: OPD, maternity and cataract",
      "Doctor visits and medicines, maternity waiting periods and limits, cataract caps, robotic surgery and other limits to check.",
-     "2026-11-20", "guide-hc-exclusions", "Your money"),
+     "2026-12-07", "guide-hc-exclusions", "Your money"),
     ("/guides/return-to-office-cost/", "Back to office five days a week: what it really costs you",
      "One commute worked out: fuel, parking and lunches, the hours on the road, the pay rise that would cover it, and ways to cut it.",
      "2026-11-20", "guide-rt-main", "Your pay"),
@@ -6472,10 +6472,10 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
      "2026-11-27", "guide-loan-insurance-rules", "Your money"),
     ("/guides/nps-swasthya-health-cover/", "NPS Swasthya: health cover through NPS, with one family's bills",
      "PFRDA's NPS Swasthya pairs a super top-up of up to ₹30 lakh with an NPS account for medical bills. What you get, what it costs, and who should skip it.",
-     "2026-11-30", "guide-nps-swasthya", "Your money"),
+     "2026-12-07", "guide-nps-swasthya", "Your money"),
     ("/guides/keep-health-cover-after-leaving-job/", "Laid off or leaving your job? How to keep your health cover",
      "Your office cover usually ends on your last day. Migrate to the same insurer's policy before then and keep the waiting periods you've served.",
-     "2026-11-26", "guide-keep-health-cover", "Your pay"),
+     "2026-12-07", "guide-keep-health-cover", "Your pay"),
     ("/guides/life-certificate-30-november-pension/", "Parent's pension: submit the life certificate by 30 November",
      "Face scan at home, a postman at the door or the bank: how to keep a parent's pension coming, check it was accepted, and spot the fake update call.",
      "2026-11-26", "guide-life-certificate", "Your money"),
@@ -15206,7 +15206,7 @@ def guide_nps_swasthya():
 <p>The guidelines create no tax break of their own, and nothing yet says how contributions, premiums or withdrawals here are taxed. Under the new regime there's no deduction for health premiums or your own NPS contributions anyway. In the old regime, don't count on a deduction until the tax department clarifies it.</p>
 
 <h2 id="join">Joining, and what to ask first</h2>
-<p>You join through a pension fund that offers NPS Swasthya, on the NPS website or through a Point of Presence, with KYC. At launch only one pension fund offered it, and some sites have said public sign-up isn't fully open yet, so check with the pension fund before you count on it. Before you pay, ask for:</p>
+<p>You join through a pension fund that offers NPS Swasthya, on the NPS website or through a Point of Presence, with KYC. Three pension funds now offer it (Tata, Axis and ICICI), and you can sign up online on the enrolment platform PFRDA has named, npscentral.in. Check the fund's current instructions before you start. Before you pay, ask for:</p>
 <ol class="g-check">
   <li><strong>The premium</strong> for your family, at your age band, on each cover option, with GST.</li>
   <li><strong>The insurer, the claims administrator and the hospital network</strong> near you.</li>
@@ -15225,7 +15225,7 @@ def guide_nps_swasthya():
 </ul>
 
 <h2 id="method">Sources</h2>
-<p>PFRDA, Operational Guidelines for NPS Swasthya under the National Pension System (NPS), 2026, circular PFRDA/2026/49/NPS-SWASTHYA/01, 18 September 2026, in force immediately: clause 4 (eligibility; two parts, policy mandatory), 5 (initial contribution: first-year premium, ₹200 plus taxes, ₹1,000; later ₹10), 6 (investment pattern), 7 (NPS charges plus up to 0.08% a year), 8 (withdrawals up to 25% of contributions, paid to the provider), 9 (transfers up to the deductible), 12 (premature exit), 13 (normal exit and death), 14 (renewal alerts and lapse), 30 (standard policy: deductible and cover pairs, family, ages, waiting periods, room, co-payment), 31 (premium by entry age; renewal from the account; no rise for a claim). {L("https://npstrust.org.in/", "NPS Trust")}, Frequently Asked Questions on NPS Swasthya, updated 8 October 2026: no existing NPS account needed; deductible can be met from another policy; investment as the Central Government scheme. Launch on 1 October 2026 (NPS Diwas): Outlook Money and Business Today, 1 October 2026. Premiums and retail comparison: Value Research, 6 October 2026. Neha is a made-up example. We don't recommend any pension fund, insurer or product. Read <a href="/methodology/">how we check our facts</a>.</p>
+<p>PFRDA, Operational Guidelines for NPS Swasthya under the National Pension System (NPS), 2026, circular PFRDA/2026/49/NPS-SWASTHYA/01, 18 September 2026, in force immediately: clause 4 (eligibility; two parts, policy mandatory), 5 (initial contribution: first-year premium, ₹200 plus taxes, ₹1,000; later ₹10), 6 (investment pattern), 7 (NPS charges plus up to 0.08% a year), 8 (withdrawals up to 25% of contributions, paid to the provider), 9 (transfers up to the deductible), 12 (premature exit), 13 (normal exit and death), 14 (renewal alerts and lapse), 30 (standard policy: deductible and cover pairs, family, ages, waiting periods, room, co-payment), 31 (premium by entry age; renewal from the account; no rise for a claim). {L("https://npstrust.org.in/", "NPS Trust")}, Frequently Asked Questions on NPS Swasthya, updated 8 October 2026: no existing NPS account needed; deductible can be met from another policy; investment as the Central Government scheme. Launch on 1 October 2026 (NPS Diwas): Outlook Money and Business Today, 1 October 2026. Participating pension funds (as last checked in November 2026) and the enrolment platform: Policybazaar and govtschemes.in, checked 6 December 2026. Premiums and retail comparison: Value Research, 6 October 2026. Neha is a made-up example. We don't recommend any pension fund, insurer or product. Read <a href="/methodology/">how we check our facts</a>.</p>
 <p class="g-note">For information, not insurance or investment advice. Check the policy wording and your pension fund's terms.</p>
 </div>
 </article>

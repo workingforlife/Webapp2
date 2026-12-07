@@ -1,19 +1,19 @@
 {
  "/": {
-  "date": "2026-12-06",
-  "hash": "3f7d33512c7ec5f5"
+  "date": "2026-12-07",
+  "hash": "fd1c3b4fd07d0073"
  },
  "/about/": {
   "date": "2026-12-03",
   "hash": "ecfc1838e9505e4d"
  },
  "/best-day-to-resign/": {
-  "date": "2026-12-05",
-  "hash": "46f9703c304e4639"
+  "date": "2026-12-07",
+  "hash": "963902985f516ffa"
  },
  "/budget-planner/": {
-  "date": "2026-12-03",
-  "hash": "171a33667bdc1ba0"
+  "date": "2026-12-07",
+  "hash": "55debb0c57d55af4"
  },
  "/buying-a-car/": {
   "date": "2026-12-03",
@@ -28,8 +28,8 @@
   "hash": "5d3cd03711598ce8"
  },
  "/changing-jobs/": {
-  "date": "2026-12-05",
-  "hash": "db1897a698651ecd"
+  "date": "2026-12-07",
+  "hash": "30687125c5ed5479"
  },
  "/company-car-lease-vs-loan/": {
   "date": "2026-12-03",
@@ -68,8 +68,8 @@
   "hash": "62bff94dc6516b19"
  },
  "/full-and-final-settlement/": {
-  "date": "2026-12-04",
-  "hash": "12f64e027610f27b"
+  "date": "2026-12-07",
+  "hash": "8245df710b283238"
  },
  "/got-a-bonus/": {
   "date": "2026-12-06",
@@ -80,8 +80,8 @@
   "hash": "91746dfa7398f36a"
  },
  "/guides/": {
-  "date": "2026-12-06",
-  "hash": "1e9ab7f7b034e9c5"
+  "date": "2026-12-07",
+  "hash": "c1d291727e6e28d5"
  },
  "/guides/25x-rule-retirement-india/": {
   "date": "2026-12-03",
@@ -120,12 +120,12 @@
   "hash": "0874e91808779aeb"
  },
  "/guides/budget-on-50000-1-lakh-2-lakh-salary/": {
-  "date": "2026-12-03",
-  "hash": "e4ff0b2ffeab4f5d"
+  "date": "2026-12-07",
+  "hash": "0737b50a5f5a06c1"
  },
  "/guides/budgeting-with-a-bonus/": {
-  "date": "2026-12-03",
-  "hash": "60e38d33d9ba78c9"
+  "date": "2026-12-07",
+  "hash": "4ed4d7c40ad994b3"
  },
  "/guides/buy-car-december-or-january/": {
   "date": "2026-12-03",
@@ -168,8 +168,8 @@
   "hash": "f099aacd7970df3a"
  },
  "/guides/compare-job-offers-worked-example/": {
-  "date": "2026-12-05",
-  "hash": "c201f2ba56ae9ce6"
+  "date": "2026-12-07",
+  "hash": "ad1fe9738df90705"
  },
  "/guides/cumulative-fd-or-monthly-payout/": {
   "date": "2026-12-03",
@@ -184,12 +184,12 @@
   "hash": "bf8d241c411cf035"
  },
  "/guides/digital-arrest-scam/": {
-  "date": "2026-12-03",
-  "hash": "113c99f1122ede53"
+  "date": "2026-12-07",
+  "hash": "82f4333fb23ce13d"
  },
  "/guides/double-income-family-budget/": {
-  "date": "2026-12-03",
-  "hash": "6239149c05a3d4e3"
+  "date": "2026-12-07",
+  "hash": "f96e6b42aa92d62e"
  },
  "/guides/electric-scooter-battery-replacement-cost/": {
   "date": "2026-12-03",
@@ -276,8 +276,8 @@
   "hash": "f41f28ee07939b35"
  },
  "/guides/first-salary-budget/": {
-  "date": "2026-12-03",
-  "hash": "daa3a324b90b06b0"
+  "date": "2026-12-07",
+  "hash": "c57fcaf9633a0fb1"
  },
  "/guides/first-sip-on-first-salary/": {
   "date": "2026-12-03",
@@ -300,16 +300,16 @@
   "hash": "65c353a33606dadd"
  },
  "/guides/full-and-final-settlement-explained/": {
-  "date": "2026-12-03",
-  "hash": "eb2b60fce0fc4d30"
+  "date": "2026-12-07",
+  "hash": "423dcab26d8dcc5f"
  },
  "/guides/garden-leave-pay-pf-joining/": {
-  "date": "2026-12-03",
-  "hash": "e52e9962939a7300"
+  "date": "2026-12-07",
+  "hash": "b08b219ed17bd5d5"
  },
  "/guides/get-frozen-cyber-fraud-money-back/": {
-  "date": "2026-12-03",
-  "hash": "6832bdfb64aef525"
+  "date": "2026-12-07",
+  "hash": "aa10449e7d6ca090"
  },
  "/guides/government-ev-rule-should-you-switch/": {
   "date": "2026-12-03",
@@ -328,12 +328,24 @@
   "hash": "1cd8ad2c73e1dd43"
  },
  "/guides/gta-6-ps5-cost-emi-or-save/": {
-  "date": "2026-12-03",
-  "hash": "10d9217a43c83b58"
+  "date": "2026-12-07",
+  "hash": "cf5500430fa8e612"
  },
  "/guides/gta-6-scams-fake-downloads/": {
-  "date": "2026-12-03",
-  "hash": "51bd2b870e95da51"
+  "date": "2026-12-07",
+  "hash": "d8582c3628ef6b62"
+ },
+ "/guides/health-insurance-checklist-before-you-buy/": {
+  "date": "2026-12-07",
+  "hash": "165e2c2cc927ad89"
+ },
+ "/guides/health-insurance-for-parents/": {
+  "date": "2026-12-07",
+  "hash": "c9c05ad662830c09"
+ },
+ "/guides/health-insurance-opd-maternity-cataract/": {
+  "date": "2026-12-07",
+  "hash": "6f0043b1fe711c09"
  },
  "/guides/higher-basic-more-tax/": {
   "date": "2026-12-03",
@@ -352,8 +364,8 @@
   "hash": "e2ad74d19a44ac62"
  },
  "/guides/home-loan-insurance-vs-term-plan/": {
-  "date": "2026-12-03",
-  "hash": "d496b8de028bb9fa"
+  "date": "2026-12-07",
+  "hash": "3d0bc34221e55ba5"
  },
  "/guides/home-loan-rate-rise-emi-or-tenure/": {
   "date": "2026-12-05",
@@ -371,13 +383,17 @@
   "date": "2026-12-03",
   "hash": "2339b67132f027f2"
  },
+ "/guides/how-much-health-insurance-do-you-need/": {
+  "date": "2026-12-07",
+  "hash": "47163444c19f9392"
+ },
  "/guides/how-much-sip-do-you-need/": {
   "date": "2026-12-03",
   "hash": "c951a948fece3607"
  },
  "/guides/how-much-term-insurance-do-you-need/": {
-  "date": "2026-12-03",
-  "hash": "77b0b59437974c5a"
+  "date": "2026-12-07",
+  "hash": "8f2f1282d8f730b3"
  },
  "/guides/how-mutual-fund-gains-are-taxed/": {
   "date": "2026-12-03",
@@ -396,16 +412,20 @@
   "hash": "58359888a612eee2"
  },
  "/guides/installed-apk-from-link-what-to-do/": {
-  "date": "2026-12-03",
-  "hash": "5c2c9039b07276ec"
+  "date": "2026-12-07",
+  "hash": "21e33911bc4abae8"
  },
  "/guides/is-25x-enough-early-retirement/": {
   "date": "2026-12-03",
   "hash": "5f48cf0a6ca894fd"
  },
  "/guides/is-employer-group-cover-enough/": {
-  "date": "2026-12-03",
-  "hash": "0a8aa0fd689c8fb7"
+  "date": "2026-12-07",
+  "hash": "08a188d0555b0ef2"
+ },
+ "/guides/is-employer-health-insurance-enough/": {
+  "date": "2026-12-07",
+  "hash": "b5303a6636c5b87b"
  },
  "/guides/is-gratuity-taxable-20-lakh-limit/": {
   "date": "2026-12-03",
@@ -423,17 +443,21 @@
   "date": "2026-12-05",
   "hash": "fa7383477f8bc299"
  },
+ "/guides/keep-health-cover-after-leaving-job/": {
+  "date": "2026-12-07",
+  "hash": "4fe3147004e04c34"
+ },
  "/guides/keep-or-sell-your-home/": {
   "date": "2026-12-03",
   "hash": "c2ecef200050d810"
  },
  "/guides/laddering-term-insurance/": {
-  "date": "2026-12-03",
-  "hash": "1f21a9da8c2718d6"
+  "date": "2026-12-07",
+  "hash": "7097a6c8eb7b38bd"
  },
  "/guides/laid-off-severance-tax-first-30-days/": {
-  "date": "2026-12-04",
-  "hash": "fd225061d1f9a21d"
+  "date": "2026-12-07",
+  "hash": "52144017a550a1db"
  },
  "/guides/lean-fat-coast-fire/": {
   "date": "2026-12-03",
@@ -463,9 +487,13 @@
   "date": "2026-11-27",
   "hash": "df95ac6028b91f9b"
  },
+ "/guides/medical-inflation-health-cover/": {
+  "date": "2026-12-07",
+  "hash": "aca59967f09c530f"
+ },
  "/guides/monthly-budget/": {
-  "date": "2026-12-03",
-  "hash": "2d6e9863359dc48a"
+  "date": "2026-12-07",
+  "hash": "7ece32f72bb3e518"
  },
  "/guides/motor-insurance-four-layer-15-december/": {
   "date": "2026-12-03",
@@ -484,8 +512,8 @@
   "hash": "2962f8bd64166650"
  },
  "/guides/notice-period-buyout/": {
-  "date": "2026-12-03",
-  "hash": "3f2d09fda6eaf4a9"
+  "date": "2026-12-07",
+  "hash": "c56c826f8824bb7e"
  },
  "/guides/nps-80-percent-withdrawal-tax/": {
   "date": "2026-12-03",
@@ -494,6 +522,10 @@
  "/guides/nps-new-exit-rules/": {
   "date": "2026-12-03",
   "hash": "c13f217c89dcbf5b"
+ },
+ "/guides/nps-swasthya-health-cover/": {
+  "date": "2026-12-07",
+  "hash": "f47b12e31c9f63a0"
  },
  "/guides/nps-vs-ppf-vs-epf/": {
   "date": "2026-12-03",
@@ -508,8 +540,8 @@
   "hash": "f79be60a259104e7"
  },
  "/guides/overseas-job-offer-social-media-scam/": {
-  "date": "2026-12-03",
-  "hash": "661440ee58d5760a"
+  "date": "2026-12-07",
+  "hash": "c2347cee1f43eb76"
  },
  "/guides/part-pay-car-or-personal-loan/": {
   "date": "2026-12-03",
@@ -540,8 +572,8 @@
   "hash": "e2582db4876bfa3b"
  },
  "/guides/plan-for-school-fees-and-yearly-costs/": {
-  "date": "2026-12-03",
-  "hash": "67f7c02f7c89327f"
+  "date": "2026-12-07",
+  "hash": "551f251c0591033b"
  },
  "/guides/ppf-after-15-years/": {
   "date": "2026-12-03",
@@ -564,12 +596,12 @@
   "hash": "139f0c45eee8d80a"
  },
  "/guides/rbi-atm-card-rules-2026/": {
-  "date": "2026-12-03",
-  "hash": "77dcad72d5065eba"
+  "date": "2026-12-07",
+  "hash": "02ae60c789c7439e"
  },
  "/guides/rbi-stop-switch-trusted-person/": {
-  "date": "2026-12-03",
-  "hash": "03fb1ca446505006"
+  "date": "2026-12-07",
+  "hash": "f5e9ffe0da5c83c8"
  },
  "/guides/real-pay-growth-since-you-started/": {
   "date": "2026-12-03",
@@ -683,6 +715,10 @@
   "date": "2026-12-03",
   "hash": "4c2e135fb2b1f50a"
  },
+ "/guides/super-top-up-health-insurance/": {
+  "date": "2026-12-07",
+  "hash": "abb14bd3267d6958"
+ },
  "/guides/switch-jobs-before-5-years-gratuity/": {
   "date": "2026-12-05",
   "hash": "833c6b66fe4c9090"
@@ -704,12 +740,12 @@
   "hash": "bbe7a349785f9311"
  },
  "/guides/term-insurance-tax-new-regime/": {
-  "date": "2026-12-03",
-  "hash": "7ae01bc2b0c8c22a"
+  "date": "2026-12-07",
+  "hash": "cde5c283376a3b63"
  },
  "/guides/term-insurance-until-60-or-70/": {
-  "date": "2026-12-03",
-  "hash": "4e93f995a923de52"
+  "date": "2026-12-07",
+  "hash": "9f521472d45f8e24"
  },
  "/guides/three-bucket-retirement-plan/": {
   "date": "2026-12-03",
@@ -736,8 +772,8 @@
   "hash": "f72096dac57549e1"
  },
  "/guides/voluntary-exit-offer-how-to-judge/": {
-  "date": "2026-12-05",
-  "hash": "2976d812c79249d4"
+  "date": "2026-12-07",
+  "hash": "8dbd4903ce354793"
  },
  "/guides/vpf-worth-it/": {
   "date": "2026-12-03",
@@ -748,8 +784,8 @@
   "hash": "cf1bb19e0034393a"
  },
  "/guides/wedding-invite-apk-scam/": {
-  "date": "2026-12-03",
-  "hash": "4e76a6222c3274a9"
+  "date": "2026-12-07",
+  "hash": "3d01b9518f8a28ef"
  },
  "/guides/what-hike-to-ask-for/": {
   "date": "2026-12-03",
@@ -760,16 +796,16 @@
   "hash": "bfc7cdaf96720012"
  },
  "/guides/whatsapp-web-safety-i4c-advisory/": {
-  "date": "2026-12-03",
-  "hash": "f4f2e8f494fba657"
+  "date": "2026-12-07",
+  "hash": "738a161ae8ed3505"
  },
  "/guides/when-to-hand-in-notice/": {
-  "date": "2026-12-05",
-  "hash": "d9be380c670561e1"
+  "date": "2026-12-07",
+  "hash": "af4fdcc123cf55ea"
  },
  "/guides/when-to-resign-best-last-day/": {
-  "date": "2026-12-05",
-  "hash": "d6d9a82ef975fe8e"
+  "date": "2026-12-07",
+  "hash": "cd10b4e4e3536284"
  },
  "/guides/why-eps-pension-is-low/": {
   "date": "2026-12-03",
@@ -778,6 +814,10 @@
  "/guides/working-hours-new-labour-codes/": {
   "date": "2026-12-03",
   "hash": "241c63b367fee39b"
+ },
+ "/health-insurance-cover-calculator/": {
+  "date": "2026-12-07",
+  "hash": "82640f24a5161ad2"
  },
  "/income-tax-section-finder/": {
   "date": "2026-12-03",
@@ -800,12 +840,12 @@
   "hash": "3430ad936c42461f"
  },
  "/nps-calculator/": {
-  "date": "2026-12-03",
-  "hash": "6f7738c8f9789734"
+  "date": "2026-12-07",
+  "hash": "fb63e044313d8281"
  },
  "/planning-retirement/": {
-  "date": "2026-12-03",
-  "hash": "6f5e6aba3ba111ee"
+  "date": "2026-12-07",
+  "hash": "c47350d77745282c"
  },
  "/prepay-vs-invest/": {
   "date": "2026-12-03",
@@ -836,8 +876,8 @@
   "hash": "dff675c1ee1a90d8"
  },
  "/stay-safe/": {
-  "date": "2026-12-03",
-  "hash": "0006f8f4eb06a4f2"
+  "date": "2026-12-07",
+  "hash": "f1d7303d6ccae8b6"
  },
  "/sukanya-samriddhi-calculator/": {
   "date": "2026-12-03",
@@ -852,16 +892,16 @@
   "hash": "977a658343ab3b36"
  },
  "/term-insurance-calculator/": {
-  "date": "2026-12-03",
-  "hash": "533735db9371a203"
+  "date": "2026-12-07",
+  "hash": "43f8c430dcdb42bc"
  },
  "/terms/": {
   "date": "2026-12-03",
   "hash": "82a6f1bc5f2fd8a1"
  },
  "/tools/": {
-  "date": "2026-12-06",
-  "hash": "6b03e1370f13f408"
+  "date": "2026-12-07",
+  "hash": "0cb64fbde6077fd9"
  },
  "/two-wheeler-cost-calculator/": {
   "date": "2026-12-03",
