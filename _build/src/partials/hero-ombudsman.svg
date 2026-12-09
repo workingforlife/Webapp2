@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="A document with a tick passing from a bank building to a scale of justice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F5FE0"/><stop offset="1" stop-color="#0B2A6B"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".18"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="#FFFFFF" opacity=".08"><circle cx="190" cy="760" r="80"/><circle cx="1450" cy="740" r="64"/><circle cx="230" cy="160" r="46"/></g><g id="art" transform="translate(117 40)"><g transform="translate(260 250)"><path d="M0 90 L160 0 L320 90 Z" fill="#EAF1FF"/><rect x="20" y="100" width="280" height="22" fill="#EAF1FF"/>
+<rect x="40" y="135" width="36" height="150" fill="#EAF1FF"/><rect x="142" y="135" width="36" height="150" fill="#EAF1FF"/><rect x="244" y="135" width="36" height="150" fill="#EAF1FF"/><rect x="10" y="290" width="300" height="30" fill="#EAF1FF"/></g><g transform="translate(640 300)"><rect x="0" y="0" width="130" height="170" rx="12" fill="#FFFFFF"/><rect x="22" y="30" width="86" height="12" rx="6" fill="#9DB3D6"/><rect x="22" y="56" width="86" height="12" rx="6" fill="#9DB3D6"/><rect x="22" y="82" width="60" height="12" rx="6" fill="#9DB3D6"/>
+<circle cx="98" cy="134" r="26" fill="#3DBE8B"/><path d="M86 134 L95 143 L111 124" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(860 230)"><rect x="96" y="20" width="14" height="300" fill="#FFD27A"/><rect x="40" y="315" width="126" height="22" rx="8" fill="#FFD27A"/><rect x="0" y="50" width="206" height="12" rx="6" fill="#FFD27A"/>
+<path d="M0 62 L-30 150 L30 150 Z" fill="none" stroke="#FFD27A" stroke-width="5"/><path d="M-40 150 Q0 190 40 150 Z" fill="#FFD27A"/>
+<path d="M206 62 L176 150 L236 150 Z" fill="none" stroke="#FFD27A" stroke-width="5"/><path d="M166 150 Q206 190 246 150 Z" fill="#FFD27A"/></g></g>
+</svg>
