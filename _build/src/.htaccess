@@ -13,6 +13,9 @@ RewriteRule ^ https://salarist.in%{REQUEST_URI} [L,R=301]
 RewriteRule (^|/)\.git - [F,L]
 # Source files for the build live in _build/ and are not public
 RewriteRule ^_build(/|$) - [F,L]
+# Merged guides (10 Dec 2026): old address moves permanently to the guide it was folded into
+RewriteRule ^guides/real-salary-hike-after-inflation/?$ https://salarist.in/guides/did-your-hike-beat-inflation/ [L,R=301]
+RewriteRule ^guides/is-25x-enough-early-retirement/?$ https://salarist.in/guides/25x-rule-retirement-india/ [L,R=301]
 </IfModule>
 
 <IfModule mod_deflate.c>

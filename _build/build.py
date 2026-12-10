@@ -84,13 +84,13 @@ HOLD = {
     # Batch T7 (20 Nov): ESOP and RSU tax calculator (N5, quick) with its guides, released together.
     "t7": ["/esop-rsu-tax-calculator/", "/guides/rsu-tax-india-worked-example/", "/guides/esop-tax-exercise-and-sale/", "/guides/sell-rsus-at-vest-or-hold/", "/guides/startup-esop-tax-deferral/", "/guides/foreign-rsu-schedule-fa-tax-credit/", "/guides/rsu-esop-price-falls-after-vesting/"],
     # Batch T6 (19 Nov): did your hike beat inflation? (N9) with its guides, released together.
-    "t6": ["/salary-hike-vs-inflation/", "/guides/did-your-hike-beat-inflation/", "/guides/real-salary-hike-after-inflation/", "/guides/personal-inflation-rate/", "/guides/hike-take-home-after-tax/", "/guides/what-hike-to-ask-for/", "/guides/real-pay-growth-since-you-started/"],
+    "t6": ["/salary-hike-vs-inflation/", "/guides/did-your-hike-beat-inflation/", "/guides/personal-inflation-rate/", "/guides/hike-take-home-after-tax/", "/guides/what-hike-to-ask-for/", "/guides/real-pay-growth-since-you-started/"],
     "t5": ["/job-offer-comparator/", "/guides/compare-job-offers-worked-example/", "/guides/higher-ctc-less-in-hand/", "/guides/switch-jobs-before-5-years-gratuity/", "/guides/value-variable-pay-job-offer/", "/guides/office-days-commute-cost/", "/guides/joining-bonus-stock-job-offer/"],
     "t4": ["/swp-calculator/", "/guides/swp-monthly-income-explained/", "/guides/swp-vs-fd-monthly-income/", "/guides/how-swp-is-taxed/", "/guides/safe-swp-withdrawal-rate/", "/guides/should-swp-rise-with-inflation/", "/guides/annuity-or-swp/"],
-    "t3": ["/fire-calculator/", "/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/is-25x-enough-early-retirement/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/", "/guides/wedding-invite-apk-scam/"],  # wedding-invite APK guide added 24 Nov (your call), source for YouTube video 3
+    "t3": ["/fire-calculator/", "/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/", "/guides/wedding-invite-apk-scam/"],  # wedding-invite APK guide added 24 Nov (your call), source for YouTube video 3
     "t2": ["/best-day-to-resign/", "/guides/when-to-resign-best-last-day/", "/guides/resign-before-or-after-rsu-vesting/", "/guides/joining-bonus-clawback/", "/guides/when-to-hand-in-notice/", "/guides/use-or-encash-leave-before-resigning/", "/guides/wait-for-bonus-or-join-now/"],
 }
-RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5", "t11", "t6", "s12", "t7", "s13", "t8", "t9"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec; t11 2 Dec; t6 3 Dec; s12 4 Dec; t7 5 Dec; s13 6 Dec; t8 7 Dec; t9 9 Dec
+RELEASED = {"b1", "t1", "e1", "t2", "s1", "b2", "s2", "s3", "c1", "s4", "t3", "s5", "s6", "s7", "c2", "s9", "t4", "s10", "s11", "t5", "t11", "t6", "s12", "t7", "s13", "t8", "t9", "t10"}   # b1, t1 and e1 released 19 Nov; t2, s1 20 Nov; b2 21 Nov; s2, s3 22 Nov; c1 23 Nov, s4 24 Nov; t3, s5, s6 25 Nov; s7 26 Nov; c2, s9 27 Nov; t4, s10 29 Nov; s11 30 Nov; t5 1 Dec; t11 2 Dec; t6 3 Dec; s12 4 Dec; t7 5 Dec; s13 6 Dec; t8 7 Dec; t9 9 Dec; t10 10 Dec
 # Review builds only: SALARIST_PREVIEW=t1 python3 build.py builds a held batch too (never push such a build).
 RELEASED |= {b for b in os.environ.get("SALARIST_PREVIEW", "").split(",") if b}
 HELD = {p for b, ps in HOLD.items() if b not in RELEASED for p in ps}
@@ -181,7 +181,7 @@ SEO = {
     "/about/": ("About Salarist: Free Money and Leave Tools", None),
     "/tools/": ("All Salary, Loan, SIP and Leave Calculators for India", "Every Salarist tool in one place: leave planner, EMI, SIP, prepay or invest, rent or buy, budget planner and car lease vs loan, with their guides."),
     "/guides/": ("Money and Leave Guides for Salaried Indians", "Plain-English guides with worked examples for the money and leave decisions salaried Indians face: leave, loans, home, budget, car and investing."),
-    "/leave-planner-2027/": ("Leave Planner 2027: Long Weekends and Best Leave Days", None),
+    "/leave-planner-2027/": ("Leave Planner 2027: Holiday List, Long Weekends, Leave Days", "Plan your 2027 leave around India's holiday list: every long weekend, the leave days that make 9-day breaks, and your state or company holidays. Free."),
     "/prepay-vs-invest/": ("Prepay Home Loan or Invest? Calculator for India", None),
     "/rent-vs-buy/": ("Rent vs Buy Calculator for India: Which Leaves You Richer?", None),
     "/budget-planner/": ("Monthly Budget Planner for Salaried Indians", "See what's really left each month on your salary: yearly costs as monthly set-asides, savings rate, EMI load and emergency fund. Free and private."),
@@ -192,7 +192,7 @@ SEO = {
     "/gratuity-calculator/": ("Gratuity Calculator under the New Labour Codes", "Work out your gratuity under the new labour codes: the amount, when you become eligible, how much is tax-free and what staying longer adds. Free."),
     "/sip-calculator/": ("SIP Calculator with Step-Up, Goals and Existing Portfolio", "See what your SIP could grow to, or the SIP you need for a goal, with a yearly step-up and your existing portfolio. After tax and inflation. Free."),
     "/guides/rent-vs-buy/": ("Rent or Buy a Home in India? How to Decide, With Example", "How to compare renting and buying a home in India, what each number in the calculator means and what changes the answer, with a worked example."),
-    "/guides/long-weekends-2027/": ("Long Weekends 2027 in India: Holiday List and Leave Plan", "Every 2027 central government holiday, the long weekends that need no leave, and the leave days that turn into week-long breaks."),
+    "/guides/long-weekends-2027/": ("Long Weekends 2027 India: Holiday List and Long Holidays", "All 2027 central government holidays, every long weekend month by month, and the leave days that turn them into week-long holidays in India."),
     "/guides/monthly-budget/": ("How to Make a Monthly Budget on a Salary in India", "A simple way to budget on a salary: start from in-hand pay, plan yearly costs monthly, save first and build an emergency fund. With a worked example."),
     "/guides/prepay-home-loan-or-invest/": ("Prepay Home Loan or Invest? How to Decide, With Example", "How to compare prepaying a home loan with investing the money, after tax, what each number in the calculator means and what changes the answer."),
     "/guides/under-construction-vs-ready-to-move/": ("Under Construction vs Ready to Move: The Real Cost", "What rent plus pre-EMI interest really costs while your flat is built, what each year of delay adds, and how much cheaper it needs to be."),
@@ -224,12 +224,11 @@ SEO = {
     "/guides/when-to-resign-best-last-day/": ("When to Resign: Find the Best Last Working Day", "When should you resign? Gratuity, bonus and RSU dates, notice and the new job's pay: one employee's best last working day, worked out."),
     "/guides/resign-before-or-after-rsu-vesting/": ("Resign Before or After RSU Vesting? When Waiting Pays", "Unvested RSUs lapse when you leave. When waiting for a vesting date beats joining the new job now, with examples and the break-even raise."),
     "/guides/joining-bonus-clawback/": ("Joining Bonus Clawback: When Is It Safe to Resign?", "Leaving within a year of a joining bonus? How clawback clauses work, when it's safe to leave, and when repaying it is worth it."),
-    "/guides/when-to-hand-in-notice/": ("When to Resign: Counting Your Notice Period Right", "Your last working day decides gratuity, bonus and vesting. How to count back your notice period, with resign-by dates for 30, 60 and 90 days."),
+    "/guides/when-to-hand-in-notice/": ("Notice Period Calculation: When to Hand In Your Notice", "Your last working day decides gratuity, bonus and vesting. How to count back your notice period, with resign-by dates for 30, 60 and 90 days."),
     "/guides/use-or-encash-leave-before-resigning/": ("Use or Encash Leave Before Resigning? What Pays More", "Resigning with earned leave left? What each day is worth encashed on basic or gross, when to take it instead, and the rules on exit."),
     "/guides/wait-for-bonus-or-join-now/": ("Wait for Bonus or Join New Job Now? Which Pays More", "Should you wait for your bonus before resigning? Compare it with the new job's extra pay, check your bonus rule, and find the break-even raise."),
     "/guides/fire-number-india/": ("FIRE Number India: How Much You Need to Retire Early", "What's your FIRE number? Financial Independence, Retire Early worked out for India with EPF, NPS and inflation, through one person's plan."),
     "/guides/retire-at-45-bridge-epf-nps/": ("Retire at 45 in India: Bridging the Years to EPF and NPS", "Retiring early? How much you need outside EPF and NPS to bridge the years until they unlock at 58 and 60, by retirement age."),
-    "/guides/is-25x-enough-early-retirement/": ("Is 25x Expenses Enough to Retire Early in India?", "The 25x rule with Indian inflation: the multiple of yearly spending you need for 30 to 50 years of early retirement, and how EPF and NPS help."),
     "/guides/lean-fat-coast-fire/": ("Lean FIRE, Fat FIRE, Coast FIRE: Which One Fits You?", "Lean, Fat, Coast and Barista FIRE explained for India: what each means, the age and amount each needs, and who each suits."),
     "/guides/savings-rate-early-retirement/": ("Savings Rate and Early Retirement: How Soon Can You Retire?", "How your savings rate decides your early retirement age: 20% to 60% of the same take-home compared, and practical ways to raise it."),
     "/guides/epf-nps-if-you-retire-early/": ("EPF and NPS If You Retire Early: Rules and Choices", "Retiring early in India? EPF interest until 58 and withdrawal after 12 months, NPS exit before and at 60, and whether to keep contributing."),
@@ -246,7 +245,6 @@ SEO = {
     "/guides/foreign-rsu-schedule-fa-tax-credit/": ("Foreign RSUs in India: Schedule FA and 24 Months", "Tax on US-listed RSUs in India: why they count as unlisted, the 24-month rule, Schedule FA, the ₹20 lakh penalty relief and Form 67."),
     "/guides/rsu-esop-price-falls-after-vesting/": ("RSU or ESOP Price Fell After Vesting? Your Tax", "Share price fell after your RSUs vested or you exercised ESOPs? The salary tax stays; how the capital loss can be used."),
     "/guides/did-your-hike-beat-inflation/": ("Did Your Salary Hike Beat Inflation? One Raise, Checked", "A 7% hike against India's CPI for the exact months: real raise, what's left at today's prices, after tax and against your own costs."),
-    "/guides/real-salary-hike-after-inflation/": ("Real Salary Hike After Inflation: How to Work It Out", "Your real raise is your hike after the rise in prices. The formula, why you divide, and hikes from 3% to 15% against 2026 inflation."),
     "/guides/personal-inflation-rate/": ("Personal Inflation Rate: Rent, Fees and EMIs", "Work out your own inflation rate: how rent, school fees, food and a fixed EMI change it compared with the official CPI, with one example."),
     "/guides/hike-take-home-after-tax/": ("Why Take-Home Rises Less Than Your Salary Hike", "A 7% hike in gross pay is less in take-home. Tax slabs, the ₹12 lakh rebate edge and marginal relief, at four pay levels."),
     "/guides/what-hike-to-ask-for/": ("What Salary Hike Should You Ask For? Start With Inflation", "The hike you need to keep up with prices next year, what a real raise on top takes, and why a later start date costs you."),
@@ -255,7 +253,7 @@ SEO = {
     "/guides/higher-ctc-less-in-hand/": ("Higher CTC but Less In-Hand Salary? Here's Why", "Why a job offer with a higher CTC can mean less in-hand salary: employer PF, gratuity, variable pay at target, with an example."),
     "/guides/switch-jobs-before-5-years-gratuity/": ("Switching Jobs Before 5 Years? What It Costs in Gratuity", "Changing jobs before 5 years means no gratuity. What one person gives up at 4.5 years, what waiting costs, and your options."),
     "/guides/value-variable-pay-job-offer/": ("How to Value Variable Pay in a Job Offer", "Variable pay in a job offer is quoted at 100% of target. How to value it realistically, with one offer at 100%, 70% and 50%."),
-    "/guides/office-days-commute-cost/": ("5 Days in the Office: What the Commute Really Costs You", "What five office days a week cost in hours and money, how to value commute time, and when it outweighs a pay rise."),
+    "/guides/office-days-commute-cost/": ("Job Offer With More Office Days: Is the Pay Worth It?", "A higher-paying offer with 5 office days instead of 2: the extra commute hours and cost, and what your time must be worth for staying to win."),
     "/guides/joining-bonus-stock-job-offer/": ("Joining Bonus and Stock in a Job Offer: Real Value", "What a joining bonus and ESOPs or RSUs are really worth in a job offer: tax, clawbacks, vesting, and the offer without them."),
     "/guides/salary-under-new-labour-codes/": ("New Labour Codes and Your Salary: Take-Home, PF, Gratuity", "What the 50% wage rule does to your take-home, PF, tax and gratuity, worked through one ₹15.2 lakh salary and three kinds of restructuring."),
     "/guides/take-home-fell-ctc-same/": ("Take-Home Salary Reduced but CTC Same? Here's Why", "Your salary was restructured for the labour codes and take-home fell. Where the money went, rupee by rupee, and when it shouldn't fall."),
@@ -286,10 +284,10 @@ SEO = {
     "/guides/new-or-used-car/": ("New or Used Car: Which Costs Less in India?", "New vs 3-year-old car compared over 4 years: depreciation, loan, fuel, insurance and servicing, per month and per km."),
     "/guides/notice-period-buyout/": ("Notice Period Buyout: Who Pays and How It's Taxed", "Notice period buyout explained: how it's worked out, who pays, tax if your new employer reimburses it, and why there's no GST."),
     "/guides/two-employers-one-year-tax/": ("Two Employers in One Year: Avoid a Tax Bill", "Changed jobs mid-year? Why both employers under-deduct tax, a worked example, and how Form 122 (old 12B) avoids a tax bill."),
-    "/guides/term-insurance-tax-new-regime/": ("Term Insurance Tax Benefits Under the New Regime", "Term insurance and tax in 2026-27: premium deduction in the old regime only, tax-free payout in both, maturity rules and 0% GST."),
+    "/guides/term-insurance-tax-new-regime/": ("Term Insurance Tax Benefit: 80C or 80D? Section and Rules", "Term insurance comes under 80C (now section 123), not 80D; only health riders use 80D. Old vs new regime, the tax-free payout and 0% GST, 2026-27."),
     "/guides/sukanya-samriddhi-at-maturity/": ("Sukanya Samriddhi Maturity: What to Do With It", "Sukanya Samriddhi at maturity: when it pays out, no interest after 21 years, withdrawals at 18, and where to put the money next."),
     "/guides/floating-or-fixed-home-loan/": ("Floating or Fixed Home Loan: Which Is Better?", "Floating vs fixed home loan rates compared on ₹50 lakh: four scenarios, the rate rise it takes for fixed to win, and your rights."),
-    "/guides/epf-withdrawal-changes-november-2026/": ("EPF Withdrawal Changes 2026: 90% Limit, 2-Month Wait, SWP", "EPFO's board approved 90% EPF withdrawals, a 2-month wait after a job loss and monthly payouts for retirees. What changes, and when."),
+    "/guides/epf-withdrawal-changes-november-2026/": ("EPF Withdrawal Changes Approved: 90% Limit, 2-Month Wait", "EPFO's board approved 90% EPF withdrawals, a 2-month wait after a job loss and monthly payouts for retirees. What changes, and when."),
     "/guides/epf-withdrawal-rules-2026/": ("EPF Withdrawal Rules 2026: 25% Minimum and 12 Months", "EPF Scheme 2026 withdrawal rules: three categories, the 25% minimum balance, 12 months' membership, tax, and what withdrawing costs."),
     "/guides/tax-year-explained/": ("Tax Year Explained: Income-tax Act 2025", "Tax year replaces previous year and assessment year under the Income-tax Act 2025: side-by-side table, the 2026-27 mix-up, and forms."),
     "/guides/payslip-form-130-new-section-numbers/": ("Form 130 and Your Payslip: New Section Numbers", "Form 16 is now Form 130. Payslip items with old and new section numbers, forms that changed, and what to check in your Form 130."),
@@ -337,7 +335,7 @@ SEO = {
     "/guides/eps-withdrawal-benefit-or-scheme-certificate/": ("EPS Withdrawal Benefit or Scheme Certificate?", "Less than 10 years in EPS? What the Table-IV withdrawal benefit pays, when it's paid, and when a scheme certificate is worth more."),
     "/guides/vpf-worth-it/": ("VPF at 8.25%: Is It Worth It? VPF vs PPF vs FD", "Is VPF worth it? Voluntary PF vs PPF and FD after tax, what it adds over a career, the ₹2.5 lakh interest limit and access rules."),
     "/guides/how-much-do-you-need-to-retire/": ("How Much Do You Need to Retire? A Worked Example", "How much you need to retire in India, worked through one person's EPF, SIPs and spending: the gap and the extra SIP that closes it."),
-    "/guides/25x-rule-retirement-india/": ("25x Rule for Retirement: Does It Work in India?", "The 25 times rule assumes low inflation. With 6% inflation in India, here's the multiple of yearly spending you need to retire."),
+    "/guides/25x-rule-retirement-india/": ("25x Rule for Retirement: Does It Work in India?", "The 25x rule assumes low inflation. With 6% inflation in India: the multiple you need to retire at 60, and for 40 years of early retirement."),
     "/guides/transfer-pf-dont-withdraw/": ("PF Transfer on Job Change: Don't Withdraw Your PF", "What withdrawing your PF at a job change costs, how to transfer it with your UAN and Form 13, and what happens to your EPS."),
     "/guides/eps-pension-explained/": ("EPS Pension Explained: Job Changes, Transfer and Claims", "What EPS is, how the pension is worked out under EPS 2026, what happens when you change jobs, and how to claim it with Form 10C or 10D."),
     "/guides/how-much-epf-at-58/": ("How Much Will Your EPF Be at 58? A Worked Example", "What EPF could grow to by 58 at 8.25% interest, where it comes from, and what VPF, capped wages and the rate change. Plus the EPS pension."),
@@ -375,7 +373,7 @@ SEO = {
     "/guides/fd-interest-tax-below-50000/": ("Is FD Interest Taxable Below ₹50,000? TDS vs Tax", "FD interest is taxable from the first rupee; ₹50,000 is only the TDS limit. How TDS works, Form 121 and what to do when you file."),
     "/guides/ppf-deposit-by-5-april/": ("PPF Deposit Before 5 April: How Much More You Earn", "PPF pays interest on the lowest balance after the 5th. What depositing by 5 April is worth over 15 years against monthly or late deposits."),
     "/guides/new-income-tax-section-numbers/": ("New Income Tax Section Numbers: 80C, HRA, 24(b) Now", "80C is now section 123, 24(b) is 22, HRA is in Schedule III. The sections salaried people use most under the Income-tax Act, 2025, with regime."),
-    "/guides/gratuity-six-month-rule-when-to-resign/": ("When to Resign: The Six-Month Gratuity Rule", "A part-year of more than six months counts as a full year for gratuity. How one day can add a year's gratuity, and how to time your exit."),
+    "/guides/gratuity-six-month-rule-when-to-resign/": ("Gratuity Six-Month Rule: How One Day Adds a Year", "A part-year of more than six months counts as a full year for gratuity. How one day can add a year's gratuity, and how to time your exit."),
     "/guides/are-your-sips-on-track/": ("Are Your SIPs on Track? A Yearly Check in 5 Steps", "How to check once a year if your SIPs will reach your goal, and what to do if you're behind or ahead, with one investor's numbers."),
     "/guides/gratuity-new-labour-codes/": ("Gratuity Calculation Under the New Labour Codes (Example)", "How gratuity works under the labour codes: the formula, the new wage rule, how years are counted, when you qualify and the ₹20 lakh tax-free limit."),
     "/guides/is-rent-really-dead-money/": ("Is Rent Really Dead Money? What Buying Costs You", "Rent isn't the only money you don't get back. Interest, stamp duty, upkeep and selling costs, compared with rent over 12 years."),
@@ -412,7 +410,46 @@ def check_analytics():
                 if CF_TOKEN not in h or "static.cloudflareinsights.com/beacon.min.js" not in h: bad.append(os.path.relpath(p, DIST))
     if bad: raise SystemExit("Analytics check failed: Cloudflare Web Analytics snippet missing on:\n  " + "\n  ".join(bad))
 
+def _rel_to_end(body):
+    """Tool pages (UX review 10 Dec, item 6): move the Related tools / Popular tools block after the page's own
+    explanation and FAQs, so the page reads tool, how it works, questions, then other tools."""
+    i = body.find("<!--rel-->"); j = body.find("<!--/rel-->")
+    if i < 0 or j < 0: return body
+    blk = body[i:j + len("<!--/rel-->")]; rest = body[:i] + "<!--after-result-->" + body[j + len("<!--/rel-->"):]
+    k = min([x for x in (rest.find("<dialog", i), rest.find('<script type="application/json"', i)) if x >= 0], default=len(rest))
+    return rest[:k] + blk + "\n" + rest[k:]
+
+YOUTUBE = "https://www.youtube.com/@salarist"   # Salarist YouTube channel (added 10 Dec, 11:44)
+YT_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path fill="#E5484D" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8z"/><path fill="#fff" d="M9.8 15.1V8.9l5.4 3.1z"/></svg>'
+
+# Author byline (UX review 10 Dec, item 5; pen name chosen by Kaushik, 10 Dec)
+AUTHOR_NAME = "The Salarist"
+AUTHOR_BIO = "A salaried professional who builds Salarist's tools and checks every figure against official sources."
+AUTHOR_LD = {"@type": "Person", "name": AUTHOR_NAME, "url": SITE + "/about/#author", "description": AUTHOR_BIO}
+
+# Ad positions (UX review 10 Dec, item 11). Off until ads are approved: with ADS_LIVE = False each position is only an
+# HTML comment, so pages look exactly as before. When ads go live, set ADS_LIVE = True: each position becomes a labelled box
+# with fixed reserved height, so the page doesn't jump when the ad loads. Never between a tool's inputs and its result.
+ADS_LIVE = False
+def ad(name):
+    if not ADS_LIVE: return f"<!--ad:{name}-->"
+    return f'<div class="wrap"><div class="ad-slot" data-ad="{name}"><span class="ad-lab">Advertisement</span></div></div>'
+def _ad_hooks(path, body):
+    if path in _tool_index():
+        k = body.find("<!--after-result-->")
+        if k >= 0: body = body[:k] + ad("tool-after-result") + body[k:]
+        k = body.find("<!--rel-->")
+        if k >= 0: body = body[:k] + ad("tool-end") + body[k:]
+    elif path.startswith("/guides/") and path != "/guides/":
+        hs = [m.start() for m in re.finditer(r'<h2 id="', body)]
+        if len(hs) >= 4: body = body[:hs[2]] + ad("guide-mid") + body[hs[2]:]
+        src = max(body.rfind('<h2 id="method"'), body.rfind('<h2 id="sources"'))   # the Sources section is "method" on most guides
+        if src >= 0: body = body[:src] + ad("guide-end") + body[src:]
+    return body
+
 def layout(path, title, desc, body, crumbs=None, graph=None, css=(), js=(), og="og-home.png", og_title=None, noindex=False, head_extra="", og_type="website"):
+    if path in _tool_index(): body = _rel_to_end(body)
+    body = _ad_hooks(path, body)
     if path in SEO:
         title = SEO[path][0]
         if SEO[path][1]: desc = SEO[path][1]
@@ -510,6 +547,7 @@ def layout(path, title, desc, body, crumbs=None, graph=None, css=(), js=(), og="
       <div>
         <a class="brand" href="/">{LOGO}<span class="visually-hidden">Salarist home</span></a>
         <p style="margin:12px 0 0;max-width:340px">Money and leave decision tools for salaried India. Free, private and checked against official sources.</p>
+        <p style="margin:12px 0 0"><a href="{YOUTUBE}" rel="me noopener" target="_blank">{YT_ICON}Salarist on YouTube</a></p>
       </div>
       <div><h4>Your situation</h4><ul>{foot_sits}</ul></div>
       <div><h4>Tools</h4><ul>{foot_tools}<li><a href="/tools/"><b>All tools</b></a></li><li><a href="/tools/#soon">What's coming</a></li></ul></div>
@@ -580,7 +618,7 @@ SITUATIONS = [
      [("See what's left after tax", "A bonus is taxed at your top slab. Plan with what reaches your account.",
        ["/guides/budgeting-with-a-bonus/", "/guides/hike-take-home-after-tax/"]),
       ("Got a hike? Check it against prices", "Your raise after inflation, after tax, and the hike to ask for next time.",
-       ["/salary-hike-vs-inflation/", "/guides/did-your-hike-beat-inflation/", "/guides/real-salary-hike-after-inflation/", "/guides/personal-inflation-rate/", "/guides/what-hike-to-ask-for/"]),
+       ["/salary-hike-vs-inflation/", "/guides/did-your-hike-beat-inflation/", "/guides/personal-inflation-rate/", "/guides/what-hike-to-ask-for/"]),
       ("Fix the basics first", "An emergency fund and the year's big bills before anything else.",
        ["/budget-planner/", "/guides/monthly-budget/", "/guides/plan-for-school-fees-and-yearly-costs/"]),
       ("Prepay the loan or invest it", "Compare the interest you'd save with what the money could earn.",
@@ -653,7 +691,9 @@ def situation_cards():
 HOME_ASK = {"/leave-planner-2027/": "Plan my 2027 leave", "/prepay-vs-invest/": "Prepay or invest?", "/rent-vs-buy/": "Rent or buy?", "/budget-planner/": "Where does my pay go?",
             "/company-car-lease-vs-loan/": "Car lease or loan?", "/labour-codes-salary-calculator/": "Will my take-home change?", "/best-day-to-resign/": "When should I resign?",
             "/job-offer-comparator/": "Is the new offer better?", "/fire-calculator/": "When can I retire early?", "/salary-hike-vs-inflation/": "Did my hike beat inflation?",
-            "/return-to-office-cost-calculator/": "What will office 5 days cost me?"}
+            "/return-to-office-cost-calculator/": "What will office 5 days cost me?",
+            "/eps-pension-calculator/": "What will my EPF pension be?", "/guides/term-insurance-tax-new-regime/": "Term insurance: 80C or 80D?"}
+HOME_ASK_TOP = ["/leave-planner-2027/", "/eps-pension-calculator/", "/guides/term-insurance-tax-new-regime/"]   # fixed, by search demand; the 4th is the newest tool
 NEW_DAYS = 7   # tools published in the last week get a "New" label on the home page
 def _is_new(p):
     import datetime as _dt
@@ -680,8 +720,10 @@ def home():
                      f'<span class="st"><b class="live">{"New" if _is_new(p) else "Live"}</b> · {_date(_tool_pub(p)[:10])}</span></a>' for p, n, d, grp, ic in HT[:6])
     gi = body.index('<div class="groups">'); ge = body.index("\n    </div>\n  </div>\n</section>", gi)
     body = body[:gi] + f'<div class="groups">{tcards}' + body[ge:]
-    asks = [x for x in HT if x[0] in HOME_ASK][:4]
-    ask_html = "".join(f'<li><a class="ask{" primary" if i == 0 else ""}" href="{p}">{HOME_ASK[p]}{" <span class=soon>New</span>" if _is_new(p) else ""}</a></li>' for i, (p, n, d, grp, ic) in enumerate(asks))
+    # UX review 10 Dec (item 4): lead with what people search for (Search Console), then one slot for the newest tool.
+    asks = [p for p in HOME_ASK_TOP if p in HOME_ASK and (p in _tool_index() or p in {g[0] for g in GUIDES})]
+    asks += [x[0] for x in HT if x[0] in HOME_ASK and x[0] not in asks][:4 - len(asks)]
+    ask_html = "".join(f'<li><a class="ask{" primary" if i == 0 else ""}" href="{p}">{HOME_ASK[p]}{" <span class=soon>New</span>" if _is_new(p) else ""}</a></li>' for i, p in enumerate(asks))
     ai = body.index('<ul class="asks" aria-label="Start with a question">'); ae = body.index("</ul>", ai)
     body = body[:ai] + '<ul class="asks" aria-label="Start with a question">' + ask_html + body[ae:]
     hsearch = (f'<label class="home-search"><span class="sr-only">Search tools and guides</span><input id="homeQ" type="search" '
@@ -743,7 +785,7 @@ def home():
     body += "<script>(function(){\n" + script + "})();</script>"
     faqs = re.findall(r"<details><summary>(.*?)</summary><p>(.*?)</p></details>", body)
     graph = [{"@type": "WebSite", "@id": SITE + "/#website", "name": "Salarist", "url": SITE + "/", "inLanguage": "en-IN"},
-             {"@type": "Organization", "@id": SITE + "/#org", "name": "Salarist", "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png", "email": "contact@salarist.in"},
+             {"@type": "Organization", "@id": SITE + "/#org", "name": "Salarist", "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png", "email": "contact@salarist.in", "sameAs": [YOUTUBE]},
              faq_ld([(H.unescape(q), H.unescape(a)) for q, a in faqs])]
     return layout("/", "Salarist — Money and leave decision tools for salaried India",
                   "Free tools for salaried Indians: when to resign, salary under the labour codes, EPF, NPS, home loans, rent or buy, 2027 leave. No sign-up, official rates.",
@@ -811,6 +853,7 @@ def leave_planner():
   <h1>Leave Planner 2027: turn your leave into the longest breaks</h1>
   <p class="lead">Two ways to plan: tell us how long a break you want and we'll find the dates that need the fewest leave days, or tell us how many leave days you have and we'll spread them for the most days off. Both work with your own company's holidays.</p>
   {badges("Holidays verified on " + VERIFIED_TXT + " against the DoPT order of 16 July 2026")}
+  <nav class="jump" aria-label="On this page"><a href="#holiday-list">Holiday list 2027</a><a href="#long-weekends">Long weekends</a><a href="#best-days">Best days to take leave</a><a href="#restricted">Restricted holidays</a></nav>
   {next_lw_box(True)}
 </div></section>
 
@@ -908,19 +951,19 @@ def leave_planner():
   <p>Days off always include the weekends and holidays inside each break.</p>
   <p>It starts from the central government list for offices in Delhi and New Delhi, because many employers use it as a reference. Central government offices outside Delhi, state government offices, banks and private companies often follow a different list, so use “Match your company's holidays” to make it yours.</p>
 
-  <h2>Central government holidays 2027</h2>
+  <h2 id="holiday-list">Central government holidays 2027 (holiday list)</h2>
   <p>The 17 gazetted holidays for central government administrative offices in Delhi and New Delhi, from the DoPT order dated 16 July 2026.</p>
   <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>Holiday</th></tr></thead><tbody>{rows(data["gazetted"])}</tbody></table></div>
 
-  <h2>Long weekends in 2027</h2>
+  <h2 id="long-weekends">Long weekends in 2027</h2>
   <p>With Saturday and Sunday off, these holidays give you three or more days off without taking any leave:</p>
   <ul>{blist(calc["long"])}</ul>
 
-  <h2>Best days to take leave in 2027</h2>
+  <h2 id="best-days">Best days to take leave in 2027</h2>
   <p>With Saturday and Sunday off, these short bridges give the most days off for each day of leave:</p>
   <ul>{blist(calc["value"])}</ul>
 
-  <h2>Restricted holidays 2027</h2>
+  <h2 id="restricted">Restricted holidays 2027</h2>
   <p>Central government employees in Delhi and New Delhi can choose any two of these 32 restricted holidays. Many private employers offer a similar set of optional or floating holidays.</p>
   <details class="card" style="padding:0 22px"><summary>Show all 32 restricted holidays</summary><div class="tbl-wrap"><table class="tbl" style="margin-bottom:16px"><thead><tr><th>Date</th><th>Holiday</th></tr></thead><tbody>{rows(data["restricted"])}</tbody></table></div></details>
 
@@ -1183,9 +1226,9 @@ def related(path):
     cards = "".join(f'<a class="rel" href="{u}"><b>{idx[u][0]}</b><span>{idx[u][1]}</span></a>' for u in picks)
     pop = [p for p in POPULAR if p in idx and p != path and p not in picks]
     chips = "".join(f'<a class="pop" href="{u}">{idx[u][0]}</a>' for u in pop)
-    return (f'<section style="padding-top:0"><div class="wrap"><h2 class="list-h">Related tools</h2><div class="rels">{cards}</div>'
+    return (f'<!--rel--><section style="padding-top:0"><div class="wrap"><h2 class="list-h">Related tools</h2><div class="rels">{cards}</div>'
             + (f'<h2 class="list-h" style="margin-top:24px">Popular tools</h2><div class="pop-tools">{chips}</div>' if chips else "")
-            + f'<p style="margin:12px 0 0"><a href="/tools/">See all tools →</a></p></div></section>')
+            + f'<p style="margin:12px 0 0"><a href="/tools/">See all tools →</a></p></div></section><!--/rel-->')
 # Popular tools row under "Related tools" (the main decision tools and most-used calculators).
 POPULAR = ["/leave-planner-2027/", "/rent-vs-buy/", "/prepay-vs-invest/", "/budget-planner/", "/sip-calculator/", "/emi-calculator/", "/retirement-planner/", "/company-car-lease-vs-loan/"]
 
@@ -1444,7 +1487,7 @@ TIP_GUIDES = {
     ("so", "tax on the sale"): ("/guides/rsu-esop-price-falls-after-vesting/", "If the price falls after vesting"),
     ("hv", "own spending"): ("/guides/personal-inflation-rate/", "Your own inflation rate"),
     ("hv", "after tax"): ("/guides/hike-take-home-after-tax/", "Why take-home rises less than your hike"),
-    ("hv", "real raise"): ("/guides/real-salary-hike-after-inflation/", "What a real raise is"),
+    ("hv", "real raise"): ("/guides/did-your-hike-beat-inflation/", "What a real raise is"),
     ("hv", "next hike"): ("/guides/what-hike-to-ask-for/", "What hike to ask for"),
     ("hv", "since you started"): ("/guides/real-pay-growth-since-you-started/", "Real pay growth since you started"),
     ("jo", "variable pay"): ("/guides/value-variable-pay-job-offer/", "How to value variable pay"),
@@ -1453,7 +1496,7 @@ TIP_GUIDES = {
     ("sw", "tax type"): ("/guides/how-swp-is-taxed/", "How SWP withdrawals are taxed"),
     ("sw", "how much you can take"): ("/guides/safe-swp-withdrawal-rate/", "How much can you safely withdraw?"),
     ("sw", "yearly rise"): ("/guides/should-swp-rise-with-inflation/", "Should your SWP rise with inflation?"),
-    ("fi", "plan until"): ("/guides/is-25x-enough-early-retirement/", "Is 25× expenses enough for early retirement?"),
+    ("fi", "plan until"): ("/guides/25x-rule-retirement-india/", "Is 25× enough for early retirement?"),
     ("fi", "Lean and Fat FIRE"): ("/guides/lean-fat-coast-fire/", "Lean, Fat and Coast FIRE"),
     ("fi", "Coast FIRE"): ("/guides/lean-fat-coast-fire/", "Lean, Fat and Coast FIRE"),
     ("fi", "the chart"): ("/guides/retire-at-45-bridge-epf-nps/", "Retiring at 45: the bridge to EPF and NPS"),
@@ -2329,7 +2372,7 @@ def eps_page():
         return f'<div class="fld">{lab}<div class="numin"><input id="es-{k}" type="text" inputmode="decimal" autocomplete="off"><span>{unit}</span></div>' + (f'<p class="hint">{hint}</p>' if hint else "") + "</div>"
     body = f"""<section class="tool-hero"><div class="wrap">
   <p class="eyebrow">Your retirement</p>
-  <h1>EPS pension calculator</h1>
+  <h1>EPF pension (EPS) calculator</h1>
   <p class="lead">Your monthly EPS pension under the Employees' Pension Scheme, 2026, worked out for each wage-ceiling period, at any age from 50 to 60. With less than 10 years of service, your withdrawal benefit under Table-IV.</p>
   {badges("EPS 2026 · Wage ceiling ₹25,000 from 17 Sep 2026 · Table-IV withdrawal factors")}
 </div></section>
@@ -2409,8 +2452,8 @@ def eps_page():
               "description": "EPS pension under the Employees' Pension Scheme, 2026, pro rata for each wage-ceiling period, early or deferred, and the Table-IV withdrawal benefit.", "publisher": {"@id": SITE + "/#org"}},
              faq_ld(faqs)]
     body = add_tips(body, "es", ES_TIPS)
-    return layout("/eps-pension-calculator/", "EPS Pension Calculator 2026: Monthly Pension and Withdrawal",
-                  "Your EPS pension under EPS 2026, worked out for each wage ceiling (₹6,500, ₹15,000, ₹25,000), from 50 to 60, or your Table-IV withdrawal benefit.",
+    return layout("/eps-pension-calculator/", "EPF Pension Calculator (EPS) 2026: Monthly Pension at 58",
+                  "EPF pension calculator for private employees: your monthly EPS pension for each wage ceiling, at 50 to 60, or your withdrawal benefit under 10 years.",
                   body, crumbs=[("/", "Home"), ("/eps-pension-calculator/", "EPS Pension Calculator")], graph=graph,
                   css=("tool.css",), js=("eps.js",), og="og-eps-pension-calculator.png", og_title="Your EPS pension, worked out properly")
 
@@ -2822,7 +2865,7 @@ def rd_page():
 
 <section style="padding-top:0"><div class="wrap prose">
   <p class="g-callout"><b>See it worked through:</b> <a href="/guides/when-to-resign-best-last-day/">When should you resign?</a> RSUs vesting soon? Read <a href="/guides/resign-before-or-after-rsu-vesting/">Resign before or after your RSUs vest?</a> Leave left? Read <a href="/guides/use-or-encash-leave-before-resigning/">Use it or encash it?</a> Offered a voluntary exit or severance package? Read <a href="/guides/voluntary-exit-offer-how-to-judge/">How to judge it</a>.</p>
-  <p class="g-callout"><b>Related reading:</b> <a href="/guides/gratuity-six-month-rule-when-to-resign/">When to resign: how the six-month rule changes your gratuity</a>. Leaving before your notice ends? Read <a href="/guides/notice-period-buyout/">Notice period buyout</a>. Bonus due? Read <a href="/guides/bonus-when-you-resign/">Bonus and variable pay when you resign</a>. Leave balance? Read <a href="/guides/leave-encashment-tax-on-resignation/">Leave encashment tax when you resign</a>.</p>
+  <p class="g-callout"><b>Related reading:</b> <a href="/guides/gratuity-six-month-rule-when-to-resign/">The six-month gratuity rule: when one more day adds a year</a>. Leaving before your notice ends? Read <a href="/guides/notice-period-buyout/">Notice period buyout</a>. Bonus due? Read <a href="/guides/bonus-when-you-resign/">Bonus and variable pay when you resign</a>. Leave balance? Read <a href="/guides/leave-encashment-tax-on-resignation/">Leave encashment tax when you resign</a>.</p>
   <h2>How the calculator works</h2>
   <ul>
     <li><strong>Dates:</strong> your last working day is the day you resign plus your notice period. The earliest is today plus your notice; the calculator checks every day for the year after that.</li>
@@ -4167,7 +4210,7 @@ def term_page():
 <div class="wrap aff-slot" aria-label="Sponsored"></div>
 
 <section style="padding-top:0"><div class="wrap prose">
-  <p class="g-callout"><b>See it worked through:</b> <a href="/guides/how-much-term-insurance-do-you-need/">How much term insurance do you need? One family's numbers</a>. Also read: <a href="/guides/is-employer-group-cover-enough/">Is your employer's group cover enough?</a> Saving tax on it? Read <a href="/guides/term-insurance-tax-new-regime/">Term insurance and tax under the new regime</a>. Bank offering loan insurance? Read <a href="/guides/home-loan-insurance-vs-term-plan/">Home loan insurance vs a term plan</a>. Loans ending early? Read <a href="/guides/laddering-term-insurance/">Laddering term insurance</a>.</p>
+  <p class="g-callout"><b>See it worked through:</b> <a href="/guides/how-much-term-insurance-do-you-need/">How much term insurance do you need? One family's numbers</a>. Also read: <a href="/guides/is-employer-group-cover-enough/">Is your employer's group cover enough?</a> Saving tax on it? Read <a href="/guides/term-insurance-tax-new-regime/">Term insurance tax benefit: 80C or 80D?</a>. Bank offering loan insurance? Read <a href="/guides/home-loan-insurance-vs-term-plan/">Home loan insurance vs a term plan</a>. Loans ending early? Read <a href="/guides/laddering-term-insurance/">Laddering term insurance</a>.</p>
   <h2>How the calculator works</h2>
   <ul>
     <li><strong>Support:</strong> your family's monthly expenses without you, less your spouse's income, rising with inflation, for the years you set. Worked out as the lump sum that, earning the return you set, pays them each year.</li>
@@ -6102,9 +6145,6 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
     ("/guides/retire-at-45-bridge-epf-nps/", "Retiring at 45: how to bridge the years before EPF and NPS unlock",
      "Stop working early and EPF and NPS stay locked for years. How much must sit outside them at 40, 45, 50, 55 and 60, and how to build the bridge.",
      "2026-11-25", "guide-fi-bridge", "Your investments"),
-    ("/guides/is-25x-enough-early-retirement/", "Is 25× expenses enough for early retirement in India?",
-     "Where the 25× rule comes from, the multiple India's 6% inflation really needs for 30 to 50 years, and how EPF and NPS bring it down.",
-     "2026-11-25", "guide-fi-25x", "Your investments"),
     ("/guides/lean-fat-coast-fire/", "Lean, Fat and Coast FIRE: which one fits you?",
      "Lean, regular, Fat, Coast and Barista FIRE explained, with the age and amount each needs for one person in India.",
      "2026-11-25", "guide-fi-types", "Your investments"),
@@ -6153,9 +6193,6 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
     ("/guides/did-your-hike-beat-inflation/", "Did your hike beat inflation? One raise, checked month by month",
      "One person's 7% hike against the official price index for the exact months: real raise, what's left at today's prices, after tax and against her own costs.",
      "2026-12-03", "guide-hv-main", "Your pay"),
-    ("/guides/real-salary-hike-after-inflation/", "What is a real raise, and how do you work it out?",
-     "Your hike after taking out the rise in prices: the formula, why you divide instead of subtract, and hikes from 3% to 15% against 2026 inflation.",
-     "2026-12-03", "guide-hv-real", "Your pay"),
     ("/guides/personal-inflation-rate/", "Your own inflation rate: why rent, fees and EMIs change it",
      "Official CPI is an average household's. How rent, school fees, food and a fixed EMI change your own inflation, with one person's spending.",
      "2026-12-03", "guide-hv-own", "Your pay"),
@@ -6180,7 +6217,7 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
     ("/guides/value-variable-pay-job-offer/", "How to value variable pay in a job offer",
      "Variable pay is quoted at target but paid at 60–90%. How to value it, and how much 100%, 70% or 50% payouts move one comparison.",
      "2026-12-01", "guide-jo-var", "Your pay"),
-    ("/guides/office-days-commute-cost/", "Five days in the office: what the commute really costs",
+    ("/guides/office-days-commute-cost/", "A job offer with more office days: is the extra pay worth the commute?",
      "The hours and money a five-day office week adds, how to value commute time, and when it outweighs a raise.",
      "2026-12-01", "guide-jo-commute", "Your pay"),
     ("/guides/joining-bonus-stock-job-offer/", "Joining bonus and stock in a job offer: what are they really worth?",
@@ -6273,7 +6310,7 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
     ("/guides/two-employers-one-year-tax/", "Two employers in one year: Form 122 and avoiding a tax bill",
      "Why changing jobs mid-year often leaves tax to pay, one person's numbers, and how Form 122 (old Form 12B) and advance tax prevent it.",
      "2026-11-15", "guide-two-employers", "Your pay"),
-    ("/guides/term-insurance-tax-new-regime/", "Term insurance and tax under the new regime",
+    ("/guides/term-insurance-tax-new-regime/", "Term insurance tax benefit: 80C or 80D, and the new regime",
      "Term insurance premium deduction (old regime only), the tax-free payout in both regimes, maturity rules and 0% GST, for tax year 2026-27.",
      "2026-11-19", "guide-term-tax", "Your money"),
     ("/guides/sukanya-samriddhi-at-maturity/", "Sukanya Samriddhi at maturity: what to do with the money",
@@ -6494,19 +6531,19 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
      "2026-11-26", "guide-garden-leave", "Your pay"),
     ("/guides/superannuation-explained/", "Superannuation explained: what it is and how it's taxed",
      "Your employer's superannuation fund in plain words: what happens to it when you leave or retire, the tax on each choice, and one worked example.",
-     "2026-11-26", "guide-superannuation", "Your investments"),
+     "2026-12-10", "guide-superannuation", "Your investments"),
     ("/guides/superannuation-on-resignation-withdraw-or-nps/", "Resigning? Withdraw your superannuation, move it to NPS or keep it",
      "Taking it as cash costs tax at your average rate; moving it to NPS or your new employer's fund costs nothing. How to pick, with rupee numbers.",
-     "2026-11-26", "guide-superannuation-resign", "Your investments"),
+     "2026-12-10", "guide-superannuation-resign", "Your investments"),
     ("/guides/move-superannuation-to-nps/", "Moving your superannuation to NPS: the steps",
      "How to move superannuation to your NPS Tier I account without tax: what to open, whom to ask, what to check, and what the money becomes.",
-     "2026-11-26", "guide-superannuation-to-nps", "Your investments"),
+     "2026-12-10", "guide-superannuation-to-nps", "Your investments"),
     ("/guides/superannuation-at-retirement-commute-and-pension/", "Superannuation at retirement: the tax-free third and the pension",
      "Up to a third as a tax-free lump sum, the rest as a pension taxed as salary. How the split works, early retirement, and a worked example.",
-     "2026-11-26", "guide-superannuation-retirement", "Your investments"),
+     "2026-12-10", "guide-superannuation-retirement", "Your investments"),
     ("/guides/superannuation-7-5-lakh-limit/", "Superannuation and the ₹7.5 lakh limit on employer contributions",
      "Employer PF, NPS and superannuation are tax-free together only up to ₹7.5 lakh a year. Who crosses it, the extra tax, and what to ask HR.",
-     "2026-11-26", "guide-superannuation-limit", "Your investments"),
+     "2026-12-10", "guide-superannuation-limit", "Your investments"),
     ("/guides/nps-new-exit-rules/", "NPS under the new exit rules: what salaried people get at 60",
      "How NPS works for salaried people after PFRDA's December 2025 changes: up to 80% lump sum, the tax-free 60%, and one saver's numbers at 60.",
      "2026-11-14", "guide-nps-main", "Your investments"),
@@ -6540,7 +6577,7 @@ GUIDES = [  # (path, title, short description, published, image base name, secti
     ("/guides/new-income-tax-section-numbers/", "New income tax section numbers: what 80C, HRA and 24(b) are called now",
      "The Income-tax Act, 2025 renumbered almost every section. The ones salaried people use most, their new numbers, and whether they work under the new regime.",
      "2026-11-14", "guide-section-finder", "Your tax"),
-    ("/guides/gratuity-six-month-rule-when-to-resign/", "When to resign: how the six-month rule changes your gratuity",
+    ("/guides/gratuity-six-month-rule-when-to-resign/", "The six-month gratuity rule: when one more day adds a year",
      "A part-year of more than six months counts as a full year for gratuity, so your last working day can be worth a year's gratuity. How to time your exit.",
      "2026-11-14", "guide-gratuity-resign", "Your pay"),
     ("/guides/are-your-sips-on-track/", "Already investing? How to check if your SIPs are on track for your goal",
@@ -6613,7 +6650,7 @@ def guide_rentbuy():
   <p class="eyebrow">Guide · {section}</p>
   <h1>{title}</h1>
   <p class="lead">Buying feels like building an asset and renting feels like money gone. Both feelings are only half right. This guide shows how to compare the two honestly, using one salaried buyer's numbers, and what it takes for buying to come out ahead.</p>
-  <div class="g-by"><img src="/assets/img/icon-192.png" width="44" height="44" alt=""><div><p class="g-by-n">By <a href="/about/">Salarist</a></p><p class="g-meta"><span>Published <time datetime="{pub}">{_date(pub)}</time></span><span>Written for tax year {TAX_YEAR}</span><span>READ_MIN min read</span></p></div></div>
+  <div class="g-by"><img src="/assets/img/icon-192.png" width="44" height="44" alt=""><div><p class="g-by-n">By <a href="/about/#author">The Salarist</a></p><p class="g-by-b">{AUTHOR_BIO}</p><p class="g-meta"><span>Published <time datetime="{pub}">{_date(pub)}</time></span><span>Written for tax year {TAX_YEAR}</span><span>READ_MIN min read</span></p></div></div>
 </header>
 <figure class="wrap g-hero">{_pic(img, hero_alt, eager=True)}</figure>
 <div class="wrap g-body prose">
@@ -6714,11 +6751,11 @@ def guide_rentbuy():
     images = [f"{SITE}/assets/img/{img}-1600x900.jpg", f"{SITE}/assets/img/{img}-1200x900.jpg", f"{SITE}/assets/img/{img}-1200x1200.jpg"]
     graph = [{"@type": "Article", "@id": SITE + path + "#article", "headline": title, "description": desc, "image": images,
               "datePublished": pub + "T09:00:00+05:30", "dateModified": pub + "T09:00:00+05:30",
-              "author": {"@type": "Organization", "name": "Salarist", "url": SITE + "/"}, "publisher": {"@id": SITE + "/#org"},
+              "author": AUTHOR_LD, "publisher": {"@id": SITE + "/#org"},
               "mainEntityOfPage": SITE + path, "inLanguage": "en-IN", "articleSection": "Guides", "wordCount": words,
               "about": [{"@type": "Thing", "name": "Renting vs buying a home"}, {"@type": "Thing", "name": "Home loans in India"}],
               "isAccessibleForFree": True},
-             {"@type": "Organization", "@id": SITE + "/#org", "name": "Salarist", "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png"}]
+             {"@type": "Organization", "@id": SITE + "/#org", "name": "Salarist", "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png", "sameAs": [YOUTUBE]}]
     extra = (f'<meta property="article:published_time" content="{pub}T09:00:00+05:30">\n<meta property="article:section" content="Guides">\n'
              f'<meta property="og:image:alt" content="Rent or buy a home in India: a Salarist guide">\n'
              f'<link rel="preload" as="image" href="/assets/img/{img}-1600x900.webp" type="image/webp" fetchpriority="high">\n')
@@ -6743,9 +6780,9 @@ def article(path, seo_title, og_title, body, crumb, words_note=True):
     images = [f"{SITE}/assets/img/{img}-1600x900.jpg", f"{SITE}/assets/img/{img}-1200x900.jpg", f"{SITE}/assets/img/{img}-1200x1200.jpg"]
     graph = [{"@type": "Article", "@id": SITE + path + "#article", "headline": title, "description": desc, "image": images,
               "datePublished": pub + "T09:00:00+05:30", "dateModified": pub + "T09:00:00+05:30",
-              "author": {"@type": "Organization", "name": "Salarist", "url": SITE + "/"}, "publisher": {"@id": SITE + "/#org"},
+              "author": AUTHOR_LD, "publisher": {"@id": SITE + "/#org"},
               "mainEntityOfPage": SITE + path, "inLanguage": "en-IN", "articleSection": "Guides", "wordCount": words, "isAccessibleForFree": True},
-             {"@type": "Organization", "@id": SITE + "/#org", "name": "Salarist", "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png"}]
+             {"@type": "Organization", "@id": SITE + "/#org", "name": "Salarist", "url": SITE + "/", "logo": SITE + "/assets/img/icon-512.png", "sameAs": [YOUTUBE]}]
     extra = (f'<meta property="article:published_time" content="{pub}T09:00:00+05:30">\n<meta property="article:section" content="Guides">\n'
              f'<meta property="og:image:alt" content="{H.escape(og_title)}: a Salarist guide">\n'
              f'<link rel="preload" as="image" href="/assets/img/{img}-1600x900.webp" type="image/webp" fetchpriority="high">\n')
@@ -6760,7 +6797,7 @@ def guide_head(path, lead, hero_alt):
   <p class="eyebrow">Guide · {section}</p>
   <h1>{title}</h1>
   <p class="lead">{lead}</p>
-  <div class="g-by"><img src="/assets/img/icon-192.png" width="44" height="44" alt=""><div><p class="g-by-n">By <a href="/about/">Salarist</a></p><p class="g-meta"><span>Published <time datetime="{pub}">{_date(pub)}</time></span>TYPE_LINE<span>READ_MIN min read</span></p></div></div>
+  <div class="g-by"><img src="/assets/img/icon-192.png" width="44" height="44" alt=""><div><p class="g-by-n">By <a href="/about/#author">The Salarist</a></p><p class="g-by-b">{AUTHOR_BIO}</p><p class="g-meta"><span>Published <time datetime="{pub}">{_date(pub)}</time></span>TYPE_LINE<span>READ_MIN min read</span></p></div></div>
 </header>
 <figure class="wrap g-hero">{_pic(img, hero_alt, eager=True)}</figure>"""
 
@@ -7678,7 +7715,7 @@ def _catalog():
                             ["/guides/long-weekends-2027/", "/guides/restricted-holidays-2027/", "/guides/best-months-for-a-week-long-break-2027/", "/guides/long-weekends-2027-six-day-week/", "/guides/working-hours-new-labour-codes/", "/guides/day-off-for-gta-6-leave-rules/"])]),
         ("Your pay", [("/labour-codes-salary-calculator/", "Labour Codes and Your Salary", "Does your basic pass the 50% wage rule? Your take-home, PF, tax and gratuity before and after restructuring.", L("/labour-codes-salary-calculator/"), "Coming soon", ["/guides/salary-under-new-labour-codes/", "/guides/take-home-fell-ctc-same/", "/guides/basic-pay-50-percent-rule/", "/guides/higher-basic-more-tax/", "/guides/pf-full-basic-or-capped/", "/guides/bonus-variable-pay-wages-labour-codes/"]),
                       ("/ctc-to-in-hand/", "CTC to In-hand", "What actually reaches your account each month, under the old and new regimes.", False, "After the 1 Feb 2027 Budget", []),
-                      ("/salary-hike-vs-inflation/", "Did Your Hike Beat Inflation?", "Your raise against official CPI, in today's money and after tax, or against your own rent, fees and EMIs.", L("/salary-hike-vs-inflation/"), "Coming soon", ["/guides/did-your-hike-beat-inflation/", "/guides/real-salary-hike-after-inflation/", "/guides/personal-inflation-rate/", "/guides/hike-take-home-after-tax/", "/guides/what-hike-to-ask-for/", "/guides/real-pay-growth-since-you-started/"]),
+                      ("/salary-hike-vs-inflation/", "Did Your Hike Beat Inflation?", "Your raise against official CPI, in today's money and after tax, or against your own rent, fees and EMIs.", L("/salary-hike-vs-inflation/"), "Coming soon", ["/guides/did-your-hike-beat-inflation/", "/guides/personal-inflation-rate/", "/guides/hike-take-home-after-tax/", "/guides/what-hike-to-ask-for/", "/guides/real-pay-growth-since-you-started/"]),
                       ("/salary-hike-calculator/", "Salary Hike Calculator", "What your hike really adds to your monthly take-home after tax and PF, and how two offers compare.", False, "After the 1 Feb 2027 Budget", []),
                       ("/return-to-office-cost-calculator/", "Back to Office: What It Costs You", "Office five days a week? The commute, parking and lunches a month, hours on the road, the pay rise to break even, and moving closer.", L("/return-to-office-cost-calculator/"), "Coming soon", ["/guides/return-to-office-cost/", "/guides/cheapest-way-to-commute-to-office/", "/guides/move-closer-to-office-or-commute/", "/guides/what-is-your-commute-time-worth/", "/guides/pay-rise-to-cover-return-to-office/", "/guides/meal-card-tax-free-200-per-meal/"]),
                       ("/job-offer-comparator/", "Job Offer Comparator", "Is the new offer really worth more? Take-home, PF, gratuity, bonus, stock and commute, side by side.", L("/job-offer-comparator/"), "Coming soon", ["/guides/compare-job-offers-worked-example/", "/guides/higher-ctc-less-in-hand/", "/guides/switch-jobs-before-5-years-gratuity/", "/guides/value-variable-pay-job-offer/", "/guides/office-days-commute-cost/", "/guides/joining-bonus-stock-job-offer/"]),
@@ -7689,7 +7726,7 @@ def _catalog():
                       ("/income-tax-section-finder/", "Income Tax Section Finder", "Old section numbers like 80C, HRA and 24(b), and where they are in the Income-tax Act, 2025.", L("/income-tax-section-finder/"), "Coming soon", ["/guides/new-income-tax-section-numbers/", "/guides/tax-year-explained/", "/guides/payslip-form-130-new-section-numbers/", "/guides/belated-itr-31-december/", "/guides/advance-tax-15-december-salaried/"])]),
         ("Your loans", [("/prepay-vs-invest/", "Prepay or Invest", "Should extra money go into your home loan or into investments? After tax.", True, "", ["/guides/prepay-home-loan-or-invest/", "/guides/prepay-home-loan-early-or-later/", "/guides/prepay-with-bonus-or-invest/"]),
                         ("/emi-calculator/", "EMI Calculator", "Your EMI, with part-payments at any time and rate changes. Save your plan and carry on later.", L("/emi-calculator/"), "Coming soon", ["/guides/how-part-payments-cut-your-home-loan/", "/guides/home-loan-rate-rise-emi-or-tenure/", "/guides/part-pay-car-or-personal-loan/", "/guides/floating-or-fixed-home-loan/", "/guides/forced-insurance-with-loan-rbi-rules/"])]),
-        ("Your investments", [("/fire-calculator/", "FIRE Calculator", "When can you stop working? Your FIRE number and age, with EPF and NPS unlocking at 58 and 60.", L("/fire-calculator/"), "Coming soon", ["/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/is-25x-enough-early-retirement/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/"]),
+        ("Your investments", [("/fire-calculator/", "FIRE Calculator", "When can you stop working? Your FIRE number and age, with EPF and NPS unlocking at 58 and 60.", L("/fire-calculator/"), "Coming soon", ["/guides/fire-number-india/", "/guides/retire-at-45-bridge-epf-nps/", "/guides/25x-rule-retirement-india/", "/guides/lean-fat-coast-fire/", "/guides/savings-rate-early-retirement/", "/guides/epf-nps-if-you-retire-early/"]),
                               ("/swp-calculator/", "SWP Calculator", "Turn your investments into a monthly income: how long it lasts or how much you can take, after tax, vs FD interest.", L("/swp-calculator/"), "Coming soon", ["/guides/swp-monthly-income-explained/", "/guides/swp-vs-fd-monthly-income/", "/guides/how-swp-is-taxed/", "/guides/safe-swp-withdrawal-rate/", "/guides/should-swp-rise-with-inflation/", "/guides/annuity-or-swp/"]),
                               ("/sip-calculator/", "SIP Calculator", "What your SIP could grow to, or the SIP you need for a goal. With step-up and your existing portfolio.", L("/sip-calculator/"), "Coming soon", ["/guides/how-much-sip-do-you-need/", "/guides/step-up-sip/", "/guides/are-your-sips-on-track/", "/guides/how-mutual-fund-gains-are-taxed/", "/guides/sip-or-lump-sum-bonus/", "/guides/sip-lower-return/", "/guides/first-sip-on-first-salary/"]),
                               ("/fd-ppf-rd-calculator/", "FD, PPF and RD Calculator", "What your FD, RD or PPF grows to after tax, whether TDS applies, and all three compared.", L("/fd-ppf-rd-calculator/"), "Coming soon", ["/guides/fd-rd-or-ppf/", "/guides/fd-interest-tax-below-50000/", "/guides/ppf-deposit-by-5-april/", "/guides/form-121-stop-tds-fd-interest/", "/guides/cumulative-fd-or-monthly-payout/", "/guides/ppf-after-15-years/", "/guides/fd-for-senior-citizens-tds-and-tax/", "/guides/fd-rates-rising-lock-in-ladder-or-wait/"]),
@@ -7718,7 +7755,12 @@ def quick_chips():
     for grp, items in catalog():
         ch = "".join(f'<a class="qchip" href="{p}">{names.get(p, n)}</a>' for p, n, d, live, st, gl in items if live and p in QUICK_TOOLS)
         if ch: rows.append(f'<div class="qrow"><span class="qlab">{grp}</span><div class="qchips">{ch}</div></div>')
-    return '<div class="qgroups">' + "".join(rows) + "</div>"
+    # UX review 10 Dec (item 7): show the most-used six, the full grouped list behind "Show all".
+    top = [p for p in QUICK_TOP if p in names and p in QUICK_TOOLS][:6]
+    first = '<div class="qchips qtop">' + "".join(f'<a class="qchip" href="{p}">{names[p]}</a>' for p in top) + "</div>"
+    n = sum(1 for grp, items in catalog() for p, nn, d, live, st, gl in items if live and p in QUICK_TOOLS)
+    return first + f'<details class="qall"><summary>Show all {n} calculators</summary><div class="qgroups">' + "".join(rows) + "</div></details>"
+QUICK_TOP = ["/emi-calculator/", "/sip-calculator/", "/epf-calculator/", "/eps-pension-calculator/", "/gratuity-calculator/", "/fd-ppf-rd-calculator/"]
 
 def _gshort(t):
     """Short guide title for lists: the part before ': ' or the first '? '."""
@@ -7727,6 +7769,41 @@ def _gshort(t):
         if sep in t: return t.split(sep)[0] + ("?" if sep == "? " else "")
     return t
 def _gslug(path): return path.strip("/").split("/")[-1]
+
+# Extra search words (UX review 10 Dec, item 3): the words people actually type, so search finds the page that has the answer.
+SEARCH_WORDS = {
+    "/leave-planner-2027/": "holiday list holidays calendar public holidays bank holidays gazetted long weekend leave plan",
+    "/guides/long-weekends-2027/": "holiday list public holidays calendar gazetted",
+    "/guides/restricted-holidays-2027/": "optional holidays floating holidays rh",
+    "/guides/term-insurance-tax-new-regime/": "80c 80d section 123 life insurance tax benefit deduction",
+    "/eps-pension-calculator/": "epf pension pf pension eps 95 monthly pension calculator",
+    "/epf-calculator/": "pf calculator provident fund pf balance corpus",
+    "/gratuity-calculator/": "gratuity formula 15 26 5 years",
+    "/income-tax-section-finder/": "80c 80d 80ccd 24b hra 10 13a 87a old section new section number",
+    "/emi-calculator/": "home loan car loan personal loan prepayment part payment",
+    "/labour-codes-salary-calculator/": "ctc in hand take home salary structure basic 50",
+    "/job-offer-comparator/": "ctc offer letter compare salary switch job",
+    "/salary-hike-vs-inflation/": "appraisal increment hike real salary cpi",
+    "/best-day-to-resign/": "resignation last working day notice period",
+    "/full-and-final-settlement/": "fnf full final settlement leave encashment",
+    "/fire-calculator/": "early retirement financial independence retire early",
+    "/sip-calculator/": "mutual fund sip returns step up",
+    "/fd-ppf-rd-calculator/": "fixed deposit recurring deposit fd interest ppf interest",
+    "/nps-calculator/": "national pension system annuity tier 1",
+    "/term-insurance-calculator/": "life cover life insurance how much cover",
+    "/health-insurance-cover-calculator/": "mediclaim family floater health cover",
+    "/budget-planner/": "monthly budget expenses 50 30 20 savings",
+    "/rent-vs-buy/": "buy a house flat home buying",
+    "/prepay-vs-invest/": "home loan prepayment part payment invest",
+    "/company-car-lease-vs-loan/": "company car lease perquisite",
+    "/car-ownership-cost/": "petrol diesel cng ev cost per km",
+    "/two-wheeler-cost-calculator/": "scooter bike electric scooter ev",
+    "/return-to-office-cost-calculator/": "return to office commute wfh work from home",
+    "/esop-rsu-tax-calculator/": "rsu esop stock options shares tax",
+    "/sukanya-samriddhi-calculator/": "ssy girl child daughter",
+    "/swp-calculator/": "systematic withdrawal plan monthly income",
+    "/retirement-planner/": "retirement corpus how much to retire",
+}
 
 def search_index():
     """Site search data (header search and home page): live tools and published guides. Small enough to load on first use."""
@@ -7737,6 +7814,9 @@ def search_index():
     for g in SAFETY_GUIDES: gtool[g] = "Stay safe from scams"
     items = [{"u": p, "t": n, "d": d, "k": "tool", "g": grp} for grp, its in catalog() for p, n, d, live, st, gl in its if live]
     items += [{"u": g[0], "t": g[1], "d": g[2], "k": "guide", "g": gtool.get(g[0], g[5]), "p": PUBLISHED.get(g[0], g[3])} for g in GUIDES]
+    for x in items:   # search title and extra words, so a search finds the words in a page's Google title too
+        w = (SEO[x["u"]][0] + " " if x["u"] in SEO else "") + SEARCH_WORDS.get(x["u"], "")
+        if w.strip(): x["w"] = w.strip()
     return json.dumps(items, ensure_ascii=False, separators=(",", ":"))
 
 def tools_index():
@@ -9315,11 +9395,20 @@ def guide_retire_main():
 """
     return article(path, "x", "How much do you need to retire?", body, "How much to retire")
 
+def _need_x(n, r, i=6):
+    """Multiple of first-year spending needed for n years: spending at the start of each year, rising i% a year, the rest earning r%."""
+    q = (1 + i / 100) / (1 + r / 100); return (1 - q ** n) / (1 - q)
+def _lasts_x(m, r, i=6):
+    n = 0
+    while _need_x(n + 1, r, i) <= m: n += 1
+    return n
+
 def guide_25x():
     G = _num("guide_retire_numbers.js"); M = G["mult"]; X = G["x25"]; Ls = G["lasts"]
+    Fm = _t3()["main"]
     path = "/guides/25x-rule-retirement-india/"
     toc = [("short-answer", "The short answer"), ("rule", "What the 25× rule says"), ("india", "Why India is different"), ("table", "The multiple you need"),
-           ("example", "An example"), ("use", "How to use it"), ("method", "How these numbers were worked out")]
+           ("example", "An example"), ("early", "Retiring early: is 25× enough?"), ("use", "How to use it"), ("method", "How these numbers were worked out")]
     body = guide_head(path, "\"Save 25 times your yearly spending and you can retire\" is the most quoted retirement rule. It comes from the US. Here's whether it holds in India, where inflation is higher, and what multiple you actually need.",
                       "Twenty-five small stacks of coins in a grid").replace("TYPE_LINE", "<span>Assumes 6% inflation</span>")
     body += f"""
@@ -9350,9 +9439,17 @@ def guide_25x():
 </ul>
 <p>So 25× is a little more than enough for 25 years, and short for 30 or 35.</p>
 
+<h2 id="early">Retiring early: is 25× enough?</h2>
+<p>Usually not on its own. Retire at 45 and plan to 85, and the money has to last 40 years. Worked out the same way as the table above:</p>
+<div class="g-scroll"><table class="g-tbl"><thead><tr><th scope="col">Years in retirement</th><th scope="col">7% return</th><th scope="col">8% return</th><th scope="col">9% return</th></tr></thead><tbody>
+""" + "".join(f'<tr><th scope="row">{y} years</th>' + "".join(f'<td>{_need_x(y, r):.1f}×</td>' for r in (7, 8, 9)) + "</tr>" for y in (40, 45, 50)) + f"""
+</tbody></table></div>
+<p>At 8%, 25× lasts about {_lasts_x(25, 8)} years; 40 years needs about {_need_x(40, 8):.0f}×. Every extra 5 years adds 1 to 4 times your spending, more at lower returns. EPF and NPS, which unlock at 58 and 60, bring it down: the <a href="/fire-calculator/">FIRE calculator</a>, which counts them, puts its example, Ananya, at {Fm['multiple']:.0f}× for a 40-year retirement. That money arrives late, though, so it can't replace the pot that carries you there: see <a href="/guides/retire-at-45-bridge-epf-nps/">the bridge to EPF and NPS</a>.</p>
+
 <h2 id="use">How to use it</h2>
 <ul>
   <li><strong>As a first check,</strong> not a plan: multiply your expected first-year spending by 25 to 30.</li>
+  <li><strong>Retiring at 40–45?</strong> Plan on 28–33×, or work it out in the <a href="/fire-calculator/">FIRE calculator</a>.</li>
   <li><strong>Count your pensions:</strong> an EPS or NPS pension covers part of your spending, so you need less. The <a href="/retirement-planner/">retirement planner</a> takes them off.</li>
   <li><strong>Keep some equity</strong> after you retire: an extra 1–2% a year in return makes a big difference over 30 years.</li>
   <li><strong>Plan longer than you expect to live,</strong> especially if you retire before 60.</li>
@@ -11207,7 +11304,7 @@ def guide_two_employers():
 def guide_term_tax():
     T = _b9()["term"]
     path = "/guides/term-insurance-tax-new-regime/"
-    toc = [("short-answer", "The short answer"), ("table", "Old regime vs new"), ("premium", "The premium deduction"), ("payout", "The payout"), ("gst", "GST"), ("method", "Sources")]
+    toc = [("short-answer", "The short answer"), ("section", "80C or 80D?"), ("table", "Old regime vs new"), ("premium", "The premium deduction"), ("payout", "The payout"), ("gst", "GST"), ("method", "Sources")]
     body = guide_head(path, "Under the new tax regime, your term insurance premium saves no tax. Does that matter? Here's what each regime gives you, and the one benefit that never changes: a tax-free payout.",
                       "An umbrella over a family with a tax form").replace("TYPE_LINE", "<span>Tax year 2026-27</span>")
     body += f"""
@@ -11216,6 +11313,9 @@ def guide_term_tax():
 <h2 id="short-answer">The short answer</h2>
 <p>In the new regime (the default), the premium gets no deduction; in the old regime, it counts within the ₹1.5 lakh limit of section 123 (old 80C). On a ₹15,000 premium, that's worth at most {_inr(T['s30'])} a year, and nothing if your PF already fills the limit. The death benefit is tax-free in both regimes. Choose cover by need, not by tax.</p>
 <p class="g-cta"><a class="btn" href="/term-insurance-calculator/">Work out how much cover you need</a></p>
+
+<h2 id="section">80C or 80D: which section is term insurance under?</h2>
+<p>Term insurance is life insurance, so the premium comes under 80C, now section 123 of the Income-tax Act, 2025. It shares the ₹1.5 lakh limit with your PF, PPF, ELSS and home loan principal. It doesn't come under 80D (now section 126): that's for health insurance. Only a health rider on the policy, such as a critical illness rider, counts there. Both deductions apply only in the old regime.</p>
 
 <h2 id="table">Old regime vs new</h2>
 <div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col"></th><th scope="col">Old regime</th><th scope="col">New regime</th></tr></thead><tbody>
@@ -13091,7 +13191,7 @@ def guide_fi_main():
   <li><strong>{_cr(m['needL'])} outside EPF and NPS</strong>: the smallest pot that, with the rest, pays her spending every month until 85. She'll have {_cr(m['L'])}.</li>
   <li><strong>EPF of {_cr(m['E'])}</strong> and <strong>NPS of {_cr(m['N'])}</strong> at {m['fi']}, which keep growing until they unlock.</li>
 </ul>
-<p>That's {m['multiple']:.0f}× a year's spending, more than the popular 25× rule. Why: <a href="/guides/is-25x-enough-early-retirement/">Is 25× expenses enough for early retirement?</a></p>
+<p>That's {m['multiple']:.0f}× a year's spending, more than the popular 25× rule. Why: <a href="/guides/25x-rule-retirement-india/#early">Is 25× enough to retire early?</a></p>
 
 <h2 id="bridge">The bridge to EPF and NPS</h2>
 <p>From {m['fi']}, only her investments outside EPF and NPS can pay the bills. At 58 her EPF ({_cr(m['epfOut'])}) joins them; at 60, NPS gives a {_cr(m['npsLump'])} lump sum and a pension of {_inr(m['pension'])} a month. More in <a href="/guides/retire-at-45-bridge-epf-nps/">Retiring at 45: bridging the years before EPF and NPS unlock</a>.</p>
@@ -13165,49 +13265,6 @@ def guide_fi_bridge():
 {related(path)}
 """
     return article(path, "x", "Retiring at 45: the bridge", body, "Bridge to EPF and NPS")
-
-def guide_fi_25x():
-    T = _t3(); M = T["mult"]; m = T["main"]
-    path = "/guides/is-25x-enough-early-retirement/"
-    rows = "".join(f'<tr><th scope="row">{r["ret"]}%</th>' + "".join(f'<td>{v:.0f}×</td>' for v in r["m"]) + "</tr>" for r in M)
-    toc = [("short-answer", "The short answer"), ("where", "Where 25× comes from"), ("table", "What India's numbers say"), ("epf", "EPF and NPS bring it down"), ("use", "How to use this"), ("method", "How these numbers were worked out")]
-    body = guide_head(path, "The 25× rule says you can retire on 25 times your yearly spending. It was built on US data and 30-year retirements. Retiring early in India, with 6% inflation, usually needs more. Here's how much.",
-                      "Twenty-five coin stacks with a question mark").replace("TYPE_LINE", "<span>FIRE calculator</span>")
-    body += f"""
-<div class="wrap g-body prose">
-{toc_html(toc)}
-<h2 id="short-answer">The short answer</h2>
-<p>Usually not on its own. With 6% inflation and 8% returns, 25× lasts about 35 years. Retire at 45 and plan to 85 (40 years), and you need about <strong>{M[1]['m'][2]:.0f}×</strong>; retire at 40, about {M[1]['m'][3]:.0f}×. EPF and NPS arriving later bring it down: Ananya's FIRE number works out at {m['multiple']:.0f}×.</p>
-<p class="g-cta"><a class="btn" href="/fire-calculator/">Work out your own multiple</a></p>
-
-<h2 id="where">Where 25× comes from</h2>
-<p>25× is the flip side of the "4% rule": take out 4% of your pot in the first year, raise it with inflation, and US studies found it lasted 30 years in most past markets. India has higher inflation, and early retirees need money to last 40 years or more. More on the rule itself in <a href="/guides/25x-rule-retirement-india/">The 25× rule: does it work in India?</a></p>
-
-<h2 id="table">What India's numbers say</h2>
-<p>Times a year's spending needed, with spending rising 6% a year and nothing else coming in:</p>
-<div class="g-scroll"><table class="g-tbl"><thead><tr><th scope="col">Return after FI</th><th scope="col">30 years</th><th scope="col">35 years</th><th scope="col">40 years</th><th scope="col">45 years</th><th scope="col">50 years</th></tr></thead><tbody>
-{rows}
-</tbody></table></div>
-<p>Every extra 5 years adds 2 to 4 times your spending. And the gap between return and inflation matters more than either: at 7%, you need over {M[0]['m'][2]:.0f}× for 40 years.</p>
-
-<h2 id="epf">EPF and NPS bring it down</h2>
-<p>The table assumes nothing else comes in. Most salaried Indians have EPF and NPS that unlock at 58 and 60, and an NPS pension after that. For Ananya, that brings a 40-year retirement down to {m['multiple']:.0f}×. But that money arrives late, so it can't replace the pot that carries you there: see <a href="/guides/retire-at-45-bridge-epf-nps/">the bridge to EPF and NPS</a>.</p>
-
-<h2 id="use">How to use this</h2>
-<ul>
-  <li><strong>Retiring at 55–60?</strong> 22–25× plus EPF and NPS is a fair rough guide.</li>
-  <li><strong>Retiring at 40–45?</strong> Plan on 28–33×, or work it out properly.</li>
-  <li><strong>Add a margin</strong> for health costs, which rise faster than general inflation.</li>
-</ul>
-
-<h2 id="method">How these numbers were worked out</h2>
-<p>With the shared withdrawal (SWP) engine behind the <a href="/fire-calculator/">FIRE calculator</a>: the smallest pot that pays a year's spending, taken monthly and rising 6% a year, for the number of years shown, at the return shown, checked month by month. Before tax. Read <a href="/methodology/">how we check our numbers</a>.</p>
-<p class="g-note">This article is for information, not investment advice.</p>
-</div>
-</article>
-{related(path)}
-"""
-    return article(path, "x", "Is 25× expenses enough?", body, "25× for early retirement")
 
 def guide_fi_types():
     T = _t3(); ty = T["types"]; m = T["main"]; ca = T["coastAge"]
@@ -13530,7 +13587,7 @@ def guide_sw_safe():
 <ul>
   <li>Divide a year's withdrawals by your amount: ₹52,578 × 12 ÷ ₹1 crore = 6.3%.</li>
   <li>For 30 years rising with inflation, about <strong>5–6% a year</strong> is a sensible range in India at 9–10% returns; 4–5% if your return is lower or you want 40 years.</li>
-  <li>Keep a margin: returns vary, and a fall in the first years hurts most. The US "4% rule" assumes lower returns and lower inflation; more in <a href="/guides/is-25x-enough-early-retirement/">Is 25× enough?</a></li>
+  <li>Keep a margin: returns vary, and a fall in the first years hurts most. The US "4% rule" assumes lower returns and lower inflation; more in <a href="/guides/25x-rule-retirement-india/#early">Is 25× enough?</a></li>
 </ul>
 
 <h2 id="method">How these numbers were worked out</h2>
@@ -15697,6 +15754,7 @@ def stay_safe_page():
   </div>
   <h2 class="list-h">Scam guides</h2>
   <div class="g-cards">{cards}</div>
+  <p style="margin:24px 0 0">{YT_ICON}New scam alerts also go out as short videos on the <a href="{YOUTUBE}" rel="noopener" target="_blank">Salarist YouTube channel</a>.</p>
   <p class="hint" style="margin-top:18px">More guides on scams are on the way. All our <a href="/guides/">guides</a>.</p>
 </div></section>
 {related("/guides/digital-arrest-scam/")}"""
@@ -16688,9 +16746,10 @@ _MEGHNA = "Meghna, 29, works in Pune, rents a flat and has a daughter in school.
 _HV_METHOD = 'From the <a href="/salary-hike-vs-inflation/">hike vs inflation calculator</a>\'s own code with <a href="/guides/did-your-hike-beat-inflation/">Meghna\'s example</a>. Prices: All India CPI (General, Combined), base 2024=100, from MoSPI\'s press release for October 2026 (Annexure-IV; October provisional). Tax: new regime for tax year 2026-27 (section 202 rates, section 156 rebate with marginal relief, ₹75,000 standard deduction), PF left out. Read <a href="/methodology/">how we check our numbers</a>.'
 
 def guide_hv_main():
-    T = _t6(); r = T["main"]; L = r["long"]
+    T = _t6(); r = T["main"]; L = r["long"]; H = {x["h"]: x for x in T["hikes"]}
     path = "/guides/did-your-hike-beat-inflation/"
-    toc = [("short-answer", "The short answer"), ("meghna", "Meghna's hike"), ("prices", "How much prices rose"), ("today", "What's left of it today"), ("tax", "After tax"), ("own", "Against her own costs"), ("next", "What to ask for next year"), ("method", "How these numbers were worked out")]
+    rows = "".join(f'<tr><th scope="row">{h}%</th><td data-l="Real raise">{_spc(H[h]["real"])}</td><td data-l="At October prices">{_spc(H[h]["left"])}</td><td data-l="After tax">{_spc(H[h]["realTax"])}</td></tr>' for h in (3, 5, 7, 10, 12, 15))
+    toc = [("short-answer", "The short answer"), ("meghna", "Meghna's hike"), ("prices", "How much prices rose"), ("formula", "How to work out a real raise"), ("table", "Other hikes against prices"), ("today", "What's left of it today"), ("tax", "After tax"), ("own", "Against her own costs"), ("next", "What to ask for next year"), ("method", "How these numbers were worked out")]
     body = guide_head(path, "A 7% hike feels like a good year. Whether it is depends on how much prices rose while you were on the old pay, and since. Here's one raise, checked against the official price index month by month.",
                       "A pay bar and a price bar side by side").replace("TYPE_LINE", "<span>Hike vs inflation calculator</span>")
     body += f"""
@@ -16712,7 +16771,22 @@ def guide_hv_main():
 <tr><th scope="row">Pay after</th><td>{_inr(1284000)}</td></tr>
 <tr><th scope="row"><b>Ahead of prices</b></th><td>{_inr(1284000 - r['keep'])} ({_inr(r['gapMonth'])} a month)</td></tr>
 </tbody></table></div>
-<p>Her real raise is (1.07 ÷ {1 + r['infl']:.4f}) − 1 = {_pc(r['real'])}. Why divide and not subtract? See <a href="/guides/real-salary-hike-after-inflation/">What a real raise is</a>.</p>
+<p>Her real raise is (1.07 ÷ {1 + r['infl']:.4f}) − 1 = {_pc(r['real'])}.</p>
+
+<h2 id="formula">How to work out a real raise</h2>
+<p>A real raise is how much more your pay can buy: (1 + hike) ÷ (1 + inflation) − 1.</p>
+<ol>
+  <li><strong>Your hike:</strong> new pay ÷ old pay − 1. ₹12.84 lakh ÷ ₹12 lakh − 1 = 7%.</li>
+  <li><strong>Inflation over the same months:</strong> the CPI in the month your new pay started ÷ the CPI in the month your old pay started − 1. 105.12 ÷ 101.58 − 1 = {_pc(r['infl'], 2)}.</li>
+  <li><strong>Real raise:</strong> 1.07 ÷ {1 + r['infl']:.4f} − 1 = {_pc(r['real'], 2)}.</li>
+</ol>
+<p>Subtracting (7% − 3.5% = 3.5%) is close when both are small, but it overstates the real raise, and the gap grows when inflation is high. Use the same months for both: a 12-month inflation figure from a different month can be well off when prices are moving fast, as in 2026.</p>
+
+<h2 id="table">Other hikes against prices</h2>
+<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">Hike from April 2026</th><th scope="col">Real raise</th><th scope="col">At October 2026 prices</th><th scope="col">After tax, real</th></tr></thead><tbody>
+{rows}
+</tbody></table></div>
+<p>For Meghna's ₹12 lakh pay. A 3% hike would have been a real pay cut of {_pc(-H[3]['real'])}. After tax, hikes of 7% to 12% end up close: the first rupees above ₹12 lakh lose the rebate.</p>
 
 <h2 id="today">What's left of it today</h2>
 <p>Prices didn't stop in April. By October 2026 the index was 110.05, {_pc(r['sinceStart'])} above April, and inflation for October was 6.09%, the highest in two years. Taken to today's prices, her new pay buys {_pc(-r['left'])} less than her old pay did when she got it. The hike has been used up in six months.</p>
@@ -16734,46 +16808,6 @@ def guide_hv_main():
 {related(path)}
 """
     return article(path, "x", "Did your hike beat inflation?", body, "Hike vs inflation")
-
-def guide_hv_real():
-    T = _t6(); r = T["main"]; H = {x["h"]: x for x in T["hikes"]}
-    path = "/guides/real-salary-hike-after-inflation/"
-    toc = [("short-answer", "The short answer"), ("formula", "How to work it out"), ("table", "Hikes against prices"), ("today", "A raise that fades"), ("method", "How these numbers were worked out")]
-    body = guide_head(path, "Your pay went up. Did what it buys go up too? That's your real raise: the hike after taking out the rise in prices. Here's how to work it out, with one person's numbers.",
-                      "Two rupee coins, the second one buying less").replace("TYPE_LINE", "<span>Hike vs inflation calculator</span>")
-    rows = "".join(f'<tr><th scope="row">{h}%</th><td data-l="Real raise">{_spc(H[h]["real"])}</td><td data-l="At October prices">{_spc(H[h]["left"])}</td><td data-l="After tax">{_spc(H[h]["realTax"])}</td></tr>' for h in (3, 5, 7, 10, 12, 15))
-    body += f"""
-<div class="wrap g-body prose">
-{toc_html(toc)}
-<h2 id="short-answer">The short answer</h2>
-<p>A real raise is how much more your pay can buy: (1 + hike) ÷ (1 + inflation) − 1. For <a href="/guides/did-your-hike-beat-inflation/">Meghna</a>, a 7% hike when prices rose {_pc(r['infl'])} is a real raise of <strong>{_pc(r['real'])}</strong>. A 3% hike would have been a real pay cut of {_pc(-H[3]['real'])}.</p>
-<p class="g-cta"><a class="btn" href="/salary-hike-vs-inflation/">Work out your real raise</a></p>
-
-<h2 id="formula">How to work it out</h2>
-<ol>
-  <li><strong>Your hike:</strong> new pay ÷ old pay − 1. ₹12.84 lakh ÷ ₹12 lakh − 1 = 7%.</li>
-  <li><strong>Inflation over the same months:</strong> the CPI in the month your new pay started ÷ the CPI in the month your old pay started − 1. 105.12 ÷ 101.58 − 1 = {_pc(r['infl'], 2)}.</li>
-  <li><strong>Real raise:</strong> 1.07 ÷ {1 + r['infl']:.4f} − 1 = {_pc(r['real'], 2)}.</li>
-</ol>
-<p>Subtracting (7% − 3.5% = 3.5%) is close when both are small, but it overstates the real raise, and the gap grows when inflation is high. Use the same months for both: a 12-month inflation figure from a different month can be well off when prices are moving fast, as in 2026.</p>
-
-<h2 id="table">Hikes against prices</h2>
-<div class="g-scroll"><table class="g-tbl g-stack"><thead><tr><th scope="col">Hike from April 2026</th><th scope="col">Real raise</th><th scope="col">At October 2026 prices</th><th scope="col">After tax, real</th></tr></thead><tbody>
-{rows}
-</tbody></table></div>
-<p>For Meghna's ₹12 lakh pay, with prices up {_pc(r['infl'])} from April 2025 to April 2026 and {_pc(r['sinceStart'])} more by October. After tax, hikes of 7% to 12% end up close: the first rupees above ₹12 lakh lose the rebate. More in <a href="/guides/hike-take-home-after-tax/">Why take-home rises less than your hike</a>.</p>
-
-<h2 id="today">A raise that fades</h2>
-<p>A real raise is measured on the day it starts. Every month after that, prices keep rising while your pay stays put until the next hike. In 2026 prices rose fast: from April to October alone, {_pc(r['sinceStart'])}. That's why the middle column matters: by October, any hike under about 10% from April buys less than the old pay did a year earlier.</p>
-
-<h2 id="method">How these numbers were worked out</h2>
-<p>{_HV_METHOD}</p>
-<p class="g-note">This article is for information, not financial advice.</p>
-</div>
-</article>
-{related(path)}
-"""
-    return article(path, "x", "What is a real raise?", body, "Real raise")
 
 def guide_hv_own():
     T = _t6(); r = T["main"]; o, rn, ow, sp, dv = T["own"], T["ownRenter"], T["ownOwner"], T["spend"], T["div"]
@@ -17343,7 +17377,7 @@ TOOL_TOPIC = {"/superannuation-calculator/": "retire", "/return-to-office-cost-c
               "/sip-calculator/": "invest", "/fd-ppf-rd-calculator/": "invest", "/rent-vs-buy/": "home", "/prepay-vs-invest/": "home", "/emi-calculator/": "home",
               "/income-tax-section-finder/": "tax", "/company-car-lease-vs-loan/": "car", "/car-ownership-cost/": "car", "/two-wheeler-cost-calculator/": "car", "/budget-planner/": "money", "/leave-planner-2027/": "money", "/full-and-final-settlement/": "money", "/labour-codes-salary-calculator/": "money", "/best-day-to-resign/": "money", "/fire-calculator/": "invest", "/swp-calculator/": "invest", "/job-offer-comparator/": "money", "/term-insurance-calculator/": "money", "/sukanya-samriddhi-calculator/": "invest"}
 # Guides listed under more than one tool appear once on /guides/, under the tool they belong to most.
-GUIDE_HOME = {"/guides/nps-vs-ppf-vs-epf/": "/nps-calculator/", "/guides/nps-swasthya-health-cover/": "/health-insurance-cover-calculator/", "/guides/eps-pension-explained/": "/eps-pension-calculator/",
+GUIDE_HOME = {"/guides/25x-rule-retirement-india/": "/retirement-planner/", "/guides/nps-vs-ppf-vs-epf/": "/nps-calculator/", "/guides/nps-swasthya-health-cover/": "/health-insurance-cover-calculator/", "/guides/eps-pension-explained/": "/eps-pension-calculator/",
               "/guides/epf-wage-ceiling-25000/": "/epf-calculator/", "/guides/transfer-pf-dont-withdraw/": "/epf-calculator/",
               "/guides/superannuation-explained/": "/superannuation-calculator/", "/guides/superannuation-on-resignation-withdraw-or-nps/": "/superannuation-calculator/",
               "/guides/move-superannuation-to-nps/": "/superannuation-calculator/", "/guides/garden-leave-pay-pf-joining/": "/full-and-final-settlement/", "/guides/laid-off-severance-tax-first-30-days/": "/full-and-final-settlement/",
@@ -17427,6 +17461,10 @@ def text_page(path, name, title, desc, h1, html_body, updated=True, eyebrow="Sal
 PAGES = {
 "/about/": ("About", "About Salarist — free money and leave tools for salaried India", "Who we are, what Salarist does, how the site is funded, and our promises on privacy and accuracy.", "About Salarist", '''
 <p>Salarist builds free decision tools for salaried people in India: when to take leave, whether to prepay a loan or invest, whether to rent or buy, and what your salary really becomes after tax.</p>
+<h2 id="author">Who writes Salarist</h2>
+<p>The tools and guides are written by The Salarist, the pen name of a salaried professional with more than a decade in technology jobs in India. The same person builds every calculator, works every guide's example with the tool's own code, and checks each rate, slab and rule against the official source before it goes live: the Income-tax Act, 2025, EPFO and PFRDA notifications, RBI and IRDAI circulars, and DoPT orders. Each guide lists its sources at the end.</p>
+<p>Salarist is independent. It isn't run by a bank, insurer, broker or employer, and it doesn't sell financial products.</p>
+<p>Short videos on money decisions and scam alerts are on the <a href="https://www.youtube.com/@salarist" rel="me noopener" target="_blank">Salarist YouTube channel</a>. The full numbers and sources are in the guides here.</p>
 <h2>What we promise</h2>
 <ul><li><strong>Plain answers.</strong> Each tool ends in a clear verdict, with the working shown.</li>
 <li><strong>Official numbers.</strong> Tax slabs, interest rates and holidays come from official sources, labelled with the tax year or date they apply to. <a href="/methodology/">How we check our numbers</a>.</li>
@@ -17637,7 +17675,6 @@ def main():
     write("/guides/foreign-rsu-schedule-fa-tax-credit/", guide_so_foreign())
     write("/guides/rsu-esop-price-falls-after-vesting/", guide_so_fall())
     write("/guides/did-your-hike-beat-inflation/", guide_hv_main())
-    write("/guides/real-salary-hike-after-inflation/", guide_hv_real())
     write("/guides/personal-inflation-rate/", guide_hv_own())
     write("/guides/hike-take-home-after-tax/", guide_hv_tax())
     write("/guides/what-hike-to-ask-for/", guide_hv_ask())
@@ -17656,7 +17693,6 @@ def main():
     write("/guides/annuity-or-swp/", guide_sw_annuity())
     write("/guides/fire-number-india/", guide_fi_main())
     write("/guides/retire-at-45-bridge-epf-nps/", guide_fi_bridge())
-    write("/guides/is-25x-enough-early-retirement/", guide_fi_25x())
     write("/guides/lean-fat-coast-fire/", guide_fi_types())
     write("/guides/savings-rate-early-retirement/", guide_fi_rate())
     write("/guides/epf-nps-if-you-retire-early/", guide_fi_epfnps())
@@ -17749,9 +17785,10 @@ def main():
     write("/guides/prepay-home-loan-early-or-later/", guide_prepay_timing())
     for p, (name, title, desc, h1, b) in PAGES.items(): write(p, text_page(p, name, title, desc, h1, b))
     write("/404.html", page_404())
-    urls = [("/", "1.0"), ("/tools/", "0.6"), ("/leave-planner-2027/", "0.9"), ("/prepay-vs-invest/", "0.9"), ("/rent-vs-buy/", "0.9"), ("/guides/", "0.6"), ("/guides/rent-vs-buy/", "0.8"), ("/guides/long-weekends-2027/", "0.8"), ("/guides/monthly-budget/", "0.8"), ("/budget-planner/", "0.9"), ("/guides/prepay-home-loan-or-invest/", "0.8"), ("/guides/under-construction-vs-ready-to-move/", "0.7"), ("/guides/hra-vs-home-loan-tax-benefits/", "0.7"), ("/guides/restricted-holidays-2027/", "0.7"), ("/guides/budget-on-50000-1-lakh-2-lakh-salary/", "0.7"), ("/guides/company-car-lease-vs-car-loan/", "0.8"), ("/guides/company-car-lease-policy/", "0.7"), ("/guides/digital-arrest-scam/", "0.8"), ("/guides/gta-6-scams-fake-downloads/", "0.7"), ("/guides/gta-6-ps5-cost-emi-or-save/", "0.7"), ("/guides/day-off-for-gta-6-leave-rules/", "0.6"), ("/guides/advance-tax-15-december-salaried/", "0.8"), ("/guides/buy-car-december-or-january/", "0.7"), ("/guides/voluntary-exit-offer-how-to-judge/", "0.8"), ("/guides/whatsapp-web-safety-i4c-advisory/", "0.7"), ("/guides/wedding-invite-apk-scam/", "0.8"), ("/guides/rbi-stop-switch-trusted-person/", "0.8"), ("/guides/belated-itr-31-december/", "0.8"), ("/guides/company-car-perquisite-value-2026/", "0.7"), ("/guides/best-months-for-a-week-long-break-2027/", "0.7"), ("/guides/long-weekends-2027-six-day-week/", "0.7"), ("/guides/how-part-payments-cut-your-home-loan/", "0.8"), ("/guides/car-lease-new-tax-regime/", "0.7"), ("/guides/plan-for-school-fees-and-yearly-costs/", "0.7"), ("/guides/how-much-sip-do-you-need/", "0.8"), ("/guides/step-up-sip/", "0.7"), ("/guides/how-mutual-fund-gains-are-taxed/", "0.7"), ("/guides/gratuity-new-labour-codes/", "0.8"), ("/guides/new-income-tax-section-numbers/", "0.8"), ("/guides/fd-rd-or-ppf/", "0.8"), ("/guides/working-hours-new-labour-codes/", "0.7"), ("/guides/salary-under-new-labour-codes/", "0.8"), ("/guides/rsu-tax-india-worked-example/", "0.8"), ("/guides/esop-tax-exercise-and-sale/", "0.7"), ("/guides/sell-rsus-at-vest-or-hold/", "0.7"), ("/guides/startup-esop-tax-deferral/", "0.7"), ("/guides/foreign-rsu-schedule-fa-tax-credit/", "0.7"), ("/guides/rsu-esop-price-falls-after-vesting/", "0.7"), ("/guides/did-your-hike-beat-inflation/", "0.8"), ("/guides/real-salary-hike-after-inflation/", "0.7"), ("/guides/personal-inflation-rate/", "0.7"), ("/guides/hike-take-home-after-tax/", "0.7"), ("/guides/what-hike-to-ask-for/", "0.7"), ("/guides/real-pay-growth-since-you-started/", "0.7"), ("/guides/compare-job-offers-worked-example/", "0.8"), ("/guides/higher-ctc-less-in-hand/", "0.7"), ("/guides/switch-jobs-before-5-years-gratuity/", "0.7"), ("/guides/value-variable-pay-job-offer/", "0.7"), ("/guides/office-days-commute-cost/", "0.7"), ("/guides/joining-bonus-stock-job-offer/", "0.7"), ("/guides/swp-monthly-income-explained/", "0.8"), ("/guides/swp-vs-fd-monthly-income/", "0.7"), ("/guides/how-swp-is-taxed/", "0.7"), ("/guides/safe-swp-withdrawal-rate/", "0.7"), ("/guides/should-swp-rise-with-inflation/", "0.7"), ("/guides/annuity-or-swp/", "0.7"), ("/guides/fire-number-india/", "0.8"), ("/guides/retire-at-45-bridge-epf-nps/", "0.7"), ("/guides/is-25x-enough-early-retirement/", "0.7"), ("/guides/lean-fat-coast-fire/", "0.7"), ("/guides/savings-rate-early-retirement/", "0.7"), ("/guides/epf-nps-if-you-retire-early/", "0.7"), ("/guides/when-to-resign-best-last-day/", "0.8"), ("/guides/resign-before-or-after-rsu-vesting/", "0.7"), ("/guides/joining-bonus-clawback/", "0.7"), ("/guides/when-to-hand-in-notice/", "0.7"), ("/guides/use-or-encash-leave-before-resigning/", "0.7"), ("/guides/wait-for-bonus-or-join-now/", "0.7"), ("/guides/take-home-fell-ctc-same/", "0.7"), ("/guides/basic-pay-50-percent-rule/", "0.7"), ("/guides/higher-basic-more-tax/", "0.7"), ("/guides/pf-full-basic-or-capped/", "0.7"), ("/guides/bonus-variable-pay-wages-labour-codes/", "0.7"), ("/guides/eps-family-pension/", "0.7"), ("/guides/budgeting-with-a-bonus/", "0.7"), ("/guides/prepay-with-bonus-or-invest/", "0.7"), ("/guides/laddering-term-insurance/", "0.7"), ("/guides/rent-or-buy-by-age-and-moving-cities/", "0.7"), ("/guides/keep-or-sell-your-home/", "0.7"), ("/guides/double-income-family-budget/", "0.7"), ("/guides/car-lease-20-percent-slab-and-ev/", "0.7"), ("/guides/car-lease-job-change-buy-back-or-hand-back/", "0.7"), ("/guides/sukanya-samriddhi-two-daughters/", "0.7"), ("/guides/revive-sukanya-samriddhi-account/", "0.7"), ("/guides/first-salary-budget/", "0.7"), ("/guides/home-loan-insurance-vs-term-plan/", "0.7"), ("/guides/three-bucket-retirement-plan/", "0.7"), ("/guides/government-ev-rule-should-you-switch/", "0.7"), ("/guides/open-sukanya-samriddhi-account/", "0.7"), ("/guides/why-eps-pension-is-low/", "0.7"), ("/guides/bonus-when-you-resign/", "0.7"), ("/guides/settlement-not-paid-on-time/", "0.7"), ("/guides/new-or-used-car/", "0.7"), ("/guides/notice-period-buyout/", "0.7"), ("/guides/two-employers-one-year-tax/", "0.7"), ("/guides/term-insurance-tax-new-regime/", "0.7"), ("/guides/sukanya-samriddhi-at-maturity/", "0.7"), ("/guides/floating-or-fixed-home-loan/", "0.7"), ("/guides/epf-withdrawal-rules-2026/", "0.7"), ("/guides/epf-withdrawal-changes-november-2026/", "0.7"), ("/guides/tax-year-explained/", "0.7"), ("/guides/payslip-form-130-new-section-numbers/", "0.7"), ("/guides/eps-higher-pension/", "0.7"), ("/guides/fd-for-senior-citizens-tds-and-tax/", "0.7"), ("/guides/home-loan-down-payment/", "0.7"), ("/guides/car-loan-or-cash/", "0.7"), ("/guides/part-pay-car-or-personal-loan/", "0.7"), ("/guides/how-long-will-retirement-savings-last/", "0.7"), ("/guides/retirement-planning-in-your-40s/", "0.7"), ("/guides/home-loan-rate-rise-emi-or-tenure/", "0.7"), ("/guides/ev-worth-it-1000-km-a-month/", "0.7"), ("/guides/sukanya-samriddhi-or-sip/", "0.7"), ("/guides/retire-at-50-55-or-60/", "0.7"), ("/guides/term-insurance-until-60-or-70/", "0.7"), ("/guides/how-much-term-insurance-do-you-need/", "0.8"), ("/guides/return-to-office-cost/", "0.8"), ("/guides/cheapest-way-to-commute-to-office/", "0.7"), ("/guides/move-closer-to-office-or-commute/", "0.7"), ("/guides/what-is-your-commute-time-worth/", "0.7"), ("/guides/pay-rise-to-cover-return-to-office/", "0.7"), ("/guides/meal-card-tax-free-200-per-meal/", "0.7"), ("/guides/how-much-health-insurance-do-you-need/", "0.8"), ("/guides/super-top-up-health-insurance/", "0.7"), ("/guides/is-employer-health-insurance-enough/", "0.7"), ("/guides/health-insurance-for-parents/", "0.7"), ("/guides/medical-inflation-health-cover/", "0.7"), ("/guides/health-insurance-checklist-before-you-buy/", "0.7"), ("/guides/health-insurance-opd-maternity-cataract/", "0.7"), ("/guides/is-employer-group-cover-enough/", "0.7"), ("/guides/ppf-after-15-years/", "0.7"), ("/guides/leave-encashment-tax-on-resignation/", "0.7"), ("/guides/first-sip-on-first-salary/", "0.7"), ("/guides/sukanya-samriddhi-explained/", "0.8"), ("/guides/sip-lower-return/", "0.7"), ("/guides/low-basic-salary-gratuity/", "0.7"), ("/guides/cumulative-fd-or-monthly-payout/", "0.7"), ("/guides/eps-pension-50-58-or-60/", "0.7"), ("/guides/full-and-final-settlement-explained/", "0.8"), ("/guides/gratuity-fixed-term-employees/", "0.7"), ("/guides/form-121-stop-tds-fd-interest/", "0.7"), ("/guides/eps-pension-calculation-example/", "0.8"), ("/guides/eps-withdrawal-benefit-or-scheme-certificate/", "0.7"), ("/guides/vpf-worth-it/", "0.7"), ("/guides/how-much-do-you-need-to-retire/", "0.8"), ("/guides/25x-rule-retirement-india/", "0.7"), ("/guides/transfer-pf-dont-withdraw/", "0.7"), ("/guides/how-much-epf-at-58/", "0.8"), ("/guides/eps-pension-explained/", "0.8"), ("/guides/epf-wage-ceiling-25000/", "0.7"), ("/guides/nps-new-exit-rules/", "0.8"), ("/guides/employer-nps-14-percent-new-regime/", "0.7"), ("/guides/nps-80-percent-withdrawal-tax/", "0.7"), ("/guides/nps-vs-ppf-vs-epf/", "0.7"), ("/guides/petrol-cng-or-ev-cost-per-km/", "0.8"), ("/guides/sip-or-lump-sum-bonus/", "0.7"), ("/guides/is-gratuity-taxable-20-lakh-limit/", "0.7"), ("/guides/fd-interest-tax-below-50000/", "0.7"), ("/guides/ppf-deposit-by-5-april/", "0.7"), ("/guides/gratuity-six-month-rule-when-to-resign/", "0.7"), ("/guides/are-your-sips-on-track/", "0.7"), ("/guides/is-rent-really-dead-money/", "0.7"), ("/guides/prepay-home-loan-early-or-later/", "0.7"), ("/guides/superannuation-explained/", "0.8"), ("/guides/superannuation-on-resignation-withdraw-or-nps/", "0.7"), ("/guides/move-superannuation-to-nps/", "0.7"), ("/guides/superannuation-at-retirement-commute-and-pension/", "0.7"), ("/guides/superannuation-7-5-lakh-limit/", "0.7"), ("/guides/life-certificate-30-november-pension/", "0.7"), ("/guides/motor-insurance-four-layer-15-december/", "0.7"), ("/guides/garden-leave-pay-pf-joining/", "0.7"), ("/guides/laid-off-severance-tax-first-30-days/", "0.8"), ("/guides/fd-rates-rising-lock-in-ladder-or-wait/", "0.8"), ("/guides/rbi-ombudsman-complaint-how-to/", "0.8"), ("/guides/keep-health-cover-after-leaving-job/", "0.7"), ("/guides/nps-swasthya-health-cover/", "0.8"), ("/guides/get-frozen-cyber-fraud-money-back/", "0.8"), ("/guides/rbi-atm-card-rules-2026/", "0.8"), ("/guides/overseas-job-offer-social-media-scam/", "0.8"), ("/guides/installed-apk-from-link-what-to-do/", "0.8"), ("/guides/forced-insurance-with-loan-rbi-rules/", "0.7"), ("/guides/petrol-vs-electric-scooter-cost-per-km/", "0.8"), ("/guides/electric-scooter-battery-replacement-cost/", "0.7"), ("/guides/electric-scooter-subsidy-2026/", "0.7"), ("/guides/scooter-on-emi-or-cash/", "0.7"), ("/guides/electric-scooter-charging-cost/", "0.7"), ("/guides/buying-used-electric-scooter/", "0.7")] + ([("/two-wheeler-cost-calculator/", "0.9")] if TW_LIVE else []) + ([("/company-car-lease-vs-loan/", "0.9")] if CAR_LIVE else []) + ([("/emi-calculator/", "0.9")] if EMI_LIVE else []) + ([("/sip-calculator/", "0.9")] if SIP_LIVE else []) + ([("/gratuity-calculator/", "0.9")] if GRATUITY_LIVE else []) + ([("/income-tax-section-finder/", "0.9")] if SECTIONS_LIVE else []) + ([("/fd-ppf-rd-calculator/", "0.9")] if DEPOSITS_LIVE else []) + ([("/car-ownership-cost/", "0.9")] if CAROWN_LIVE else []) + ([("/nps-calculator/", "0.9")] if NPS_LIVE else []) + ([("/epf-calculator/", "0.9")] if EPF_LIVE else []) + ([("/retirement-planner/", "0.9")] if RETIRE_LIVE else []) + ([("/eps-pension-calculator/", "0.9")] if EPS_LIVE else []) + ([("/full-and-final-settlement/", "0.9")] if FNF_LIVE else []) + ([("/term-insurance-calculator/", "0.9")] if TERM_LIVE else []) + ([("/sukanya-samriddhi-calculator/", "0.9")] if SSY_LIVE else []) + ([("/labour-codes-salary-calculator/", "0.9")] if LC_LIVE else []) + ([("/best-day-to-resign/", "0.9")] if RD_LIVE else []) + ([("/fire-calculator/", "0.9")] if FIRE_LIVE else []) + ([("/swp-calculator/", "0.9")] if SWPC_LIVE else []) + ([("/job-offer-comparator/", "0.9")] if JO_LIVE else []) + ([("/salary-hike-vs-inflation/", "0.9")] if HV_LIVE else []) + ([("/esop-rsu-tax-calculator/", "0.9")] if SO_LIVE else []) + ([("/health-insurance-cover-calculator/", "0.9")] if HC_LIVE else []) + ([("/superannuation-calculator/", "0.9")] if SA_LIVE else []) + ([("/return-to-office-cost-calculator/", "0.9")] if RT_LIVE else []) + [(p, "0.7") for p in SIT_PATHS] + [(p, "0.3") for p in PAGES]
-    # lastmod: the date each page's content last changed. A page's date moves only when its HTML changes
-    # (ignoring the ?v= cache-busting hashes), tracked in src/data/lastmod.json.
+    urls = [("/", "1.0"), ("/tools/", "0.6"), ("/leave-planner-2027/", "0.9"), ("/prepay-vs-invest/", "0.9"), ("/rent-vs-buy/", "0.9"), ("/guides/", "0.6"), ("/guides/rent-vs-buy/", "0.8"), ("/guides/long-weekends-2027/", "0.8"), ("/guides/monthly-budget/", "0.8"), ("/budget-planner/", "0.9"), ("/guides/prepay-home-loan-or-invest/", "0.8"), ("/guides/under-construction-vs-ready-to-move/", "0.7"), ("/guides/hra-vs-home-loan-tax-benefits/", "0.7"), ("/guides/restricted-holidays-2027/", "0.7"), ("/guides/budget-on-50000-1-lakh-2-lakh-salary/", "0.7"), ("/guides/company-car-lease-vs-car-loan/", "0.8"), ("/guides/company-car-lease-policy/", "0.7"), ("/guides/digital-arrest-scam/", "0.8"), ("/guides/gta-6-scams-fake-downloads/", "0.7"), ("/guides/gta-6-ps5-cost-emi-or-save/", "0.7"), ("/guides/day-off-for-gta-6-leave-rules/", "0.6"), ("/guides/advance-tax-15-december-salaried/", "0.8"), ("/guides/buy-car-december-or-january/", "0.7"), ("/guides/voluntary-exit-offer-how-to-judge/", "0.8"), ("/guides/whatsapp-web-safety-i4c-advisory/", "0.7"), ("/guides/wedding-invite-apk-scam/", "0.8"), ("/guides/rbi-stop-switch-trusted-person/", "0.8"), ("/guides/belated-itr-31-december/", "0.8"), ("/guides/company-car-perquisite-value-2026/", "0.7"), ("/guides/best-months-for-a-week-long-break-2027/", "0.7"), ("/guides/long-weekends-2027-six-day-week/", "0.7"), ("/guides/how-part-payments-cut-your-home-loan/", "0.8"), ("/guides/car-lease-new-tax-regime/", "0.7"), ("/guides/plan-for-school-fees-and-yearly-costs/", "0.7"), ("/guides/how-much-sip-do-you-need/", "0.8"), ("/guides/step-up-sip/", "0.7"), ("/guides/how-mutual-fund-gains-are-taxed/", "0.7"), ("/guides/gratuity-new-labour-codes/", "0.8"), ("/guides/new-income-tax-section-numbers/", "0.8"), ("/guides/fd-rd-or-ppf/", "0.8"), ("/guides/working-hours-new-labour-codes/", "0.7"), ("/guides/salary-under-new-labour-codes/", "0.8"), ("/guides/rsu-tax-india-worked-example/", "0.8"), ("/guides/esop-tax-exercise-and-sale/", "0.7"), ("/guides/sell-rsus-at-vest-or-hold/", "0.7"), ("/guides/startup-esop-tax-deferral/", "0.7"), ("/guides/foreign-rsu-schedule-fa-tax-credit/", "0.7"), ("/guides/rsu-esop-price-falls-after-vesting/", "0.7"), ("/guides/did-your-hike-beat-inflation/", "0.8"), ("/guides/personal-inflation-rate/", "0.7"), ("/guides/hike-take-home-after-tax/", "0.7"), ("/guides/what-hike-to-ask-for/", "0.7"), ("/guides/real-pay-growth-since-you-started/", "0.7"), ("/guides/compare-job-offers-worked-example/", "0.8"), ("/guides/higher-ctc-less-in-hand/", "0.7"), ("/guides/switch-jobs-before-5-years-gratuity/", "0.7"), ("/guides/value-variable-pay-job-offer/", "0.7"), ("/guides/office-days-commute-cost/", "0.7"), ("/guides/joining-bonus-stock-job-offer/", "0.7"), ("/guides/swp-monthly-income-explained/", "0.8"), ("/guides/swp-vs-fd-monthly-income/", "0.7"), ("/guides/how-swp-is-taxed/", "0.7"), ("/guides/safe-swp-withdrawal-rate/", "0.7"), ("/guides/should-swp-rise-with-inflation/", "0.7"), ("/guides/annuity-or-swp/", "0.7"), ("/guides/fire-number-india/", "0.8"), ("/guides/retire-at-45-bridge-epf-nps/", "0.7"), ("/guides/lean-fat-coast-fire/", "0.7"), ("/guides/savings-rate-early-retirement/", "0.7"), ("/guides/epf-nps-if-you-retire-early/", "0.7"), ("/guides/when-to-resign-best-last-day/", "0.8"), ("/guides/resign-before-or-after-rsu-vesting/", "0.7"), ("/guides/joining-bonus-clawback/", "0.7"), ("/guides/when-to-hand-in-notice/", "0.7"), ("/guides/use-or-encash-leave-before-resigning/", "0.7"), ("/guides/wait-for-bonus-or-join-now/", "0.7"), ("/guides/take-home-fell-ctc-same/", "0.7"), ("/guides/basic-pay-50-percent-rule/", "0.7"), ("/guides/higher-basic-more-tax/", "0.7"), ("/guides/pf-full-basic-or-capped/", "0.7"), ("/guides/bonus-variable-pay-wages-labour-codes/", "0.7"), ("/guides/eps-family-pension/", "0.7"), ("/guides/budgeting-with-a-bonus/", "0.7"), ("/guides/prepay-with-bonus-or-invest/", "0.7"), ("/guides/laddering-term-insurance/", "0.7"), ("/guides/rent-or-buy-by-age-and-moving-cities/", "0.7"), ("/guides/keep-or-sell-your-home/", "0.7"), ("/guides/double-income-family-budget/", "0.7"), ("/guides/car-lease-20-percent-slab-and-ev/", "0.7"), ("/guides/car-lease-job-change-buy-back-or-hand-back/", "0.7"), ("/guides/sukanya-samriddhi-two-daughters/", "0.7"), ("/guides/revive-sukanya-samriddhi-account/", "0.7"), ("/guides/first-salary-budget/", "0.7"), ("/guides/home-loan-insurance-vs-term-plan/", "0.7"), ("/guides/three-bucket-retirement-plan/", "0.7"), ("/guides/government-ev-rule-should-you-switch/", "0.7"), ("/guides/open-sukanya-samriddhi-account/", "0.7"), ("/guides/why-eps-pension-is-low/", "0.7"), ("/guides/bonus-when-you-resign/", "0.7"), ("/guides/settlement-not-paid-on-time/", "0.7"), ("/guides/new-or-used-car/", "0.7"), ("/guides/notice-period-buyout/", "0.7"), ("/guides/two-employers-one-year-tax/", "0.7"), ("/guides/term-insurance-tax-new-regime/", "0.7"), ("/guides/sukanya-samriddhi-at-maturity/", "0.7"), ("/guides/floating-or-fixed-home-loan/", "0.7"), ("/guides/epf-withdrawal-rules-2026/", "0.7"), ("/guides/epf-withdrawal-changes-november-2026/", "0.7"), ("/guides/tax-year-explained/", "0.7"), ("/guides/payslip-form-130-new-section-numbers/", "0.7"), ("/guides/eps-higher-pension/", "0.7"), ("/guides/fd-for-senior-citizens-tds-and-tax/", "0.7"), ("/guides/home-loan-down-payment/", "0.7"), ("/guides/car-loan-or-cash/", "0.7"), ("/guides/part-pay-car-or-personal-loan/", "0.7"), ("/guides/how-long-will-retirement-savings-last/", "0.7"), ("/guides/retirement-planning-in-your-40s/", "0.7"), ("/guides/home-loan-rate-rise-emi-or-tenure/", "0.7"), ("/guides/ev-worth-it-1000-km-a-month/", "0.7"), ("/guides/sukanya-samriddhi-or-sip/", "0.7"), ("/guides/retire-at-50-55-or-60/", "0.7"), ("/guides/term-insurance-until-60-or-70/", "0.7"), ("/guides/how-much-term-insurance-do-you-need/", "0.8"), ("/guides/return-to-office-cost/", "0.8"), ("/guides/cheapest-way-to-commute-to-office/", "0.7"), ("/guides/move-closer-to-office-or-commute/", "0.7"), ("/guides/what-is-your-commute-time-worth/", "0.7"), ("/guides/pay-rise-to-cover-return-to-office/", "0.7"), ("/guides/meal-card-tax-free-200-per-meal/", "0.7"), ("/guides/how-much-health-insurance-do-you-need/", "0.8"), ("/guides/super-top-up-health-insurance/", "0.7"), ("/guides/is-employer-health-insurance-enough/", "0.7"), ("/guides/health-insurance-for-parents/", "0.7"), ("/guides/medical-inflation-health-cover/", "0.7"), ("/guides/health-insurance-checklist-before-you-buy/", "0.7"), ("/guides/health-insurance-opd-maternity-cataract/", "0.7"), ("/guides/is-employer-group-cover-enough/", "0.7"), ("/guides/ppf-after-15-years/", "0.7"), ("/guides/leave-encashment-tax-on-resignation/", "0.7"), ("/guides/first-sip-on-first-salary/", "0.7"), ("/guides/sukanya-samriddhi-explained/", "0.8"), ("/guides/sip-lower-return/", "0.7"), ("/guides/low-basic-salary-gratuity/", "0.7"), ("/guides/cumulative-fd-or-monthly-payout/", "0.7"), ("/guides/eps-pension-50-58-or-60/", "0.7"), ("/guides/full-and-final-settlement-explained/", "0.8"), ("/guides/gratuity-fixed-term-employees/", "0.7"), ("/guides/form-121-stop-tds-fd-interest/", "0.7"), ("/guides/eps-pension-calculation-example/", "0.8"), ("/guides/eps-withdrawal-benefit-or-scheme-certificate/", "0.7"), ("/guides/vpf-worth-it/", "0.7"), ("/guides/how-much-do-you-need-to-retire/", "0.8"), ("/guides/25x-rule-retirement-india/", "0.7"), ("/guides/transfer-pf-dont-withdraw/", "0.7"), ("/guides/how-much-epf-at-58/", "0.8"), ("/guides/eps-pension-explained/", "0.8"), ("/guides/epf-wage-ceiling-25000/", "0.7"), ("/guides/nps-new-exit-rules/", "0.8"), ("/guides/employer-nps-14-percent-new-regime/", "0.7"), ("/guides/nps-80-percent-withdrawal-tax/", "0.7"), ("/guides/nps-vs-ppf-vs-epf/", "0.7"), ("/guides/petrol-cng-or-ev-cost-per-km/", "0.8"), ("/guides/sip-or-lump-sum-bonus/", "0.7"), ("/guides/is-gratuity-taxable-20-lakh-limit/", "0.7"), ("/guides/fd-interest-tax-below-50000/", "0.7"), ("/guides/ppf-deposit-by-5-april/", "0.7"), ("/guides/gratuity-six-month-rule-when-to-resign/", "0.7"), ("/guides/are-your-sips-on-track/", "0.7"), ("/guides/is-rent-really-dead-money/", "0.7"), ("/guides/prepay-home-loan-early-or-later/", "0.7"), ("/guides/superannuation-explained/", "0.8"), ("/guides/superannuation-on-resignation-withdraw-or-nps/", "0.7"), ("/guides/move-superannuation-to-nps/", "0.7"), ("/guides/superannuation-at-retirement-commute-and-pension/", "0.7"), ("/guides/superannuation-7-5-lakh-limit/", "0.7"), ("/guides/life-certificate-30-november-pension/", "0.7"), ("/guides/motor-insurance-four-layer-15-december/", "0.7"), ("/guides/garden-leave-pay-pf-joining/", "0.7"), ("/guides/laid-off-severance-tax-first-30-days/", "0.8"), ("/guides/fd-rates-rising-lock-in-ladder-or-wait/", "0.8"), ("/guides/rbi-ombudsman-complaint-how-to/", "0.8"), ("/guides/keep-health-cover-after-leaving-job/", "0.7"), ("/guides/nps-swasthya-health-cover/", "0.8"), ("/guides/get-frozen-cyber-fraud-money-back/", "0.8"), ("/guides/rbi-atm-card-rules-2026/", "0.8"), ("/guides/overseas-job-offer-social-media-scam/", "0.8"), ("/guides/installed-apk-from-link-what-to-do/", "0.8"), ("/guides/forced-insurance-with-loan-rbi-rules/", "0.7"), ("/guides/petrol-vs-electric-scooter-cost-per-km/", "0.8"), ("/guides/electric-scooter-battery-replacement-cost/", "0.7"), ("/guides/electric-scooter-subsidy-2026/", "0.7"), ("/guides/scooter-on-emi-or-cash/", "0.7"), ("/guides/electric-scooter-charging-cost/", "0.7"), ("/guides/buying-used-electric-scooter/", "0.7")] + ([("/two-wheeler-cost-calculator/", "0.9")] if TW_LIVE else []) + ([("/company-car-lease-vs-loan/", "0.9")] if CAR_LIVE else []) + ([("/emi-calculator/", "0.9")] if EMI_LIVE else []) + ([("/sip-calculator/", "0.9")] if SIP_LIVE else []) + ([("/gratuity-calculator/", "0.9")] if GRATUITY_LIVE else []) + ([("/income-tax-section-finder/", "0.9")] if SECTIONS_LIVE else []) + ([("/fd-ppf-rd-calculator/", "0.9")] if DEPOSITS_LIVE else []) + ([("/car-ownership-cost/", "0.9")] if CAROWN_LIVE else []) + ([("/nps-calculator/", "0.9")] if NPS_LIVE else []) + ([("/epf-calculator/", "0.9")] if EPF_LIVE else []) + ([("/retirement-planner/", "0.9")] if RETIRE_LIVE else []) + ([("/eps-pension-calculator/", "0.9")] if EPS_LIVE else []) + ([("/full-and-final-settlement/", "0.9")] if FNF_LIVE else []) + ([("/term-insurance-calculator/", "0.9")] if TERM_LIVE else []) + ([("/sukanya-samriddhi-calculator/", "0.9")] if SSY_LIVE else []) + ([("/labour-codes-salary-calculator/", "0.9")] if LC_LIVE else []) + ([("/best-day-to-resign/", "0.9")] if RD_LIVE else []) + ([("/fire-calculator/", "0.9")] if FIRE_LIVE else []) + ([("/swp-calculator/", "0.9")] if SWPC_LIVE else []) + ([("/job-offer-comparator/", "0.9")] if JO_LIVE else []) + ([("/salary-hike-vs-inflation/", "0.9")] if HV_LIVE else []) + ([("/esop-rsu-tax-calculator/", "0.9")] if SO_LIVE else []) + ([("/health-insurance-cover-calculator/", "0.9")] if HC_LIVE else []) + ([("/superannuation-calculator/", "0.9")] if SA_LIVE else []) + ([("/return-to-office-cost-calculator/", "0.9")] if RT_LIVE else []) + [(p, "0.7") for p in SIT_PATHS] + [(p, "0.3") for p in PAGES]
+    # lastmod: the date each page's content last changed, tracked in src/data/lastmod.json. Only the page's own
+    # content counts (see content_hash): menu, footer and related-tool lists change with every release and would
+    # otherwise move every page's date on every push.
     import hashlib, datetime
     lm_file = os.path.join(SRC, "data", "lastmod.json")
     lm = json.load(open(lm_file)) if os.path.exists(lm_file) else {}
@@ -17760,7 +17797,7 @@ def main():
     if S2_LIVE: urls.append(("/stay-safe/", "0.7"))
     for u, _ in urls:
         html = open(os.path.join(DIST, u.strip("/"), "index.html") if u != "/" else os.path.join(DIST, "index.html"), encoding="utf-8").read()
-        h = hashlib.sha256(re.sub(r"\?v=[0-9a-f]+", "", html).encode()).hexdigest()[:16]
+        h = content_hash(html)
         if lm.get(u, {}).get("hash") != h: lm[u] = {"hash": h, "date": today}
     json.dump(lm, open(lm_file, "w"), indent=1, sort_keys=True)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
@@ -17772,6 +17809,20 @@ def main():
     check_held()
     check_guide_links()
     print("built", sum(len(fs) for _, _, fs in os.walk(DIST)), "files")
+
+def content_hash(html):
+    """Hash of a page's own content: its title, description and <main> element without the Related tools / Popular tools
+    block, the guide byline and HTML comments (ad positions, markers), with whitespace collapsed, ignoring ?v= cache-busting hashes. Shared menus, footer and
+    related lists don't count, and moving the related block doesn't either."""
+    m = re.search(r"<main\b.*?</main>", html, re.S)
+    body = m.group(0) if m else html
+    body = re.sub(r'<section[^>]*><div class="wrap"><h2 class="list-h">Related tools.*?</section>', "", body, flags=re.S)
+    body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+    body = re.sub(r'<div class="g-by">.*?</div></div>', "", body, flags=re.S)   # byline: the same on every guide
+    body = re.sub(r"\s+", " ", body)
+    head = "".join(re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>', html))
+    body = re.sub(r"\?v=[0-9a-f]+", "", head + body)
+    return hashlib.sha256(body.encode()).hexdigest()[:16]
 
 if __name__ == "__main__":
     main()

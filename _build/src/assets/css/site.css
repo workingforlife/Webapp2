@@ -298,3 +298,14 @@ details.tl-g>summary::after{content:none}
 /* Next long weekend box (leave planner, long weekends guide) */
 .nlw{margin:18px 0 6px;padding:16px 18px;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--r-card);background:var(--s1);max-width:720px}
 .nlw p{margin:0}.nlw .nlw-k{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}.nlw .nlw-v{margin:2px 0 10px;font-size:16px;line-height:1.45}.nlw .nlw-n{font-size:13px;color:var(--muted)}
+/* On-this-page jump links (UX review 10 Dec) */
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.jump a{padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--s1);color:var(--text);text-decoration:none;font-size:14px;font-weight:600;min-height:40px;display:inline-flex;align-items:center}.jump a:hover{border-color:var(--brand);color:var(--brand)}
+h2[id]{scroll-margin-top:84px}
+/* Home quick calculators: top six, then the full list (UX review 10 Dec) */
+.qtop{margin-bottom:12px}.qall>summary{cursor:pointer;font-weight:700;color:var(--brand);font-size:15px;padding:10px 0;list-style:none;min-height:40px}.qall>summary::-webkit-details-marker{display:none}.qall>summary::after{content:" ▾"}.qall[open]>summary::after{content:" ▴"}.qall .qgroups{margin-top:8px}
+@media (max-width:720px){.home #tools .groups .tool:nth-child(n+5){display:none}}
+/* Ad positions (only rendered when ADS_LIVE = True in build.py): fixed reserved height so nothing jumps when an ad loads */
+.ad-slot{position:relative;min-height:280px;margin:28px 0;border-radius:14px;background:var(--s1);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center}
+.ad-lab{position:absolute;top:8px;left:12px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:900px){.ad-slot{min-height:250px}}
+@media print{.ad-slot{display:none}}

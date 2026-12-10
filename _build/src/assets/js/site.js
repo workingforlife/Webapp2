@@ -69,7 +69,7 @@
     var words = norm(q.value).split(" ").filter(Boolean);
     if (!words.length) { out.innerHTML = '<p>Type a word or two: <i>gratuity</i>, <i>RSU</i>, <i>home loan</i>, <i>NPS</i>, <i>resign</i>.</p>'; return; }
     var hits = data.map(function (x) {
-      var t = norm(x.t), all = t + " " + norm(x.d) + " " + norm(x.g);
+      var t = norm(x.t), all = t + " " + norm(x.d) + " " + norm(x.g) + " " + norm(x.w);
       if (!words.every(function (w) { return all.indexOf(w) > -1; })) return null;
       var sc = words.reduce(function (s, w) { return s + (t.indexOf(w) > -1 ? 3 : 1); }, 0) + (x.k === "tool" ? 2 : 0);
       return { x: x, sc: sc };
